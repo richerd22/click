@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How many MIDI clocks are in a quarter note?",
+  "a": "24. A bar of 4/4 has 96, and Song Position Pointer counts in steps of six.",
+  "section": "midi"
+ },
+ {
+  "q": "Does MIDI clock send the tempo?",
+  "a": "Not as a number. The receiver works it out from how fast the clock messages arrive.",
+  "section": "midi"
+ },
+ {
+  "q": "Is DIN sync the same as MIDI?",
+  "a": "No. They share a five-pin plug, but DIN sync carries only a start/stop line and clock pulses, and the two are not compatible without a converter.",
+  "section": "midi"
+ },
+ {
+  "q": "What is the difference between MIDI clock and MIDI Time Code?",
+  "a": "MIDI clock follows the tempo of the music. MIDI Time Code gives a position in hours, minutes, seconds and frames and carries no tempo.",
+  "section": "midi"
+ },
+ {
+  "q": "Does Ableton Link have a master?",
+  "a": "No. Anyone in the session can change the tempo and the others follow, and apps can join or leave without stopping it.",
+  "section": "midi"
+ },
+ {
+  "q": "What do the dots on a Technics turntable mean?",
+  "a": "On an SL-1200MK2 the row that seems to stand still shows the speed: 6% fast, 3.3% fast, normal, or 3.3% slow.",
+  "section": "dj"
+ },
+ {
+  "q": "When did CDJs get a sync button?",
+  "a": "Pioneer announced Beat Sync on the CDJ-2000 nexus on September 6, 2012. Mixmag also credits the 2009 CDJ-2000 with sync control.",
+  "section": "dj"
+ },
+ {
+  "q": "Does sync work on old disco and funk records?",
+  "a": "Only if the beatgrid follows the drummer. Live playing changes tempo, so the grid needs extra markers or software that bends it to fit.",
+  "section": "dj"
+ }
+]

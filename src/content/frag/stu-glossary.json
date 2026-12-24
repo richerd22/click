@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Tick system",
+  "definition": "Carl Stalling's name for the recorded ticks his cartoon musicians heard through an earphone, spaced in film frames.",
+  "section": "studio",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "term": "Bar sheet",
+  "definition": "A cartoon planning page that sets the timing out with music notation, key dialogue and sound effects.",
+  "section": "studio",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "term": "Frame click",
+  "definition": "A tempo written as film frames per beat, with eighths of a frame for finer steps. At 24 frames a second, 12-0 is 120 beats per minute.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "Knudson Book",
+  "definition": "Project Tempo, Carroll Knudson's 1965 book of tables relating tempo, clicks and running time.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "Streamer",
+  "definition": "A vertical line that crosses the screen to warn a conductor that a cue is about to arrive.",
+  "section": "studio",
+  "source_url": "https://acousticstoday.org/issues/2013AT/Apr2013/files/basic-html/page24.html"
+ },
+ {
+  "term": "Punch",
+  "definition": "A mark on the picture, once a hole in the film, that shows a conductor the exact moment to hit.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Flutter",
+  "definition": "A run of punched film frames broken up by unpunched ones, visible at the edge of a conductor's sight.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Newman System",
+  "definition": "Alfred Newman's arrangement of streamers, flutters and punches for conducting to picture, developed at Fox.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Auricle",
+  "definition": "Film scoring software by Ron and Richard Grant, introduced in 1983, used to prepare and adjust clicks.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "Tempo map",
+  "definition": "A list of tempo changes that makes a recording program's bars and beats line up with a real performance.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/techniques/pro-tools-how-create-tempo-maps"
+ },
+ {
+  "term": "Warp marker",
+  "definition": "In Ableton Live, a pin that ties a moment in a recording to a place on the timeline.",
+  "section": "studio",
+  "source_url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping"
+ },
+ {
+  "term": "Guide track",
+  "definition": "A recorded voice in the band's ears that calls out the sections of a song.",
+  "section": "stage",
+  "source_url": "https://christianitytoday.com/ct/2024/april-web-only/contemporary-worship-music-drummer-church-band-tech-genre.html"
+ },
+ {
+  "term": "In-ear monitor",
+  "definition": "An earpiece that gives a performer a private mix, often including the click.",
+  "section": "stage",
+  "source_url": "https://www.soundonsound.com/people/why-love-ear-monitors"
+ },
+ {
+  "term": "Playback engineer",
+  "definition": "The person who builds and runs a show's backing tracks, click, cues and timecode.",
+  "section": "stage",
+  "source_url": "https://www.ableton.com/en/blog/playback-specialists-behind-your-favorite-live-shows/"
+ },
+ {
+  "term": "Redundant playback",
+  "definition": "Two synchronized machines playing the same show, with a switcher that moves to the second if the first fails.",
+  "section": "stage",
+  "source_url": "https://www.ableton.com/en/blog/playback-specialists-behind-your-favorite-live-shows/"
+ },
+ {
+  "term": "Auto switcher",
+  "definition": "A box that listens for a steady tone from the main playback computer and moves to the backup when it drops out.",
+  "section": "stage",
+  "source_url": "https://www.radialeng.com/wp-content/uploads/2026/03/SW8-USB-owners-manual-WEB-03-2026.pdf"
+ }
+]

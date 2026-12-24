@@ -1,0 +1,32 @@
+[
+ {
+  "title": "MIDI History Chapter 6-MIDI Begins 1981-1983",
+  "url": "https://midi.org/?p=1120",
+  "why": "The MIDI Association's dated account of the meetings, drafts and first demo."
+ },
+ {
+  "title": "Summary of MIDI 1.0 Messages",
+  "url": "https://midi.org/?p=96",
+  "why": "Every message in one table, clock included."
+ },
+ {
+  "title": "Link Documentation",
+  "url": "https://ableton.github.io/link",
+  "why": "Ableton's own explanation of tempo, beat, phase and quantum."
+ },
+ {
+  "title": "Roger Linn On Swing, Groove & The Magic Of The MPC's Timing",
+  "url": "https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/",
+  "why": "The designer explains swing percentages and how quantize began as a bug."
+ },
+ {
+  "title": "Interview: Francis Grasso, NYC Disco DJ Pioneer",
+  "url": "https://daily.redbullmusicacademy.com/2016/11/francis-grasso-interview",
+  "why": "A first-hand 1999 account of mixing beats in New York clubs."
+ },
+ {
+  "title": "A decade of DJing: how technology changed the art form",
+  "url": "https://djmag.com/longreads/decade-djing-how-technology-changed-art-form",
+  "why": "Working DJs on sync, quantize and playlists."
+ }
+]

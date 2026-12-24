@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Let It Be (single), The Beatles",
+  "bpm": "73-66",
+  "year": "1970",
+  "kind": "Song",
+  "detail": "Slows by 9.6 percent before the closing slowdown, in a second 2025 paper by Carter and von Appen. Their other study ends it at 69.3.",
+  "source_url": "https://revuemusicaleoicrm.org/vol12-n2/microtiming-tempo-variability-rock-drummers/"
+ },
+ {
+  "name": "Foxey Lady, The Jimi Hendrix Experience",
+  "bpm": "92-96",
+  "year": "1967",
+  "kind": "Song",
+  "detail": "Overall start and end, touching 105 at 2:16 (Carter and von Appen, 2025).",
+  "source_url": "https://revuemusicaleoicrm.org/vol12-n2/microtiming-tempo-variability-rock-drummers/"
+ },
+ {
+  "name": "Love Is Alive, Gary Wright",
+  "bpm": "98.3",
+  "year": "",
+  "kind": "Song",
+  "detail": "Median tempo; Andy Newmark kept time with a Rhythm Ace drum machine. On the 1976 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "I Will Survive, Gloria Gaynor",
+  "bpm": "116",
+  "year": "1978",
+  "kind": "Song",
+  "detail": "Near-constant tempo; James Gadson confirmed a click was used. On the 1979 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "Sad Eyes, Robert John",
+  "bpm": "71",
+  "year": "",
+  "kind": "Song",
+  "detail": "Mean tempo, steady for most of the song. On the 1979 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "The Rose, Bette Midler",
+  "bpm": "63-68",
+  "year": "1979",
+  "kind": "Song",
+  "detail": "Rises without a click. On the 1980 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "Against All Odds, Phil Collins",
+  "bpm": "58",
+  "year": "",
+  "kind": "Song",
+  "detail": "Mean tempo, with very little variation before the closing slowdown. On the 1984 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "Say You, Say Me, Lionel Richie",
+  "bpm": "64, then 98",
+  "year": "",
+  "kind": "Song",
+  "detail": "The bridge jumps to the faster tempo, then the song drops back. On the 1986 year-end chart.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "Spirits in the Material World, The Police (live, Oakland)",
+  "bpm": "147-157",
+  "year": "1983",
+  "kind": "Song",
+  "detail": "Accelerates by the end of the live performance.",
+  "source_url": "https://revuemusicaleoicrm.org/vol12-n2/microtiming-tempo-variability-rock-drummers/"
+ },
+ {
+  "name": "You're Pretty Good Looking (For a Girl), The White Stripes (live)",
+  "bpm": "124-145",
+  "year": "2003",
+  "kind": "Song",
+  "detail": "Ranges from the first drum entrance to a high point at the TIM Festival.",
+  "source_url": "https://revuemusicaleoicrm.org/vol12-n2/microtiming-tempo-variability-rock-drummers/"
+ },
+ {
+  "name": "Good 4 U, Olivia Rodrigo",
+  "bpm": "169 and 166",
+  "year": "2021",
+  "kind": "Song",
+  "detail": "Verses at 169, choruses at 166.",
+  "source_url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "name": "12-frame film click",
+  "bpm": "120",
+  "year": "",
+  "kind": "Score",
+  "detail": "Twelve frames between beats at 24 frames a second.",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ }
+]

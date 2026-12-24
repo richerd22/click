@@ -1,0 +1,402 @@
+[
+ {
+  "name": "Andante (Lumen Learning)",
+  "bpm": "73-77",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a music appreciation course.",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "name": "Moderato (Lumen Learning)",
+  "bpm": "86-97",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a music appreciation course.",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "name": "Allegro (Lumen Learning)",
+  "bpm": "109-132",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a music appreciation course.",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "name": "Presto (Lumen Learning)",
+  "bpm": "168-177",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a music appreciation course.",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "name": "Andante (Virtual Sheet Music)",
+  "bpm": "72-108",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed beside an online metronome.",
+  "source_url": "https://virtualsheetmusic.com/metronome"
+ },
+ {
+  "name": "Allegro (MasterClass)",
+  "bpm": "120-168",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a guide to tempo.",
+  "source_url": "https://www.masterclass.com/articles/music-101-what-is-tempo-how-is-tempo-used-in-music"
+ },
+ {
+  "name": "Allegro (Yousician)",
+  "bpm": "120-156",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a guide to tempo.",
+  "source_url": "https://yousician.com/blog/tempo"
+ },
+ {
+  "name": "Adagio (Yousician)",
+  "bpm": "66-67",
+  "year": "",
+  "kind": "Marking",
+  "detail": "Range printed in a guide to tempo.",
+  "source_url": "https://yousician.com/blog/tempo"
+ },
+ {
+  "name": "Quantz's pulse",
+  "bpm": "80",
+  "year": "1752",
+  "kind": "Marking",
+  "detail": "Standard pulse in his treatise; one pulse equals a half note in allegro assai and a quarter note in allegretto.",
+  "source_url": "https://core.ac.uk/download/70972204.pdf"
+ },
+ {
+  "name": "Beethoven, Eroica, first movement",
+  "bpm": "60",
+  "year": "",
+  "kind": "Score",
+  "detail": "Dotted half note, Beethoven's mark.",
+  "source_url": "https://escholarship.org/content/qt0zg3z97s/qt0zg3z97s.pdf?t=pjxjat"
+ },
+ {
+  "name": "Beethoven, Eroica, funeral march",
+  "bpm": "80",
+  "year": "",
+  "kind": "Score",
+  "detail": "Eighth note, Beethoven's mark.",
+  "source_url": "https://escholarship.org/content/qt0zg3z97s/qt0zg3z97s.pdf?t=pjxjat"
+ },
+ {
+  "name": "Beethoven, Eroica, scherzo",
+  "bpm": "116",
+  "year": "",
+  "kind": "Score",
+  "detail": "Dotted half note, Beethoven's mark.",
+  "source_url": "https://escholarship.org/content/qt0zg3z97s/qt0zg3z97s.pdf?t=pjxjat"
+ },
+ {
+  "name": "Beethoven, Ninth Symphony, first movement",
+  "bpm": "88",
+  "year": "",
+  "kind": "Score",
+  "detail": "Quarter note, Beethoven's mark.",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:d3f8c956-be7c-4064-bde9-9cdb387fb0a8/files/sp8418p07c"
+ },
+ {
+  "name": "Beethoven, Ninth Symphony, second movement",
+  "bpm": "116",
+  "year": "",
+  "kind": "Score",
+  "detail": "Dotted half note, Beethoven's mark.",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:d3f8c956-be7c-4064-bde9-9cdb387fb0a8/files/sp8418p07c"
+ },
+ {
+  "name": "Beethoven, Ninth Symphony, slow movement",
+  "bpm": "60",
+  "year": "",
+  "kind": "Score",
+  "detail": "Quarter note, Beethoven's mark.",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:d3f8c956-be7c-4064-bde9-9cdb387fb0a8/files/sp8418p07c"
+ },
+ {
+  "name": "Beethoven, Hammerklavier Sonata, first movement",
+  "bpm": "138",
+  "year": "",
+  "kind": "Score",
+  "detail": "Half note, the mark in the score.",
+  "source_url": "https://community.ams.org/notices/201309/rnoti-p1146.pdf"
+ },
+ {
+  "name": "Puccini, La Boheme, boys' chorus in Act II",
+  "bpm": "112",
+  "year": "",
+  "kind": "Score",
+  "detail": "Quarter note in the first edition, down from 126 after an 1895 letter from Ricordi.",
+  "source_url": "https://www.sfopera.com/contentassets/6aa7ce0b12dc468ca5585afc3ba9a0e5/problems-of-tempo-in-puccinis-operas.pdf"
+ },
+ {
+  "name": "Carter, Eight Pieces for Four Timpani",
+  "bpm": "126 to 168",
+  "year": "",
+  "kind": "Score",
+  "detail": "Quarter note. A tempo modulation in \"Improvisation,\" in the ratio 3 to 4.",
+  "source_url": "https://www.cambridge.org/core/product/0B4FE501A63DF7B5D6B5D01167795990/core-reader"
+ },
+ {
+  "name": "Can the Circle Be Unbroken, Carter Family",
+  "bpm": "85.6 to 99.8",
+  "year": "1935",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Last Train to Clarksville, The Monkees",
+  "bpm": "183.5 to 197.6",
+  "year": "1966",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Strangers in the Night, Frank Sinatra",
+  "bpm": "89.5 to 95.6",
+  "year": "1966",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Purple Haze, Jimi Hendrix Experience",
+  "bpm": "98.7 to 113.2",
+  "year": "1967",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Honky Tonk Women, The Rolling Stones",
+  "bpm": "109.3 to 126.8",
+  "year": "1969",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Let It Be, The Beatles",
+  "bpm": "72.9 to 69.3",
+  "year": "1970",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Let's Stay Together, Al Green",
+  "bpm": "96.7 to 103.4",
+  "year": "1972",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "My Ding-a-Ling, Chuck Berry",
+  "bpm": "134.5 to 122.0",
+  "year": "1972",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "The Way We Were, Barbra Streisand",
+  "bpm": "64.6 to 70.9",
+  "year": "1974",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Hells Bells, AC/DC",
+  "bpm": "95.7 to 110.8",
+  "year": "1980",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Rosanna, Toto",
+  "bpm": "86.4 to 81.6",
+  "year": "1982",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "Babies, Pulp",
+  "bpm": "149.9 to 165.7",
+  "year": "1993",
+  "kind": "Song",
+  "detail": "Start and end tempo from a hand-corrected tempo map by Carter and von Appen (2025).",
+  "source_url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "name": "I Keep Forgettin', Michael McDonald",
+  "bpm": "96",
+  "year": "1982",
+  "kind": "Song",
+  "detail": "Quarter notes, from a 2015 timing analysis of Jeff Porcaro's hi-hat.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454559"
+ },
+ {
+  "name": "Everybody, Backstreet Boys",
+  "bpm": "108.7",
+  "year": "",
+  "kind": "Song",
+  "detail": "Original tempo stated in the 2008 Snowball study.",
+  "source_url": "https://web.uvic.ca/~aschloss/course_mat/MUS%20511/ARTICLES%20AND%20REFS%20FOR%20320/Patel.pdf"
+ },
+ {
+  "name": "Stayin' Alive, Bee Gees",
+  "bpm": "103",
+  "year": "",
+  "kind": "Song",
+  "detail": "Tempo stated by Cleveland Clinic in its list of CPR songs.",
+  "source_url": "https://health.clevelandclinic.org/life-saving-beats-how-cpr-songs-make-a-difference"
+ },
+ {
+  "name": "Human walking and movement",
+  "bpm": "120",
+  "year": "2005",
+  "kind": "Body",
+  "detail": "Converted from about two beats a second, from motion recordings of 20 people over 10 hours each.",
+  "source_url": "https://cspeech.ucd.ie/Fred/docs/MacDougallMoore.pdf"
+ },
+ {
+  "name": "Walking to music, best match",
+  "bpm": "around 120",
+  "year": "2007",
+  "kind": "Body",
+  "detail": "Twenty walkers, music from 50 to 190 BPM.",
+  "source_url": "https://core.ac.uk/download/55699008.pdf"
+ },
+ {
+  "name": "Comfortable finger tapping, adults",
+  "bpm": "about 80",
+  "year": "2014",
+  "kind": "Body",
+  "detail": "Converted from a mean interval of 749 ms among 32 men in the control group.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240972"
+ },
+ {
+  "name": "Chest compressions in CPR",
+  "bpm": "100-120",
+  "year": "2025",
+  "kind": "Body",
+  "detail": "Rate for adults in the American Heart Association's 2025 guidelines.",
+  "source_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+ },
+ {
+  "name": "Ronan the sea lion",
+  "bpm": "112, 120 and 128",
+  "year": "2025",
+  "kind": "Body",
+  "detail": "Three test tempos, compared with 10 undergraduates.",
+  "source_url": "https://news.ucsc.edu/2025/05/ronan-sea-lion-beats-humans/"
+ },
+ {
+  "name": "Fastest beat people can tap along to",
+  "bpm": "about 480-600",
+  "year": "2006",
+  "kind": "Body",
+  "detail": "Converted from an upper limit of 8 to 10 beats a second for sounds, in a review by Bruno Repp.",
+  "source_url": "https://doaj.org/article/dc3f29b3977e4adf8dfe9aa998eb40de"
+ },
+ {
+  "name": "Slowest beat people can tap along to",
+  "bpm": "about 34",
+  "year": "2006",
+  "kind": "Body",
+  "detail": "Converted from a lower limit of about 0.56 beats a second, by one definition, in the same review.",
+  "source_url": "https://doaj.org/article/dc3f29b3977e4adf8dfe9aa998eb40de"
+ },
+ {
+  "name": "Thousand, Moby",
+  "bpm": "1,015",
+  "year": "1993",
+  "kind": "Record",
+  "detail": "Tempo as stated by Bandcamp Daily.",
+  "source_url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre"
+ },
+ {
+  "name": "Einrich 3,600 BPM",
+  "bpm": "3,600",
+  "year": "2018",
+  "kind": "Record",
+  "detail": "The figure in a Belgian extratone producer's stage name, reported by Bandcamp Daily.",
+  "source_url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre"
+ },
+ {
+  "name": "This Is It, Dan Hartman",
+  "bpm": "133",
+  "year": "1979",
+  "kind": "Record",
+  "detail": "Counted by James Hamilton for Record Mirror, January 6, 1979.",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/"
+ },
+ {
+  "name": "Heart of Glass, Blondie",
+  "bpm": "117",
+  "year": "1979",
+  "kind": "Record",
+  "detail": "Counted by James Hamilton for Record Mirror, January 6, 1979.",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/"
+ },
+ {
+  "name": "Always and Forever, Heatwave",
+  "bpm": "26 (or 52)",
+  "year": "1979",
+  "kind": "Record",
+  "detail": "Listed both ways by James Hamilton for Record Mirror, January 13, 1979.",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/13/january-13-1979-all-the-currently-played-disco-material-arranged-by-number-of-beats-per-minute"
+ },
+ {
+  "name": "Hip-hop",
+  "bpm": "60-100",
+  "year": "",
+  "kind": "Genre",
+  "detail": "Range given by Ableton.",
+  "source_url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+ },
+ {
+  "name": "House",
+  "bpm": "115-130",
+  "year": "",
+  "kind": "Genre",
+  "detail": "Range given by Ableton.",
+  "source_url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+ },
+ {
+  "name": "Dubstep",
+  "bpm": "135-145",
+  "year": "",
+  "kind": "Genre",
+  "detail": "Range given by Ableton.",
+  "source_url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+ },
+ {
+  "name": "Drum and bass",
+  "bpm": "160-180",
+  "year": "",
+  "kind": "Genre",
+  "detail": "Range given by Ableton.",
+  "source_url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+ },
+ {
+  "name": "Trap",
+  "bpm": "130-150",
+  "year": "",
+  "kind": "Genre",
+  "detail": "Range given by Native Instruments.",
+  "source_url": "https://blog.native-instruments.com/tempo-in-music/"
+ }
+]

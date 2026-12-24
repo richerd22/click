@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>24 ticks to the quarter note | The Click</title><meta name="description" content="Machines share a beat by counting pulses, and MIDI clock settled on 24 of them per quarter note. Before 1983 Roland, Linn and Oberheim each counted differently, so a drum machine and a sequencer could agree on the tempo and still run at half or double speed. The clock has outlived most of the boxes "><link rel="canonical" href="https://click.cold.fyi/midi/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0a10"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="24 ticks to the quarter note | The Click"><meta property="og:description" content="Machines share a beat by counting pulses, and MIDI clock settled on 24 of them per quarter note. Before 1983 Roland, Linn and Oberheim each counted differently, so a drum machine and a sequencer could agree on the tempo and still run at half or double speed. The clock has outlived most of the boxes "><meta property="og:url" content="https://click.cold.fyi/midi/">
+<meta property="og:image" content="https://click.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('click-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "24 ticks to the quarter note", "description": "Machines share a beat by counting pulses, and MIDI clock settled on 24 of them per quarter note. Before 1983 Roland, Linn and Oberheim each counted differently, so a drum machine and a sequencer could agree on the tempo and still run at half or double speed. The clock has outlived most of the boxes ", "url": "https://click.cold.fyi/midi/", "inLanguage": "en", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "image": "https://click.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Click: how music, film and shows keep time", "url": "https://click.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Click", "item": "https://click.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "24 ticks to the quarter note", "item": "https://click.cold.fyi/midi/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many MIDI clocks are in a quarter note?", "acceptedAnswer": {"@type": "Answer", "text": "24. A bar of 4/4 has 96, and Song Position Pointer counts in steps of six."}}, {"@type": "Question", "name": "Does MIDI clock send the tempo?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a number. The receiver works it out from how fast the clock messages arrive."}}, {"@type": "Question", "name": "Is DIN sync the same as MIDI?", "acceptedAnswer": {"@type": "Answer", "text": "No. They share a five-pin plug, but DIN sync carries only a start/stop line and clock pulses, and the two are not compatible without a converter."}}, {"@type": "Question", "name": "What is the difference between MIDI clock and MIDI Time Code?", "acceptedAnswer": {"@type": "Answer", "text": "MIDI clock follows the tempo of the music. MIDI Time Code gives a position in hours, minutes, seconds and frames and carries no tempo."}}, {"@type": "Question", "name": "Does Ableton Link have a master?", "acceptedAnswer": {"@type": "Answer", "text": "No. Anyone in the session can change the tempo and the others follow, and apps can join or leave without stopping it."}}]}</script><style>@font-face{font-family:'Dela Gothic One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}/* The Click: a white poster printed in two inks. Blue is the machine, red is the human, and black is what happens when they agree. The hub's instrument is a click to tap along with. */
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --paper:#eef0f7; --paper2:#dfe3f2; --ink:#0a0a10; --muted:#50526a; --line:rgba(10,10,16,.18); --beam:#d9210f; --beam-ink:#ffffff; --red:#d9210f; --blue:#1f3bff; --link:#1f3bff; --hl:#ffd0cb; --glow:rgba(0,0,0,0); --case:#0a0a10; --case2:#1b1b27; --etch:#c9cad8; --gold:#d9210f;
+  --f-display:"Dela Gothic One","Archivo Black","Arial Black","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#0a0a10; --paper:#1b1b27; --paper2:#2a2a3a; --ink:#f4f4fa; --muted:#a9abc0; --line:rgba(244,244,250,.18); --beam:#ff6a5e; --beam-ink:#0a0a10; --red:#ff6a5e; --blue:#8fd6ff; --link:#8fd6ff; --hl:#5a1d18; --glow:rgba(255,106,94,.35); --case:#000000; --case2:#1b1b27; --etch:#c9cad8; --gold:#ff6a5e}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0a0a10; --paper:#1b1b27; --paper2:#2a2a3a; --ink:#f4f4fa; --muted:#a9abc0; --line:rgba(244,244,250,.18); --beam:#ff6a5e; --beam-ink:#0a0a10; --red:#ff6a5e; --blue:#8fd6ff; --link:#8fd6ff; --hl:#5a1d18; --glow:rgba(255,106,94,.35); --case:#000000; --case2:#1b1b27; --etch:#c9cad8; --gold:#ff6a5e}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.3rem,8.4vw,7.2rem)/.94 var(--f-display);letter-spacing:-.015em;text-transform:none;margin:0 0 1.4rem;max-width:min-content}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.8rem/1.15 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.3rem/1.2 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.9rem,4.4vw,3.1rem)/1.08 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.5rem/1.2 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc th,.dc td{overflow-wrap:break-word}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+article th,article td{overflow-wrap:normal}
+
+/* two inks: blue is the click, red is the human. In register they make black. By night the inks turn to light, and red and cyan make white. */
+:root{--ink-b:#1f3bff;--ink-r:#ff3a2f;--mix:multiply}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink-b:#00c2ff;--ink-r:#ff4a3a;--mix:screen}}:root[data-theme="dark"]{--ink-b:#00c2ff;--ink-r:#ff4a3a;--mix:screen}
+.mast{border-bottom:0}
+.hero{padding:clamp(1.4rem,3vw,2.4rem) 0 clamp(2rem,4vw,3rem);border-bottom:0;isolation:isolate}
+.ck-t,.ck-k,.hero-in{width:100%;max-width:82rem;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.title{position:relative;font:400 clamp(3.6rem,15.6vw,14.2rem)/.98 var(--f-display);letter-spacing:-.045em;word-spacing:.06em;color:var(--ink-b);margin:0 0 .16em -.04em;white-space:nowrap;isolation:isolate;--off:-.045em}
+.title::after{content:attr(data-t);position:absolute;left:0;top:0;color:var(--ink-r);mix-blend-mode:var(--mix);transform:translateX(var(--off));transition:transform .12s;pointer-events:none}
+.ck-pad{position:relative;display:block;width:100%;height:clamp(11rem,30vw,20rem);padding:0;border:0;background:var(--paper);cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.ck-pad.hit{background:var(--paper2)}.ck-pad canvas{position:absolute;inset:0;width:100%;height:100%}
+.ck-pad:focus-visible{outline:4px solid var(--ink);outline-offset:-4px;border-radius:0}
+.ck-w{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--bg);font:400 clamp(1.15rem,2.6vw,1.9rem)/1 var(--f-display);padding:.62em .8em .66em max(16px,calc((100vw - 82rem)/2 + 16px));min-width:11.5em;text-align:left}
+.ck-w b{font-weight:400}.ck-w .red{color:#ff6a5e}.ck-w .blue{color:#8fa0ff}.ck-w .ok{color:inherit}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ck-w .red{color:#c4160f}:root:not([data-theme="light"]) .ck-w .blue{color:#0a45c0}}:root[data-theme="dark"] .ck-w .red{color:#c4160f}:root[data-theme="dark"] .ck-w .blue{color:#0a45c0}
+.ck-k{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;margin-top:1.1rem;margin-bottom:clamp(1.6rem,3.4vw,2.6rem)}
+.ck-k button{font:400 1.05rem/1 var(--f-display);min-height:3.2rem;padding:0 1.5rem;border-radius:0;cursor:pointer}
+.ck-go{background:var(--beam);color:var(--beam-ink);border:0;min-width:7.4rem}.ck-h{background:transparent;color:var(--ink);border:3px solid var(--ink)}.ck-h[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.ck-d{display:flex;align-items:center;gap:1rem;flex:1 1 16rem}.ck-d input{flex:1;min-width:0;height:2.9rem;margin:0;accent-color:var(--ink-b);cursor:pointer}.ck-d output{font:400 2.3rem/1 var(--f-display);min-width:2.4em;text-align:right}
+.hero-in{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.dek{font:400 clamp(1.25rem,2.1vw,1.6rem)/1.36 var(--f-body);max-width:none;margin:0}.hero .stats{margin-top:.3rem}
+.cta a{border-radius:0;border-width:2px}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr);gap:.6rem}.title{font-size:16.4vw}.ck-pad{height:15rem}.ck-d{order:3;flex-basis:100%}.ck-go,.ck-h{flex:1}.ck-k button{padding:0 .8rem}}
+/* chapters: black type with the inks peeking out */
+h1:not(.title){font:400 clamp(1.8rem,4.4vw,3.2rem)/1.1 var(--f-display);letter-spacing:-.02em;word-spacing:.14em;text-shadow:-.028em 0 0 var(--ink-b),.028em 0 0 var(--ink-r)}
+p.short{border-radius:0;border-left:6px solid var(--ink-r);box-shadow:-6px 0 0 var(--ink-b);margin-left:6px}
+.intoc,.path,.qa,.tracks,.mod,nav.pn a,.mod input,.chips button,#quiz button{border-radius:0!important}.path{border-top:6px solid var(--ink-b)}.path:nth-child(even){border-top-color:var(--ink-r)}
+.path b,.paths h2,.mod h3{letter-spacing:-.02em}.path b{font-size:1.15rem}.mod h3{font-size:1.35rem}.paths h2{font-size:1.6rem}
+.lede p:first-of-type::first-letter{color:var(--ink);font-size:3em;text-shadow:-.04em 0 0 var(--ink-b),.04em 0 0 var(--ink-r)}
+.mast,.tracks,.mod,.foot{--beam:#ff6a5e;--beam-ink:#0a0a10;--link:#8fd6ff;--red:#ff6a5e}
+.mod{--paper:#1b1b27;border-top:6px solid #1f3bff}.tools input{background:#000}#quiz button{background:#1b1b27}#quiz button.right{border-color:#8fd6ff;background:#0d2c4a}#quiz button.wrong{background:#48120e;border-color:#ff6a5e}
+.dc .st{color:#c9cad8}.dc .st.mechanical,.dc .st.marking{color:#ffc65c}.dc .st.audio,.dc .st.score{color:#ff6a5e}.dc .st.film,.dc .st.song{color:#8fd6ff}.dc .st.midi,.dc .st.body{color:#ff9fd0}.dc .st.network,.dc .st.record{color:#8fe3a8}.dc .st.dj,.dc .st.genre{color:#c3b1ff}
+/* dataset tables become cards on a phone */
+@media (max-width:640px){.dc{min-width:0;display:block}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dc tbody{display:block}.dc tr{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}.dc tr.hide{display:none}.dc td{display:block;border:0;padding:.15rem 0}.dc td.nm{min-width:0;padding-bottom:.3rem}.dc td:empty{display:none}.dc td[data-l]::before{content:attr(data-l) " ";font:600 .62rem/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#a3aebb;margin-right:.45rem}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Click</a></span><button class="theme-btn" id="theme-btn" type="button">Paper</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">Everybody on one</span><span class="td">19 min</span></a></li><li><a href="/metronome/"><span class="tn">02</span><span class="tt">The box Maelzel didn&#x27;t invent</span><span class="td">10 min</span></a></li><li><a href="/tempo/"><span class="tn">03</span><span class="tt">How fast is allegro?</span><span class="td">15 min</span></a></li><li><a href="/studio/"><span class="tn">04</span><span class="tt">Holes punched in the film</span><span class="td">9 min</span></a></li><li><a href="/body/"><span class="tn">05</span><span class="tt">Nobody is on time</span><span class="td">9 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">One in the ear</span><span class="td">8 min</span></a></li><li><a href="/timecode/"><span class="tn">07</span><span class="tt">01:00:00:00</span><span class="td">9 min</span></a></li><li><a href="/midi/" aria-current=page class=on><span class="tn">08</span><span class="tt">24 ticks to the quarter note</span><span class="td">10 min</span></a></li><li><a href="/show/"><span class="tn">09</span><span class="tt">Who follows whom</span><span class="td">9 min</span></a></li><li><a href="/dj/"><span class="tn">10</span><span class="tt">The button they argue about</span><span class="td">9 min</span></a></li><li><a href="/signals/"><span class="tn">DB</span><span class="tt">Every sync signal</span><span class="td"></span></a></li><li><a href="/tempos/"><span class="tn">DB</span><span class="tt">Documented tempos</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">08</span> · about 10 min · updated December 2026</p>
+<h1>24 ticks to the quarter note</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-were-the-first-rhythm-machines-and-sequencers">What were the first rhythm machines and sequencers?</a></li><li><a href="#how-do-modular-synths-share-a-beat">How do modular synths share a beat?</a></li><li><a href="#what-is-din-sync-and-why-couldn-t-old-drum-machines-talk-to-each-other">What is DIN sync, and why couldn't old drum machines talk to each other?</a></li><li><a href="#who-invented-midi-and-when-was-it-first-shown">Who invented MIDI, and when was it first shown?</a></li><li><a href="#what-does-a-midi-clock-message-contain">What does a MIDI clock message contain?</a></li><li><a href="#how-tight-is-midi-clock">How tight is MIDI clock?</a></li><li><a href="#how-did-people-sync-drum-machines-to-tape">How did people sync drum machines to tape?</a></li><li><a href="#what-did-roger-linn-mean-by-swing-and-resolution">What did Roger Linn mean by swing and resolution?</a></li><li><a href="#how-is-ableton-link-different-from-midi-clock">How is Ableton Link different from MIDI clock?</a></li><li><a href="#which-box-should-be-the-master-clock">Which box should be the master clock?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Machines share a beat by counting pulses, and MIDI clock settled on 24 of them per quarter note. Before 1983 Roland, Linn and Oberheim each counted differently, so a drum machine and a sequencer could agree on the tempo and still run at half or double speed. The clock has outlived most of the boxes it was written for, and players still argue about which one should send it.</p>
+<h3 id="what-were-the-first-rhythm-machines-and-sequencers">What were the first rhythm machines and sequencers?<a class="anchor" href="#what-were-the-first-rhythm-machines-and-sequencers" aria-label="Link to this">#</a></h3>
+<p>The Smithsonian calls the Rhythmicon, built by Leon Theremin in New York around 1931, the earliest electronic rhythm machine.<sup class="fn"><a href="#src-271" data-n="271">271</a></sup> Composer Henry Cowell asked for it and paid Theremin $200.<sup class="fn"><a href="#src-272" data-n="272">272</a></sup> Pressing a key let light through holes in a pair of motor-driven discs, and a photoelectric sensor turned the flicker into pulses.<sup class="fn"><a href="#src-272" data-n="272">272</a></sup> Hold several keys and the rhythms stacked up in the ratios of the overtone series.<sup class="fn"><a href="#src-271" data-n="271">271</a></sup> Three were made, and one of them is in the Smithsonian's collection.<sup class="fn"><a href="#src-272" data-n="272">272</a></sup></p>
+<p>Tape and brushes came next. Harry Chamberlin's Rhythmate, dated 1949, played 14 drum patterns from a one-inch tape loop, and about 10 were built.<sup class="fn"><a href="#src-273" data-n="273">273</a></sup> Changing the tape speed changed the tempo.<sup class="fn"><a href="#src-274" data-n="274">274</a></sup> Wurlitzer's SideMan followed around 1959 with a rotating arm that touched contacts on a disc, adjustable from 36 to 195 beats per minute.<sup class="fn"><a href="#src-275" data-n="275">275</a></sup></p>
+<p>Raymond Scott said he built the first sequencer, and Bob Moog backed him up. In a letter from around the late 1970s Scott claimed the invention for himself, and Moog later told the BBC: "Raymond was the first."<sup class="fn"><a href="#src-276" data-n="276">276</a></sup> Both are recollections, decades after the fact.</p>
+<p>What Moog remembered seeing, on a mid-1950s visit to Scott's Long Island home, was racks of telephone-company stepping relays wired to switch sounds on and off in rhythm.<sup class="fn"><a href="#src-277" data-n="277">277</a></sup> Around 1959 Scott built the smaller Circle Machine: a ring of lamps, each with its own dimmer, and a photocell spinning above them. Brightness set the pitch and rotation speed set the rhythm.<sup class="fn"><a href="#src-276" data-n="276">276</a></sup></p>
+<p>Moog's own 960 Sequential Controller carried a clock oscillator on board that topped out just over 400 Hz. One surviving unit has parts dated 1968.<sup class="fn"><a href="#src-278" data-n="278">278</a></sup></p>
+<h3 id="how-do-modular-synths-share-a-beat">How do modular synths share a beat?<a class="anchor" href="#how-do-modular-synths-share-a-beat" aria-label="Link to this">#</a></h3>
+<p>They pass voltage pulses down a cable, one pulse per step. In Doepfer's A-100 system a gate, trigger or clock is a square-edged signal between 0 and 5 volts, where anything above roughly 3 volts reads as on and anything below 1 volt as off.<sup class="fn"><a href="#src-279" data-n="279">279</a></sup> A gate stays high for as long as a key is held, while a trigger only needs its rising edge to start something.<sup class="fn"><a href="#src-279" data-n="279">279</a></sup></p>
+<p>A pulse has no idea what a bar is, which makes the arithmetic refreshingly physical. Doepfer's A-160 clock divider takes one clock in and hands out six slower ones, from half speed down to one sixty-fourth.<sup class="fn"><a href="#src-280" data-n="280">280</a></sup> Patch the /4 output to a bass drum and the original to a hi-hat, and there is a beat.</p>
+<p>Korg's Volca boxes brought the bare pulse back on a 3.5 mm jack. Korg's sync runs at two pulses per quarter note, one for every second 16th-note step.<sup class="fn"><a href="#src-281" data-n="281">281</a></sup> The Volca Beats sends up to 5 volts and accepts up to 20.<sup class="fn"><a href="#src-282" data-n="282">282</a></sup> Other makers' boxes expect different rates, so a clock divider or multiplier often sits in between.<sup class="fn"><a href="#src-281" data-n="281">281</a></sup></p>
+<h3 id="what-is-din-sync-and-why-couldn-t-old-drum-machines-talk-to-each-other">What is DIN sync, and why couldn't old drum machines talk to each other?<a class="anchor" href="#what-is-din-sync-and-why-couldn-t-old-drum-machines-talk-to-each-other" aria-label="Link to this">#</a></h3>
+<p>DIN sync is Roland's pre-MIDI clock, a five-pin cable with one wire for start and stop and another for the pulses. Makers counted differently, so it only kept time with gear that used the same rate. The TR-808's spec sheet gives the layout as start/stop on pin 1, ground on pin 2 and clock on pin 3.<sup class="fn"><a href="#src-283" data-n="283">283</a></sup> Roland gear ran it at 24 pulses per quarter note, with the start/stop line held high for as long as the machine should run.<sup class="fn"><a href="#src-284" data-n="284">284</a></sup></p>
+<p>Roland's CR-78 had already opened the door. Launched in late 1978 around an NEC microprocessor, it offered a trigger output and a clock input, so it could work with other studio gear.<sup class="fn"><a href="#src-285" data-n="285">285</a></sup> That input wanted pulses of 5 to 15 volts, at least 5 milliseconds wide.<sup class="fn"><a href="#src-286" data-n="286">286</a></sup> Zoe Blade's synth notebook, citing Roland's 1980 manual, gives the rate as 12 per quarter note, half of what the TR-808 later used.<sup class="fn"><a href="#src-287" data-n="287">287</a></sup> The TR-808 had trigger outputs firing 15-volt pulses 20 milliseconds long.<sup class="fn"><a href="#src-283" data-n="283">283</a></sup> The TR-909 of 1983 was Roland's first drum machine with MIDI.<sup class="fn"><a href="#src-288" data-n="288">288</a></sup></p>
+<p>The trap is the plug. DIN sync and MIDI use the same five-pin connector and are not compatible, as a 1985 magazine column was already warning.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup> The Register asked Dave Smith in 2013 whether MIDI's two spare pins had ever been considered for jobs such as DIN sync, power or audio. "There were talks, but nothing serious," he said.<sup class="fn"><a href="#src-290" data-n="290">290</a></sup></p>
+<p>A quarter note was 24 pulses to a Roland, 48 to a Linn and 96 to an Oberheim.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup> Plug a Roland MC-202 into a Linn and it ran at twice the speed, while an Oberheim fed by a Linn dawdled at half.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Maker</th>
+<th>Pulses per quarter note</th>
+<th>Where it's stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Roland</td>
+<td>24</td>
+<td>Electronics &amp; Music Maker, 1985<sup class="fn"><a href="#src-289" data-n="289">289</a></sup></td>
+</tr>
+<tr>
+<td>Korg drum machines</td>
+<td>48</td>
+<td>Same magazine, one month later<sup class="fn"><a href="#src-291" data-n="291">291</a></sup></td>
+</tr>
+<tr>
+<td>Linn</td>
+<td>48</td>
+<td>One Two Testing, 1985<sup class="fn"><a href="#src-292" data-n="292">292</a></sup></td>
+</tr>
+<tr>
+<td>PPG</td>
+<td>64</td>
+<td>One Two Testing, 1985<sup class="fn"><a href="#src-292" data-n="292">292</a></sup></td>
+</tr>
+<tr>
+<td>Oberheim</td>
+<td>96</td>
+<td>One Two Testing, 1985<sup class="fn"><a href="#src-292" data-n="292">292</a></sup></td>
+</tr>
+<tr>
+<td>Fairlight</td>
+<td>192</td>
+<td>One Two Testing, 1985<sup class="fn"><a href="#src-292" data-n="292">292</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Korg is the awkward one. Electronics &amp; Music Maker listed the company at 24 in January 1985, then in February put its KPR-77, DDM-110 and DDM-220 at 48.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-291" data-n="291">291</a></sup> A later hobbyist reference puts most Korg gear at 48.<sup class="fn"><a href="#src-284" data-n="284">284</a></sup> Korg sold the cure as well: the KMS-30 box had a 24/48 switch on each sync socket.<sup class="fn"><a href="#src-291" data-n="291">291</a></sup></p>
+<h3 id="who-invented-midi-and-when-was-it-first-shown">Who invented MIDI, and when was it first shown?<a class="anchor" href="#who-invented-midi-and-when-was-it-first-shown" aria-label="Link to this">#</a></h3>
+<p>MIDI came out of a chain of conversations among rivals, with Ikutaro Kakehashi of Roland and Dave Smith of Sequential Circuits at either end. Kakehashi raised the idea of a standard with Tom Oberheim at a Chicago trade show in June 1981, and Oberheim pointed him to Smith.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup> That October Smith and Chet Wood presented a paper on a "Universal Synthesizer Interface" to the Audio Engineering Society.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup></p>
+<p>The early proposal had no beat in it. That October the Japanese companies told Smith it had no clock, no sync and no way to start or stop a sequence, in a response written by Korg's Mieda.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup> In December 1981 Tadao Kikumoto recommended adding tempo, start and stop messages.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup></p>
+<p>The public debut came at the Winter NAMM show of January 21-23, 1983, where a Sequential Prophet-600 was cabled to a Roland Jupiter-6.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup> Smith admitted nobody was sure it would work.<sup class="fn"><a href="#src-293" data-n="293">293</a></sup> The specification was free to use. The aim, Smith told NPR, was something everyone could agree on, and "then we wanted to give it away."<sup class="fn"><a href="#src-294" data-n="294">294</a></sup></p>
+<h3 id="what-does-a-midi-clock-message-contain">What does a MIDI clock message contain?<a class="anchor" href="#what-does-a-midi-clock-message-contain" aria-label="Link to this">#</a></h3>
+<p>Almost nothing. Timing Clock is a single message sent 24 times per quarter note, and the receiver works out the tempo from how fast the messages arrive.<sup class="fn"><a href="#src-295" data-n="295">295</a></sup> At 120 beats per minute that means one every 20.8 milliseconds.</p>
+<p>Four companions do the steering:<sup class="fn"><a href="#src-295" data-n="295">295</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What it tells the receiver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start</td>
+<td>Play from the top</td>
+</tr>
+<tr>
+<td>Stop</td>
+<td>Stop</td>
+</tr>
+<tr>
+<td>Continue</td>
+<td>Carry on from where it stopped</td>
+</tr>
+<tr>
+<td>Song Position Pointer</td>
+<td>Jump to a point, counted in steps of six clocks</td>
+</tr>
+</tbody>
+</table>
+<p>Six clocks make a 16th note, so a 4/4 bar is 96 clocks or 16 pointer steps.<sup class="fn"><a href="#src-296" data-n="296">296</a></sup> The clock never says "120 BPM", never names the bar and never mentions the time of day. MIDI Time Code covers that last job. It sends hours, minutes, seconds and frames in quarter-frame pieces, takes two full frames to spell out one position, and knows nothing about tempo.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup> The frame rates behind it have <a href="/timecode/">their own chapter</a>.</p>
+<h3 id="how-tight-is-midi-clock">How tight is MIDI clock?<a class="anchor" href="#how-tight-is-midi-clock" aria-label="Link to this">#</a></h3>
+<p>It depends far more on who is sending it than on the format. E-RM, a Berlin company that developed its own hardware clock, ran five-minute tests at 120 beats per minute in 2014 with one copy of Ableton Live following another. The follower's beats wandered across a window more than 10 milliseconds wide.<sup class="fn"><a href="#src-297" data-n="297">297</a></sup> With E-RM's clock in charge and a professional MIDI receiver, the spread shrank to about a fifth of a millisecond.<sup class="fn"><a href="#src-297" data-n="297">297</a></sup> Those are a maker's figures for its own product.</p>
+<p>Independent numbers point the same way. Harvey Mudd College researchers measured MIDI timing on 11 combinations of computer, operating system and interface, and the worst-case jitter on an unloaded machine ran from 2 to 25.4 milliseconds.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup> Sound On Sound's August 2026 review of a clock plug-in found beat-to-beat wobble below a microsecond over a five-pin cable. Over USB, in what the reviewer called limited tests, the same plug-in strayed by 1.3 milliseconds on more than half the beats, where Bitwig's own clock did not.<sup class="fn"><a href="#src-299" data-n="299">299</a></sup></p>
+<p>Jitter is the beat shivering around the right spot. Drift is two free-running clocks sliding apart, and it only gets worse with time. A constant delay is the friendliest fault, because it can be dialed out: Live has a MIDI Clock Sync Delay setting, adjusted by ear until two percussive parts line up.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup></p>
+<p>Wireless adds its own trouble. A 2019 study clocked a round trip at 29.9 milliseconds over Bluetooth against 4.3 over USB, and the Bluetooth figure varied far more from one trip to the next.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup> Each Bluetooth message carries a millisecond timestamp, so a receiver can at least restore the original spacing.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup></p>
+<p>Network MIDI 2.0, ratified in November 2024, quotes typical delays under 1 millisecond on Ethernet and under 5 on Wi-Fi. Its first version defines no clock of its own.<sup class="fn"><a href="#src-302" data-n="302">302</a></sup></p>
+<p>MIDI 2.0 also brought jitter reduction timestamps, an optional system in which the sender stamps messages in units of 1/31,250 of a second and restates its own time at least every 250 milliseconds.<sup class="fn"><a href="#src-303" data-n="303">303</a></sup> It repairs uneven arrival and leaves plain lateness alone.<sup class="fn"><a href="#src-304" data-n="304">304</a></sup> Windows 11 gained MIDI 2.0 support in February 2026, with network MIDI still in preview.<sup class="fn"><a href="#src-305" data-n="305">305</a></sup> The old clock message is still in the new format.<sup class="fn"><a href="#src-303" data-n="303">303</a></sup></p>
+<h3 id="how-did-people-sync-drum-machines-to-tape">How did people sync drum machines to tape?<a class="anchor" href="#how-did-people-sync-drum-machines-to-tape" aria-label="Link to this">#</a></h3>
+<p>They recorded the clock as sound. Frequency shift keying turned the pulses into two alternating tones, usually printed on the highest-numbered track.<sup class="fn"><a href="#src-296" data-n="296">296</a></sup> Linn skipped the tones and put its clock straight on the tape, and Oberheim and Roland chose different tones, so their tapes couldn't be swapped.<sup class="fn"><a href="#src-292" data-n="292">292</a></sup></p>
+<p>Plain FSK had one maddening limit. As Paul White explained in 1989, it told the sequencer how fast to run but never where in the song it was, so every overdub meant rewinding to the start.<sup class="fn"><a href="#src-306" data-n="306">306</a></sup> Smart FSK hid Song Position Pointers in the tones so a sequencer could catch up from mid-song, an idea White thought JL Cooper had probably brought out first.<sup class="fn"><a href="#src-306" data-n="306">306</a></sup> The tempo was still frozen at the moment of recording.<sup class="fn"><a href="#src-307" data-n="307">307</a></sup></p>
+<p>SMPTE boxes went further by reading absolute position and calculating the beat from it. JL Cooper's PPS-100, reviewed in June 1989 at £565, took timecode in and gave out MIDI clock, song position, MIDI Time Code, DIN sync or raw pulses at 24, 48 or 96 per quarter note.<sup class="fn"><a href="#src-308" data-n="308">308</a></sup> Locking the recorders to each other was <a href="https://tape.cold.fyi/">its own headache</a>.</p>
+<h3 id="what-did-roger-linn-mean-by-swing-and-resolution">What did Roger Linn mean by swing and resolution?<a class="anchor" href="#what-did-roger-linn-mean-by-swing-and-resolution" aria-label="Link to this">#</a></h3>
+<p>Swing, on Linn's machines, is a delay applied to every second 16th note, given as a percentage. At 50% the notes are even, and at 66% they make a perfect triplet.<sup class="fn"><a href="#src-309" data-n="309">309</a></sup> Resolution decides which settings exist at all. The LM-1 divided a quarter note into 48 parts, which allowed 50, 54, 58, 60, 62, 66, 70 and 75%.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup></p>
+<p>"I discovered both swing and note quantizing by accident," Linn told Attack Magazine.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup> To save expensive memory his prototype stored only 16th notes, so a sloppy performance came back perfectly in time. He decided the bug was a feature and named it timing correct.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup> What listeners do with those few milliseconds is covered in <a href="/body/">the body chapter</a>.</p>
+<h3 id="how-is-ableton-link-different-from-midi-clock">How is Ableton Link different from MIDI clock?<a class="anchor" href="#how-is-ableton-link-different-from-midi-clock" aria-label="Link to this">#</a></h3>
+<p>Link has no leader. Every app on the network shares a tempo, a beat and a position within the bar, and anyone can change the speed for everybody.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> "Anyone can join or leave without disrupting the session," Ableton's documentation says.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> MIDI clock, by contrast, is one sender and a row of obedient receivers.</p>
+<p>It reached the public inside Live 9.6 on February 3, 2016, after a spell in beta and in selected iOS apps.<sup class="fn"><a href="#src-311" data-n="311">311</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-312" data-n="312">312</a></sup> That September Ableton opened the source code, with Reason, Serato DJ and Max the next desktop programs to build it in.<sup class="fn"><a href="#src-313" data-n="313">313</a></sup> Newer versions can share start and stop too.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<h3 id="which-box-should-be-the-master-clock">Which box should be the master clock?<a class="anchor" href="#which-box-should-be-the-master-clock" aria-label="Link to this">#</a></h3>
+<p>There is no rule, only a preference: one device sends, everything else listens. Retailer Sweetwater's guide says the computer can drive the hardware or a single instrument can drive the lot, depending on what works.<sup class="fn"><a href="#src-314" data-n="314">314</a></sup> The case for dedicated hardware is the jitter figures above. The case for the computer is that the song already lives there.</p>
+<p>The words are shifting faster than the habit. In June 2020 Peter Kirn of CDM urged makers to drop "master" and "slave", suggesting leader and follower for clocks, and noted that Ableton and Propellerhead had already begun moving away from them.<sup class="fn"><a href="#src-315" data-n="315">315</a></sup> Eight days later he had come round to plain "in" and "out", joking that "leader" is best not translated into German, and reported that Sequential had put the pair in its firmware.<sup class="fn"><a href="#src-316" data-n="316">316</a></sup> That September the MIDI Manufacturers Association said it was removing some "culturally insensitive language" from older MIDI specifications, without naming the words.<sup class="fn"><a href="#src-317" data-n="317">317</a></sup> Live's current manual calls the sender a host and the receiver a sync device.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>How many MIDI clocks are in a quarter note?</dt><dd>24. A bar of 4/4 has 96, and Song Position Pointer counts in steps of six.</dd><dt>Does MIDI clock send the tempo?</dt><dd>Not as a number. The receiver works it out from how fast the clock messages arrive.</dd><dt>Is DIN sync the same as MIDI?</dt><dd>No. They share a five-pin plug, but DIN sync carries only a start/stop line and clock pulses, and the two are not compatible without a converter.</dd><dt>What is the difference between MIDI clock and MIDI Time Code?</dt><dd>MIDI clock follows the tempo of the music. MIDI Time Code gives a position in hours, minutes, seconds and frames and carries no tempo.</dd><dt>Does Ableton Link have a master?</dt><dd>No. Anyone in the session can change the tempo and the others follow, and apps can join or leave without stopping it.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=click.cold.fyi%20-%20midi">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/timecode/"><span>Previous</span>01:00:00:00</a><a class="nx" href="/show/"><span>Next</span>Who follows whom</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-8" value="8"><a href="https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code" rel="noopener" target="_blank">Sound On Sound: SMPTE &amp; MTC (MIDI Time Code)</a></li><li id="src-10" value="10"><a href="https://ableton.github.io/link" rel="noopener" target="_blank">Ableton: Link Documentation</a></li><li id="src-271" value="271"><a href="https://si.edu/object/rhythmicon%3Anmah_606700" rel="noopener" target="_blank">Smithsonian Institution: Rhythmicon</a></li><li id="src-272" value="272"><a href="https://daily.redbullmusicacademy.com/2015/06/rhythmicon-feature" rel="noopener" target="_blank">Red Bull Music Academy Daily: The Legend of the Rhythmicon, the World&#x27;s First Drum Machine</a></li><li id="src-273" value="273"><a href="https://vintagesynth.com/chamberlin/rhythmate" rel="noopener" target="_blank">Vintage Synth Explorer: Chamberlin Rhythmate</a></li><li id="src-274" value="274"><a href="https://blog.sciencemuseum.org.uk/in-search-of-the-beat/" rel="noopener" target="_blank">Science Museum Blog: In Search Of The Beat</a></li><li id="src-275" value="275"><a href="https://collections.nmc.ca/objects/334/wurlitzer-sideman" rel="noopener" target="_blank">National Music Centre: Wurlitzer SideMan</a></li><li id="src-276" value="276"><a href="https://www.raymondscott.net/?p=1498" rel="noopener" target="_blank">RaymondScott.net: Circle Machines and Sequencers: The Untold History of Raymond Scott&#x27;s Electronica</a></li><li id="src-277" value="277"><a href="https://raymondscott.blogspot.com/2012/05/bob-moogs-memories-of-raymond-scott.html" rel="noopener" target="_blank">The Raymond Scott Archives: BOB MOOG&#x27;s memories of his friend and colleague Raymond Scott</a></li><li id="src-278" value="278"><a href="https://www.modularsynthesis.com/moog/960/960.htm" rel="noopener" target="_blank">ModularSynthesis: 960 Sequential Controller</a></li><li id="src-279" value="279"><a href="https://doepfer.de/a100_man/a100t_e.htm" rel="noopener" target="_blank">Doepfer: Technical Details A-100</a></li><li id="src-280" value="280"><a href="https://www.analoguehaven.com/doepfer/a-160/manual.pdf" rel="noopener" target="_blank">Doepfer: System A - 100 Clock Divider A-160</a></li><li id="src-281" value="281"><a href="https://www.soundonsound.com/techniques/sync-outside-box" rel="noopener" target="_blank">Sound On Sound: Sync Outside The Box</a></li><li id="src-282" value="282"><a href="https://korg.com/se/products/dj/volca_beats/page_2.php" rel="noopener" target="_blank">Korg: Specifications, volca beats - ANALOGUE RHYTHM MACHINE</a></li><li id="src-283" value="283"><a href="https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications" rel="noopener" target="_blank">Roland: TR-808: Technical Specifications</a></li><li id="src-284" value="284"><a href="https://ladyada.net/wiki/_export/xhtml/x0x/dinsync" rel="noopener" target="_blank">ladyada.net: The Din Sync Standard</a></li><li id="src-285" value="285"><a href="https://articles.roland.com/?p=75463" rel="noopener" target="_blank">Roland Articles: CR-78: The Whole Story</a></li><li id="src-286" value="286"><a href="https://support.roland.com/hc/en-us/articles/201934399-CR-78-Technical-Specifications" rel="noopener" target="_blank">Roland: CR-78: Technical Specifications</a></li><li id="src-287" value="287"><a href="https://notebook.zoeblade.com/CR-78.html" rel="noopener" target="_blank">Zoe Blade&#x27;s notebook: CR-78</a></li><li id="src-288" value="288"><a href="https://www.roland.com/global/promos/909day/" rel="noopener" target="_blank">Roland: The TR-909 Story</a></li><li id="src-289" value="289"><a href="https://www.muzines.co.uk/articles/everything-but-the-kitchen/8998?theme=1" rel="noopener" target="_blank">Electronics &amp; Music Maker (January 1985): Everything but the Kitchen... (Part 3)</a></li><li id="src-290" value="290"><a href="https://www.theregister.com/2013/08/28/midi_daddy_dave_smith_talk_to_el_reg/?page=1" rel="noopener" target="_blank">The Register: MIDI daddy Dave Smith: &#x27;30 years of version 1.0 shows we got it right&#x27;</a></li><li id="src-291" value="291"><a href="https://www.muzines.co.uk/articles/korg-kms30/1800" rel="noopener" target="_blank">Electronics &amp; Music Maker (February 1985): Korg KMS30</a></li><li id="src-292" value="292"><a href="https://www.muzines.co.uk/articles/when-is-sync/11830" rel="noopener" target="_blank">One Two Testing (August 1985): When Is Sync</a></li><li id="src-293" value="293"><a href="https://midi.org/?p=1120" rel="noopener" target="_blank">The MIDI Association: MIDI History Chapter 6-MIDI Begins 1981-1983</a></li><li id="src-294" value="294"><a href="https://www.npr.org/sections/therecord/2013/05/12/182874125/the-midi-revolution-synthesizing-music-for-the-masses" rel="noopener" target="_blank">NPR: The MIDI Revolution: Synthesizing Music For The Masses</a></li><li id="src-295" value="295"><a href="https://midi.org/?p=96" rel="noopener" target="_blank">The MIDI Association: Summary of MIDI 1.0 Messages</a></li><li id="src-296" value="296"><a href="https://www.muzines.co.uk/articles/rock-around-the-clocks/9452" rel="noopener" target="_blank">Sound On Sound (July 1992): Rock Around The Clocks</a></li><li id="src-297" value="297"><a href="https://www.e-rm.de/data/E-RM_report_Jitter_02_14_EN.pdf" rel="noopener" target="_blank">E-RM: The Impact of Clock Jitter on MIDI syncable DAWs</a></li><li id="src-298" value="298"><a href="https://www.cs.hmc.edu/~bthom/publications/ICMC_04.pdf" rel="noopener" target="_blank">Harvey Mudd College: An In-Depth Analysis of Real-Time MIDI Performance</a></li><li id="src-299" value="299"><a href="https://www.soundonsound.com/reviews/rapid-flow-omniclock" rel="noopener" target="_blank">Sound On Sound: Rapid Flow Omniclock</a></li><li id="src-300" value="300"><a href="https://www.ableton.com/en/live-manual/12/synchronizing-with-link-tempo-follower-and-midi" rel="noopener" target="_blank">Ableton: Synchronizing with Link, Tempo Follower, and MIDI (Reference Manual Version 12)</a></li><li id="src-301" value="301"><a href="https://www.nime.org/proceedings/2019/nime2019_paper006.pdf" rel="noopener" target="_blank">NIME 2019: Practical Considerations for MIDI over Bluetooth Low Energy as a Wireless Interface</a></li><li id="src-302" value="302"><a href="https://midi.org/?p=4322" rel="noopener" target="_blank">The MIDI Association: Network MIDI 2.0 (UDP) Overview</a></li><li id="src-303" value="303"><a href="https://amei.or.jp/midistandardcommittee/MIDI2.0/MIDI2.0-DOCS/M2-104-UM_v1-1-1_UMP_and_MIDI_2-0_Protocol_Specification.pdf" rel="noopener" target="_blank">MIDI Association / AMEI: Universal MIDI Packet (UMP) Format and MIDI 2.0 Protocol, version 1.1.1</a></li><li id="src-304" value="304"><a href="https://midi.org/?p=442" rel="noopener" target="_blank">The MIDI Association: Details about MIDI 2.0, MIDI-CI, Profiles and Property Exchange (Updated June, 2023)</a></li><li id="src-305" value="305"><a href="https://blogs.windows.com/windowsexperience/2026/02/17/making-music-with-midi-just-got-a-real-boost-in-windows-11/" rel="noopener" target="_blank">Windows Experience Blog: Making music with MIDI just got a real boost in Windows 11</a></li><li id="src-306" value="306"><a href="https://www.muzines.co.uk/articles/sync-explained/1387" rel="noopener" target="_blank">Home &amp; Studio Recording (March 1989): Sync Explained</a></li><li id="src-307" value="307"><a href="https://www.soundonsound.com/reviews/philip-rees-ts1" rel="noopener" target="_blank">Sound On Sound: Philip Rees TS1</a></li><li id="src-308" value="308"><a href="https://www.muzines.co.uk/articles/j-l-cooper-pps100/4567" rel="noopener" target="_blank">Sound On Sound (June 1989): J.L. Cooper PPS100</a></li><li id="src-309" value="309"><a href="https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/" rel="noopener" target="_blank">Attack Magazine: Roger Linn On Swing, Groove &amp; The Magic Of The MPC&#x27;s Timing</a></li><li id="src-310" value="310"><a href="https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/2/" rel="noopener" target="_blank">Attack Magazine: Roger Linn On Swing, Groove &amp; The Magic Of The MPC&#x27;s Timing (page 2)</a></li><li id="src-311" value="311"><a href="https://www.ableton.com/en/blog/link-now-available-in-live/" rel="noopener" target="_blank">Ableton: Ableton Link: now available in Live 9</a></li><li id="src-312" value="312"><a href="https://factmag.com/2016/02/03/ableton-live-9-6-released-link" rel="noopener" target="_blank">FACT: Ableton Live 9.6 released</a></li><li id="src-313" value="313"><a href="https://www.ableton.com/en/blog/link-now-available-for-desktop-apps/" rel="noopener" target="_blank">Ableton: Link is now available for desktop apps</a></li><li id="src-314" value="314"><a href="https://www.sweetwater.com/insync/how-to-sync-midi-devices/" rel="noopener" target="_blank">Sweetwater: How to Sync MIDI Devices</a></li><li id="src-315" value="315"><a href="https://cdm.link/2020/06/lets-dump-master-slave-terms/" rel="noopener" target="_blank">CDM: Let&#x27;s dump master-slave terms: they&#x27;re vague, horrible, and we&#x27;re better off without them</a></li><li id="src-316" value="316"><a href="https://cdm.link/2020/06/start-making-sense-just-use-in-and-out-for-midi-clock-if-in-doubt/" rel="noopener" target="_blank">CDM: Start making sense: just use &#x27;in&#x27; and &#x27;out&#x27; for MIDI clock, if in doubt</a></li><li id="src-317" value="317"><a href="https://midi.org/?p=862" rel="noopener" target="_blank">The MIDI Association: The MMA adopts 8 new MIDI 2.0 specifications</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li><li><a href="https://horn.cold.fyi/">The Horn</a> <span>- how horns work and what they mean</span></li><li><a href="https://mirrorball.cold.fyi/">The Mirror Ball</a> <span>- how mirror balls work</span></li><li><a href="https://banned.cold.fyi/">Banned in Boston</a> <span>- strange Massachusetts laws, checked</span></li><li><a href="https://laugh.cold.fyi/">The Laugh</a> <span>- how laugh tracks and audiences work</span></li><li><a href="https://countdown.cold.fyi/">The Countdown</a> <span>- why we count backward</span></li><li><a href="https://jingle.cold.fyi/">The Jingle</a> <span>- how radio jingles work</span></li><li><a href="https://truck.cold.fyi/">The Truck</a> <span>- how ice cream truck music works</span></li><li><a href="https://testcard.cold.fyi/">The Test Card</a> <span>- what TV showed when nothing was on</span></li><li><a href="https://chime.cold.fyi/">The Chime</a> <span>- how short sounds work</span></li><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, standards body, venue or artist named here. General information.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 421 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=click.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "Paper" : "Screen"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("click-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["si", "#signals"], ["te", "#tempos"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* two inks: blue is the click, red is you. Land together and they print black. Everything is timed on the audio clock. */
+  var ck = $("ck");
+  if (ck) {
+    var go = $("ck-go"), pad = $("ck-pad"), dial = $("ck-bpm"), num = $("ck-n"), word = $("ck-w"), hide = $("ck-hide"), title = $("ck-title"), cv = $("ck-c"), cx = cv.getContext("2d"), marks = $("ck-m");
+    /* the numbers on a wind-up metronome: steps of 2, 3, 4, 6, then 8 */
+    var STEPS = []; [[40, 60, 2], [60, 72, 3], [72, 120, 4], [120, 144, 6], [144, 209, 8]].forEach(function (r) { for (var b = r[0]; b < r[1]; b += r[2]) STEPS.push(b); });
+    var ac = null, bus = null, bpm = 100, on = false, t0 = 0, nextN = 0, timer = 0, taps = [], errs = [], raf = 0, W = 0, H = 0, D = 1, quiet = false, lastTap = 0, calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    dial.max = STEPS.length - 1; dial.value = STEPS.indexOf(100);
+    function gap() { return 60 / bpm; }
+    function lag() { return ac ? (ac.outputLatency || ac.baseLatency || 0) : 0; }
+    /* what the listener is hearing right now, on the audio clock */
+    function clock(ms) { return ac.currentTime - lag() - (performance.now() - (ms || performance.now())) / 1000; }
+    function tick(t, hi) {
+      var o = ac.createOscillator(), g = ac.createGain(), f = ac.createBiquadFilter(); o.type = "square"; o.frequency.setValueAtTime(hi ? 2400 : 1700, t); o.frequency.exponentialRampToValueAtTime(hi ? 1500 : 1050, t + .012);
+      f.type = "bandpass"; f.frequency.value = hi ? 2300 : 1700; f.Q.value = 1.4; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(hi ? .95 : .7, t + .001); g.gain.exponentialRampToValueAtTime(.001, t + .045); o.connect(f); f.connect(g); g.connect(bus); o.start(t); o.stop(t + .06);
+    }
+    /* with the click hidden you get four bars of it, then four bars alone */
+    function silent(n) { return quiet && n >= 0 && Math.floor(n / 16) % 2 === 1; }
+    function feed() { while (t0 + nextN * gap() < ac.currentTime + .12) { if (!silent(nextN)) tick(Math.max(ac.currentTime, t0 + nextN * gap()), nextN % 4 === 0); nextN++; } }
+    function start() {
+      if (!ac) { var K = window.AudioContext || window.webkitAudioContext; if (!K) return; ac = new K({latencyHint: "interactive"}); bus = ac.createGain(); bus.gain.value = .8; bus.connect(ac.destination); }
+      ac.resume(); on = true; t0 = ac.currentTime + .15; nextN = 0; taps = []; errs = []; feed(); timer = setInterval(feed, 25); show(); loop();
+    }
+    function stop() { on = false; clearInterval(timer); show(); }
+    function tap(ms) {
+      if (!on) { start(); return; } var t = clock(ms); if (t - lastTap < .09) return; lastTap = t; var n = Math.round((t - t0) / gap()), e = t - (t0 + n * gap()); if (n < 0) return;
+      taps.push({t: t, e: e}); if (taps.length > 64) taps.shift(); errs.push(e); if (errs.length > 8) errs.shift(); show();
+    }
+    function mean() { return errs.reduce(function (a, b) { return a + b; }, 0) / (errs.length || 1); }
+    function show() {
+      go.textContent = on ? "Stop" : "Start"; go.setAttribute("aria-pressed", on); num.textContent = bpm; dial.setAttribute("aria-valuetext", bpm + " beats per minute");
+      var m = mean(), ms = Math.round(m * 1000), last = errs.length ? Math.round(errs[errs.length - 1] * 1000) : 0;
+      word.innerHTML = !on ? "Tap along" : !errs.length ? "Now tap" : Math.abs(last) < 10 ? "<b class=\"ok\">On it</b>" : "<b class=\"" + (last < 0 ? "red" : "blue") + "\">" + Math.abs(last) + " ms</b> " + (last < 0 ? "early" : "late");
+      /* the title is printed the same way: red slides by your average error */
+      title.style.setProperty("--off", (errs.length ? Math.max(-60, Math.min(60, ms)) / 60 * .16 : -.045).toFixed(3) + "em");
+    }
+    function draw() {
+      var c = cx, k = getComputedStyle(ck), blue = k.getPropertyValue("--ink-b"), red = k.getPropertyValue("--ink-r"), mix = k.getPropertyValue("--mix").trim() || "multiply"; c.setTransform(D, 0, 0, D, 0, 0); c.globalCompositeOperation = "source-over"; c.clearRect(0, 0, W, H); c.globalCompositeOperation = mix;
+      var t = on ? clock() : 0, g = gap(), px = Math.max(74, Math.min(150, W / 7)) / g, me = W * .72, bw = Math.min(26, px * g * .2);
+      if (!on) t = t0 = 0;
+      for (var n = Math.floor((t - me / px) / g) - 1, z = Math.ceil((t + (W - me) / px) / g) + 1; n <= z; n++) {
+        if (on && n < 0) continue; if (silent(n) && t0 + n * g > t0 - 1) { c.globalAlpha = .12; } else c.globalAlpha = 1; var x = me + (t0 + n * g - t) * px, big = ((n % 4) + 4) % 4 === 0; c.fillStyle = blue; c.fillRect(x - bw / 2, big ? 0 : H * .22, bw, big ? H : H * .78);
+      }
+      c.globalAlpha = 1; c.fillStyle = red; if (!on) for (n = -6; n < 4; n++) { var w = [0, .05, -.06, .02, 0, .09, -.03][(n + 7) % 7]; c.fillRect(me + (n * g + w) * px - bw / 2, n % 4 === 0 ? 0 : H * .22, bw, n % 4 === 0 ? H : H * .78); }
+      taps.forEach(function (p) { var x = me + (p.t - t) * px; if (x > -bw && x < W + bw) { var b = Math.round((p.t - t0) / g) % 4 === 0; c.fillRect(x - bw / 2, b ? 0 : H * .22, bw, b ? H : H * .78); } });
+      c.globalCompositeOperation = "source-over"; c.fillStyle = k.getPropertyValue("--ink"); c.fillRect(me - 1, 0, 2, H);
+    }
+    function loop() { cancelAnimationFrame(raf); (function f() { draw(); if (on && document.hidden) stop(); if (on) raf = requestAnimationFrame(f); })(); }
+    function size() { var b = cv.getBoundingClientRect(); W = b.width; H = b.height; D = Math.min(2, window.devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; draw(); }
+    go.addEventListener("click", function () { if (on) { stop(); draw(); } else start(); });
+    pad.addEventListener("pointerdown", function (e) { e.preventDefault(); tap(e.timeStamp); pad.classList.add("hit"); setTimeout(function () { pad.classList.remove("hit"); }, 70); });
+    pad.addEventListener("keydown", function (e) { if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!e.repeat) tap(e.timeStamp); } });
+    dial.addEventListener("input", function () { bpm = STEPS[+dial.value]; if (on) { t0 = ac.currentTime + .12; nextN = 0; taps = []; errs = []; } show(); draw(); });
+    hide.addEventListener("click", function () { quiet = !quiet; hide.setAttribute("aria-pressed", quiet); if (on) { t0 = ac.currentTime + .15; nextN = 0; taps = []; errs = []; } show(); draw(); });
+    ck.probe = function () { return {errs: errs.slice(), t0: t0, gap: gap(), now: ac ? clock() : 0, lag: lag()}; }; /* for the test */
+    if (window.ResizeObserver) new ResizeObserver(size).observe(cv); else window.addEventListener("resize", size);
+    var tw = new MutationObserver(draw); tw.observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+    show(); size();
+  }
+
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

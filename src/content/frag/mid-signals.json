@@ -1,0 +1,272 @@
+[
+ {
+  "name": "Rhythmicon",
+  "year": "c. 1931",
+  "kind": "Mechanical",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "Light through spinning perforated discs plays overtone-ratio rhythms, one per key.",
+  "source_url": "https://si.edu/object/rhythmicon%3Anmah_606700"
+ },
+ {
+  "name": "Chamberlin Rhythmate",
+  "year": "1949",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "Not stated",
+  "detail": "A tape loop of 14 drum patterns whose tempo follows tape speed.",
+  "source_url": "https://vintagesynth.com/chamberlin/rhythmate"
+ },
+ {
+  "name": "Wurlitzer SideMan",
+  "year": "c. 1959",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "36 to 195 beats per minute",
+  "detail": "A rotating arm over contacts, with a rod that sets the tempo by hand.",
+  "source_url": "https://collections.nmc.ca/objects/334/wurlitzer-sideman"
+ },
+ {
+  "name": "Raymond Scott Circle Machine",
+  "year": "c. 1959",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "Not stated",
+  "detail": "A photocell turning above a ring of lamps; Scott used it on commercial jingles.",
+  "source_url": "https://www.raymondscott.net/?p=1498"
+ },
+ {
+  "name": "Moog 960 clock",
+  "year": "1968 (parts date on one unit)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Oscillator up to just over 400 Hz",
+  "detail": "The sequencer's own oscillator steps modular patterns; two units make 16 steps.",
+  "source_url": "https://www.modularsynthesis.com/moog/960/960.htm"
+ },
+ {
+  "name": "Doepfer A-100 clock, gate and trigger",
+  "year": "",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "0 to 5 volt square-edged signals that step sequencers and fire envelopes in modular systems.",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "name": "Doepfer A-160 clock divider",
+  "year": "",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Divides by 2, 4, 8, 16, 32 and 64",
+  "detail": "Turns one modular clock into six slower ones.",
+  "source_url": "https://www.analoguehaven.com/doepfer/a-160/manual.pdf"
+ },
+ {
+  "name": "Roland CR-78 clock in and trigger out",
+  "year": "1978",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "Lets the programmable rhythm box sync with electronic studio gear.",
+  "source_url": "https://articles.roland.com/?p=75463"
+ },
+ {
+  "name": "Roland TR-808 trigger outputs",
+  "year": "1981-1983 (production)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "20 ms pulse at 15 volts",
+  "detail": "Fires other gear from the cowbell, clap and accent parts.",
+  "source_url": "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications"
+ },
+ {
+  "name": "Roland DIN sync",
+  "year": "1981-1983 (TR-808 production)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo, start and stop",
+  "rate": "24 pulses per quarter note",
+  "detail": "Links Roland drum machines and sequencers such as the TR-606, TR-808 and MC-202.",
+  "source_url": "https://www.muzines.co.uk/articles/korg-kms30/1800"
+ },
+ {
+  "name": "Korg drum machine sync",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "48 pulses per quarter note",
+  "detail": "Used by the KPR-77, DDM-110 and DDM-220; the same magazine had listed Korg at 24 a month earlier.",
+  "source_url": "https://www.muzines.co.uk/articles/korg-kms30/1800"
+ },
+ {
+  "name": "Linn clock",
+  "year": "1985 (as listed)",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "48 pulses per quarter note",
+  "detail": "A Linn drum machine's clock, recorded straight to tape.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "Oberheim clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "96 pulses per quarter note",
+  "detail": "Oberheim's own drum machine and sequencer clock.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "PPG clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "64 pulses per quarter note",
+  "detail": "PPG's own clock rate.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "Fairlight clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "192 pulses per quarter note",
+  "detail": "The clock rate listed for the Fairlight.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "MIDI Timing Clock",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "24 per quarter note",
+  "detail": "Keeps drum machines, sequencers and software at one tempo.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "MIDI Start, Stop and Continue",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Start and stop",
+  "rate": "Not stated",
+  "detail": "Transport messages that go with the clock.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "MIDI Song Position Pointer",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Position",
+  "rate": "One step per six clocks",
+  "detail": "Tells a sequencer where in the song to pick up.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "MIDI Time Code",
+  "year": "1996 (as described)",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Four quarter-frame messages per frame",
+  "detail": "Carries SMPTE-style position over MIDI for sequencers working to picture or tape.",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "name": "FSK tape sync",
+  "year": "1989 (as described)",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "Not stated",
+  "detail": "Two alternating tones on a tape track run a sequencer from the top of the song.",
+  "source_url": "https://www.muzines.co.uk/articles/sync-explained/1387"
+ },
+ {
+  "name": "Smart FSK (JL Cooper PPS-1)",
+  "year": "1987 (as described)",
+  "kind": "Audio",
+  "carries": "Tempo, position",
+  "rate": "Not stated",
+  "detail": "Adds position data to FSK so home studios can start a tape mid-song.",
+  "source_url": "https://www.muzines.co.uk/articles/poor-persons-smpte/2534"
+ },
+ {
+  "name": "JL Cooper PPS-100",
+  "year": "1989 (as reviewed)",
+  "kind": "Film and video",
+  "carries": "Tempo, position",
+  "rate": "24, 48 or 96 pulses per quarter note",
+  "detail": "Reads SMPTE/EBU timecode and puts out MIDI clock, song position, MIDI Time Code, DIN sync and pulses.",
+  "source_url": "https://www.muzines.co.uk/articles/j-l-cooper-pps100/4567"
+ },
+ {
+  "name": "Korg Volca sync",
+  "year": "2023 (as described)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "2 pulses per quarter note",
+  "detail": "A 3.5 mm analog pulse chaining Volcas and other small synths.",
+  "source_url": "https://www.soundonsound.com/techniques/sync-outside-box"
+ },
+ {
+  "name": "RTP-MIDI",
+  "year": "2011 (RFC 6295)",
+  "kind": "Network",
+  "carries": "Tempo, position, start and stop",
+  "rate": "Not stated",
+  "detail": "Carries timestamped MIDI commands over IP networks and repairs losses with a recovery journal.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6295"
+ },
+ {
+  "name": "Ableton Link",
+  "year": "2016 (in Live 9.6)",
+  "kind": "Network",
+  "carries": "Tempo, position, start and stop",
+  "rate": "Not stated",
+  "detail": "Music apps on one network share tempo, beat and phase with no leader; start and stop are optional.",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "name": "MIDI 2.0 jitter reduction timestamps",
+  "year": "2023 (version 1.1.1)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "Ticks of 1/31,250 second",
+  "detail": "Optional time stamps that let receivers restore the sender's spacing.",
+  "source_url": "https://amei.or.jp/midistandardcommittee/MIDI2.0/MIDI2.0-DOCS/M2-104-UM_v1-1-1_UMP_and_MIDI_2-0_Protocol_Specification.pdf"
+ },
+ {
+  "name": "Technics SL-1200MK2 strobe dots",
+  "year": "1979",
+  "kind": "DJ",
+  "carries": "Tempo",
+  "rate": "Rows at +6%, +3.3%, 0 and -3.3%",
+  "detail": "A visual speed gauge on the platter edge, timed by a quartz oscillator.",
+  "source_url": "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf"
+ },
+ {
+  "name": "Traktor Sync",
+  "year": "2002 (Bonedo; Pro Mobile says 2004)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "rate": "Not stated",
+  "detail": "Matches a deck to the tempo and beats of a reference.",
+  "source_url": "https://www.bonedo.de/artikel/native-instruments-traktor-evolution-der-dj-software/"
+ },
+ {
+  "name": "Pro DJ Link and Beat Sync",
+  "year": "2009 (Link), 2012 (nexus Beat Sync)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "rate": "Not stated",
+  "detail": "Ethernet link between Pioneer DJ and AlphaTheta players; also read by lighting and video tools.",
+  "source_url": "https://djtechtools.com/2017/07/19/decoding-pioneer-pro-link-connect-cdjs-ableton-link/"
+ },
+ {
+  "name": "Serato Smart Sync",
+  "year": "2012 (announced)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "rate": "Not stated",
+  "detail": "Locks beatgrids, tempo and bar position between decks, or tempo alone.",
+  "source_url": "https://cdm.link/2012/10/scratch-that-itch-serato-dj-the-future-of-serato-first-integrated-hardware-from-pioneer-gallery/"
+ }
+]

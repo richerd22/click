@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1931",
+  "label": "The Rhythmicon",
+  "detail": "Leon Theremin builds a light-and-disc rhythm machine for composer Henry Cowell around this year.",
+  "source_url": "https://si.edu/object/rhythmicon%3Anmah_606700",
+  "era": "1900-1959"
+ },
+ {
+  "date": "1959",
+  "label": "Wurlitzer SideMan",
+  "detail": "A rotating arm sweeps contacts to play rhythms from 36 to 195 beats per minute; the date is approximate.",
+  "source_url": "https://collections.nmc.ca/objects/334/wurlitzer-sideman",
+  "era": "1900-1959"
+ },
+ {
+  "date": "1978",
+  "label": "Roland CR-78",
+  "detail": "Programmable, microprocessor-controlled, with a trigger output and a clock input.",
+  "source_url": "https://articles.roland.com/?p=75463",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1979",
+  "label": "Technics SL-1200MK2",
+  "detail": "The second version of the turntable launches, with a vertical pitch fader.",
+  "source_url": "https://www.technics.com/global/home/technics-dj/history.html",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1981-10",
+  "label": "Universal Synthesizer Interface",
+  "detail": "Dave Smith and Chet Wood present the paper that leads to MIDI at an Audio Engineering Society convention.",
+  "source_url": "https://midi.org/?p=1120",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1983-01",
+  "label": "MIDI in public",
+  "detail": "A Prophet-600 and a Jupiter-6 are connected at the Winter NAMM show.",
+  "source_url": "https://midi.org/?p=1120",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1989-06",
+  "label": "JL Cooper PPS-100 reviewed",
+  "detail": "A box that turns tape timecode into MIDI clock, DIN sync or raw pulses, at £565.",
+  "source_url": "https://www.muzines.co.uk/articles/j-l-cooper-pps100/4567",
+  "era": "1960-1989"
+ },
+ {
+  "date": "2002-10",
+  "label": "Sync in Traktor DJ Studio 2",
+  "detail": "The program reaches shops with a large Sync button under its players, by Bonedo's account.",
+  "source_url": "https://www.bonedo.de/artikel/native-instruments-traktor-evolution-der-dj-software/",
+  "era": "1990-now"
+ },
+ {
+  "date": "2012-09-06",
+  "label": "CDJ-2000 nexus",
+  "detail": "Pioneer announces a club player with Beat Sync and a phase meter.",
+  "source_url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/",
+  "era": "1990-now"
+ },
+ {
+  "date": "2016-02-03",
+  "label": "Ableton Link in Live 9.6",
+  "detail": "Tempo, beat and phase shared over a network with no leader.",
+  "source_url": "https://www.ableton.com/en/blog/link-now-available-in-live/",
+  "era": "1990-now"
+ },
+ {
+  "date": "2024-11",
+  "label": "Network MIDI 2.0",
+  "detail": "The MIDI Association and AMEI ratify MIDI over UDP networks.",
+  "source_url": "https://midi.org/?p=4322",
+  "era": "1990-now"
+ },
+ {
+  "date": "2026-12-10",
+  "label": "Pro DJ Link encryption",
+  "detail": "AlphaTheta's second update on a security vulnerability says the players' traffic is being encrypted.",
+  "source_url": "https://alphatheta.com/en/information/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/",
+  "era": "1990-now"
+ }
+]

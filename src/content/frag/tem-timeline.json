@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1496",
+  "label": "Gaffurius ties the beat to a pulse",
+  "detail": "Practica musicae matches the semibreve to the pulse of a man breathing quietly.",
+  "source_url": "https://www.kazu-classicalguitar.co.uk/essays/tempi/part1/note-values-tactus-mensural-notation",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1752",
+  "label": "Quantz sets tempo by the pulse",
+  "detail": "His treatise hangs four grades of tempo on a pulse of 80 beats a minute.",
+  "source_url": "https://core.ac.uk/download/70972204.pdf",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1817",
+  "label": "Beethoven complains about tempo words",
+  "detail": "He tells Hofrat von Mosel he has long thought of abandoning allegro, andante, adagio and presto.",
+  "source_url": "https://thebeethovenproject.com/how-fast-shall-we-play/",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1826-09-27",
+  "label": "The Ninth gets its marks",
+  "detail": "Beethoven's nephew Karl writes most of the metronome marks into the conversation books.",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:d3f8c956-be7c-4064-bde9-9cdb387fb0a8/files/sp8418p07c",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1880-02",
+  "label": "Brahms dismisses the metronome",
+  "detail": "He tells George Henschel it is of no value for his music or any other.",
+  "source_url": "https://s9.imslp.org/files/imglnks/usimg/0/07/IMSLP161893-PMLP290721-GHenschel_Personal_Recollections_of_Johannes_Brahms_ocr.pdf",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1962-04-06",
+  "label": "Bernstein addresses the audience",
+  "detail": "He explains Glenn Gould's approach to Brahms before conducting it at Carnegie Hall.",
+  "source_url": "https://wnyc.org/story/battling-over-brahms/",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1979-01-06",
+  "label": "BPMs in the disco column",
+  "detail": "James Hamilton starts printing beats per minute with all significant reviews in his Record Mirror disco column.",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1979-02-24",
+  "label": "BPMs on labels",
+  "detail": "Hamilton warns that the BPMs printed on WEA 12-inch labels are not always correct.",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/02/24/february-24-1979-weas-lv-set/",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1993",
+  "label": "Moby releases \"Thousand\"",
+  "detail": "The track clocks in at 1,015 beats per minute.",
+  "source_url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre",
+  "era": "1990-now"
+ },
+ {
+  "date": "2000",
+  "label": "Applause explained",
+  "detail": "Neda and colleagues show that crowds clap half as often when they fall into sync.",
+  "source_url": "https://arxiv.org/pdf/cond-mat/0003001",
+  "era": "1990-now"
+ },
+ {
+  "date": "2011",
+  "label": "Human drift measured",
+  "detail": "Hennig and colleagues find that timing slips in drumming, singing and tapping drift in long, slow patterns.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202537",
+  "era": "1990-now"
+ },
+ {
+  "date": "2026-08-05",
+  "label": "The Halberstadt organ changes chord",
+  "detail": "An A4 pipe takes the Cage chord from seven notes to eight. The next change is set for October 5, 2027.",
+  "source_url": "https://www.euronews.com/culture/2026/08/05/the-longest-musical-composition-in-the-world-changes-chords-for-the-first-time-in-two-year",
+  "era": "1990-now"
+ }
+]

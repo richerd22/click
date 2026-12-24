@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Allegro",
+  "definition": "An Italian tempo word that means merry or lively. Published charts put it anywhere from 109 to 168 beats per minute.",
+  "section": "tempo",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "term": "Andante",
+  "definition": "A walking pace, neither fast nor slow.",
+  "section": "tempo",
+  "source_url": "https://www.classicfm.com/discover-music/musical-terms/"
+ },
+ {
+  "term": "Tactus",
+  "definition": "The steady beat of Renaissance music, shown by a hand moving down and up.",
+  "section": "tempo",
+  "source_url": "https://www.kazu-classicalguitar.co.uk/essays/tempi/part1/note-values-tactus-mensural-notation"
+ },
+ {
+  "term": "BPM",
+  "definition": "Beats per minute, the count DJs use to match records. British columnist James Hamilton explained it to readers in January 1979.",
+  "section": "tempo",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/"
+ },
+ {
+  "term": "Tempo modulation",
+  "definition": "A change of speed in which a note value from the old tempo becomes a different note value in the new one. Often called metric modulation.",
+  "section": "tempo",
+  "source_url": "https://www.cambridge.org/core/product/0B4FE501A63DF7B5D6B5D01167795990/core-reader"
+ },
+ {
+  "term": "Hammerklavier",
+  "definition": "Beethoven's Piano Sonata Op. 106, whose first movement is marked half note = 138.",
+  "section": "tempo",
+  "source_url": "https://community.ams.org/notices/201309/rnoti-p1146.pdf"
+ },
+ {
+  "term": "Rubato",
+  "definition": "Bending a strict tempo by borrowing time for expression.",
+  "section": "tempo",
+  "source_url": "https://www.classicfm.com/discover-music/musical-terms/"
+ },
+ {
+  "term": "ASLSP",
+  "definition": "John Cage's piece whose title stands for as slow as possible, now a 639-year organ performance in Halberstadt, Germany.",
+  "section": "tempo",
+  "source_url": "https://www.euronews.com/culture/2026/08/05/the-longest-musical-composition-in-the-world-changes-chords-for-the-first-time-in-two-year"
+ },
+ {
+  "term": "Extratone",
+  "definition": "An electronic genre that runs at about 1,000 beats per minute, and sometimes much faster.",
+  "section": "tempo",
+  "source_url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre"
+ },
+ {
+  "term": "Negative mean asynchrony",
+  "definition": "The habit of tapping slightly before a click. In one test pianists, singers and untrained people were about 50 ms early.",
+  "section": "body",
+  "source_url": "https://link.springer.com/article/10.3758/s13423-012-0371-2"
+ },
+ {
+  "term": "Beat deafness",
+  "definition": "A rare difficulty in finding or moving to the beat in music.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240972"
+ },
+ {
+  "term": "Swing ratio",
+  "definition": "How long the first of a pair of eighth notes lasts compared with the second.",
+  "section": "body",
+  "source_url": "https://acoustics.org/pressroom/httpdocs/137th/friberg.html"
+ },
+ {
+  "term": "Microtiming",
+  "definition": "Small shifts of notes off the exact grid, usually measured in milliseconds.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050221"
+ },
+ {
+  "term": "Laid-back",
+  "definition": "Played slightly after the beat on purpose.",
+  "section": "body",
+  "source_url": "https://core.ac.uk/download/185504536.pdf"
+ },
+ {
+  "term": "Pushed",
+  "definition": "Played slightly before the beat on purpose.",
+  "section": "body",
+  "source_url": "https://core.ac.uk/download/185504536.pdf"
+ },
+ {
+  "term": "The pocket",
+  "definition": "A groove in which every player's placement against the beat stays constant and agrees.",
+  "section": "body",
+  "source_url": "https://musicradar.com/news/drums/drummer-phil-gould-explains-the-secrets-of-groove-629872"
+ },
+ {
+  "term": "Humanize",
+  "definition": "A software function that moves notes off the grid, usually at random.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202537"
+ },
+ {
+  "term": "Cadence",
+  "definition": "Steps per minute in walking or running.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526248/"
+ }
+]

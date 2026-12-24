@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How do you read timecode?",
+  "a": "Read it as hours, minutes, seconds and frames. 01:08:59:12 is hour one, minute eight, second 59, frame 12.",
+  "section": "timecode"
+ },
+ {
+  "q": "Does drop-frame timecode drop frames?",
+  "a": "No. It skips 108 frame numbers an hour so that the count for 29.97 video stays close to the clock. Every picture is still there.",
+  "section": "timecode"
+ },
+ {
+  "q": "Why does timecode start at 01:00:00:00?",
+  "a": "Tapes needed bars and tone before the program, and simple readers couldn't count backward past zero. Starting the show at hour one left room.",
+  "section": "timecode"
+ },
+ {
+  "q": "What is the difference between timecode and genlock?",
+  "a": "Timecode labels a frame. Genlock makes cameras begin each frame at the same moment, which matters on long takes.",
+  "section": "timecode"
+ },
+ {
+  "q": "What does timecode sound like?",
+  "a": "Linear timecode is an audio signal that sounds like a fax machine or a dial-up modem.",
+  "section": "timecode"
+ },
+ {
+  "q": "Are concert lights run by timecode?",
+  "a": "Some are, some are played by hand, and many shows do both. One programmer counted 97 percent of cues on timecode on one tour and 600 a night by hand on another.",
+  "section": "show"
+ },
+ {
+  "q": "What happens if timecode stops during a show?",
+  "a": "A desk can keep counting on its own for a set time, and then the operator runs the cues by hand.",
+  "section": "show"
+ },
+ {
+  "q": "Are fireworks fired by timecode?",
+  "a": "Some displays are. Firing systems still need a trained operator, with an interlock or held trigger and a way to stop.",
+  "section": "show"
+ }
+]

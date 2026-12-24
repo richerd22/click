@@ -1,0 +1,704 @@
+[
+ {
+  "name": "Loulié's chronomètre",
+  "year": "1696",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "72 settings",
+  "detail": "A bullet on a cord of adjustable length, described in a book of music lessons.",
+  "source_url": "https://archive.org/stream/imslp-of-music-and-musicians-grove-george/PMLP192599-A_Dictionary_of_music_and_musicians_v2_1880_UCBerkeley_djvu.txt"
+ },
+ {
+  "name": "Winkel's chronometer",
+  "year": "1814",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "detail": "The double-weighted pendulum prototype, inscribed November 27, 1814 and sent to the Royal Dutch Institute in Amsterdam in August 1815.",
+  "source_url": "https://cambridge.org/core/books/measure/winkels-prototype/CA5C8C60492998D2C29044802BDD19A1"
+ },
+ {
+  "name": "Maelzel's metronome, early scale",
+  "year": "1815",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "50 to 160 beats per minute",
+  "detail": "Clockwork with an audible tick, for composers and players sharing a tempo by number; the scale later became 40 to 208.",
+  "source_url": "https://jimclifford.ca/early_encyclopedia_britannica/articles/1860/eb_8th_1860_010856.html"
+ },
+ {
+  "name": "Fournier's métronome perfectionné",
+  "year": "1825",
+  "kind": "Mechanical",
+  "carries": "Tempo, with a marked downbeat",
+  "rate": "30 to 208 on its dial",
+  "detail": "A bell sounds the beats, louder on the downbeat, for players who need the meter too.",
+  "source_url": "https://cambridge.org/core/books/measure/new-currents/A9A0266ACBC6F6A911C937FE821BA52D"
+ },
+ {
+  "name": "Bouncing ball film",
+  "year": "1928",
+  "kind": "Film and video",
+  "carries": "Tempo, by eye",
+  "detail": "A small ball rises and falls with the music on the projected picture. Garity's later patent says conductors found it hard to follow.",
+  "source_url": "https://patents.google.com/patent/US1919364"
+ },
+ {
+  "name": "Garity beat film",
+  "year": "1930",
+  "kind": "Film and video",
+  "carries": "Beat, by ear",
+  "detail": "Beats on a film sound track are read by a photocell and sent to headphones for each player and the conductor. Filed May 9, 1930.",
+  "source_url": "https://patents.google.com/patent/US1919364"
+ },
+ {
+  "name": "Fleischer punched tempo film",
+  "year": "1931",
+  "kind": "Film and video",
+  "carries": "Beat and tempo changes, by eye",
+  "detail": "Holes in the beat frames let projector light through; different hole counts warn of a tempo change. Filed January 17, 1931.",
+  "source_url": "https://patents.google.com/patent/US1907774"
+ },
+ {
+  "name": "Music stand tempo lights",
+  "year": "1931",
+  "kind": "Film and video",
+  "carries": "Tempo, by eye",
+  "detail": "A Disney patent suggests flashing small lights fixed to the musicians' stands.",
+  "source_url": "https://patents.google.com/patent/US1941341A/en"
+ },
+ {
+  "name": "Franz electric metronome",
+  "year": "1938",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "40 to 208 beats per minute",
+  "detail": "A synchronous motor in place of a spring, for anyone near a wall socket; made until June 1994.",
+  "source_url": "https://www.franzmfg.com/history.htm"
+ },
+ {
+  "name": "Chamberlin Rhythmate",
+  "year": "1949",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "detail": "A tape loop of 14 drum patterns whose tempo follows tape speed.",
+  "source_url": "https://vintagesynth.com/chamberlin/rhythmate"
+ },
+ {
+  "name": "Pilot tone",
+  "year": "1953 (one account)",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "rate": "50 or 60 Hz",
+  "detail": "A tone from the camera recorded beside the sound, so the tape could be played back at the camera's speed.",
+  "source_url": "https://richardhess.com/notes/formats/magnetic-media/magnetic-tapes/analog-audio/synchronization/"
+ },
+ {
+  "name": "Neopilot",
+  "year": "1962",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "detail": "Nagra III recorders carried the sync tone as two narrow, opposite-phase tracks. Mix dates it to 1963.",
+  "source_url": "https://local695.com/magazine/the-nagra-recorder-stefan-kudelski-tribute"
+ },
+ {
+  "name": "Instant replay cue beeps",
+  "year": "1963",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "detail": "Director Tony Verna used beeps on an Ampex machine to find a play quickly.",
+  "source_url": "https://www.dga.org/News/Guild-News/2013/December-2013/InstantReplay50th"
+ },
+ {
+  "name": "Knudson Book (Project Tempo)",
+  "year": "1965",
+  "kind": "Film and video",
+  "carries": "Click timings, in print",
+  "detail": "Music editor Carroll Knudson's tables relating tempo, clicks and running time.",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "name": "EECO time code",
+  "year": "1967",
+  "kind": "Film and video",
+  "carries": "Position",
+  "detail": "Numbered video frames for electronic tape editing, drawing on a NASA telemetry method.",
+  "source_url": "https://www.controlgeek.net/blog/2023-2-17-a-bit-of-smpte-time-code-history"
+ },
+ {
+  "name": "Moog 960 clock",
+  "year": "1968 (parts date on one unit)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Oscillator up to just over 400 Hz",
+  "detail": "The sequencer's own oscillator steps modular patterns; two units make 16 steps.",
+  "source_url": "https://www.modularsynthesis.com/moog/960/960.htm"
+ },
+ {
+  "name": "SMPTE timecode (ST 12)",
+  "year": "1975",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "One address per frame",
+  "detail": "The hours, minutes, seconds and frames address used across film, television and live shows.",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "name": "O'Donnell film time index",
+  "year": "1975 (US patents granted)",
+  "kind": "Film and video",
+  "carries": "Start and stop",
+  "rate": "First-frame mark lasting four frames",
+  "detail": "Marked the first frame of each shot along the edge of movie film, ahead of a time code in hours, minutes and seconds.",
+  "source_url": "https://uspto.report/patent/grant/3877799"
+ },
+ {
+  "name": "Reference pulse on tape",
+  "year": "1977",
+  "kind": "Audio",
+  "carries": "Timing pulse for a synthesizer",
+  "detail": "Robbie Wedel had a pulse recorded on track 16 so the Moog could lock to the first take of I Feel Love.",
+  "source_url": "https://www.soundonsound.com/techniques/classic-tracks-donna-summer-feel-love"
+ },
+ {
+  "name": "Roland CR-78 clock in and trigger out",
+  "year": "1978",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "detail": "Lets the programmable rhythm box sync with electronic studio gear.",
+  "source_url": "https://articles.roland.com/?p=75463"
+ },
+ {
+  "name": "Technics SL-1200MK2 strobe dots",
+  "year": "1979",
+  "kind": "DJ",
+  "carries": "Tempo",
+  "rate": "Rows at +6%, +3.3%, 0 and -3.3%",
+  "detail": "A visual speed gauge on the platter edge, timed by a quartz oscillator.",
+  "source_url": "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf"
+ },
+ {
+  "name": "Roland DIN sync",
+  "year": "1981-1983 (TR-808 production)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo, start and stop",
+  "rate": "24 pulses per quarter note",
+  "detail": "Links Roland drum machines and sequencers such as the TR-606, TR-808 and MC-202.",
+  "source_url": "https://www.muzines.co.uk/articles/korg-kms30/1800"
+ },
+ {
+  "name": "Roland TR-808 trigger outputs",
+  "year": "1981-1983 (production)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "20 ms pulse at 15 volts",
+  "detail": "Fires other gear from the cowbell, clap and accent parts.",
+  "source_url": "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications"
+ },
+ {
+  "name": "Auricle",
+  "year": "1983",
+  "kind": "Film and video",
+  "carries": "Clicks",
+  "detail": "Film scoring software by Ron and Richard Grant.",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "name": "MIDI Timing Clock",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "24 per quarter note",
+  "detail": "Keeps drum machines, sequencers and software at one tempo.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "MIDI Start, Stop and Continue",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Start and stop",
+  "detail": "Transport messages that go with the clock.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "MIDI Song Position Pointer",
+  "year": "1983 (first public MIDI demo)",
+  "kind": "MIDI and gates",
+  "carries": "Position",
+  "rate": "One step per six clocks",
+  "detail": "Tells a sequencer where in the song to pick up.",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "name": "Boss DB-66 Dr. Beat",
+  "year": "1984",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "35 to 250 beats per minute",
+  "detail": "Sliders mix quarters, eighths, sixteenths and triplets for practicing musicians; tap a key to set the speed.",
+  "source_url": "https://www.boss.info/us/products/db-66/"
+ },
+ {
+  "name": "Korg drum machine sync",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "48 pulses per quarter note",
+  "detail": "Used by the KPR-77, DDM-110 and DDM-220; the same magazine had listed Korg at 24 a month earlier.",
+  "source_url": "https://www.muzines.co.uk/articles/korg-kms30/1800"
+ },
+ {
+  "name": "Linn clock",
+  "year": "1985 (as listed)",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "48 pulses per quarter note",
+  "detail": "A Linn drum machine's clock, recorded straight to tape.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "Oberheim clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "96 pulses per quarter note",
+  "detail": "Oberheim's own drum machine and sequencer clock.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "PPG clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "64 pulses per quarter note",
+  "detail": "PPG's own clock rate.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "Fairlight clock",
+  "year": "1985 (as listed)",
+  "kind": "MIDI and gates",
+  "carries": "Tempo",
+  "rate": "192 pulses per quarter note",
+  "detail": "The clock rate listed for the Fairlight.",
+  "source_url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "name": "Smart FSK (JL Cooper PPS-1)",
+  "year": "1987 (as described)",
+  "kind": "Audio",
+  "carries": "Tempo, position",
+  "detail": "Adds position data to FSK so home studios can start a tape mid-song.",
+  "source_url": "https://www.muzines.co.uk/articles/poor-persons-smpte/2534"
+ },
+ {
+  "name": "FSK tape sync",
+  "year": "1989 (as described)",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "detail": "Two alternating tones on a tape track run a sequencer from the top of the song.",
+  "source_url": "https://www.muzines.co.uk/articles/sync-explained/1387"
+ },
+ {
+  "name": "JL Cooper PPS-100",
+  "year": "1989 (as reviewed)",
+  "kind": "Film and video",
+  "carries": "Tempo, position",
+  "rate": "24, 48 or 96 pulses per quarter note",
+  "detail": "Reads SMPTE/EBU timecode and puts out MIDI clock, song position, MIDI Time Code, DIN sync and pulses.",
+  "source_url": "https://www.muzines.co.uk/articles/j-l-cooper-pps100/4567"
+ },
+ {
+  "name": "MIDI Show Control",
+  "year": "1991",
+  "kind": "MIDI and gates",
+  "carries": "Start and stop",
+  "detail": "Tells lighting desks and other show equipment to GO, STOP or RESUME a cue.",
+  "source_url": "https://controlgeek.net/blog/2023-2-17-a-bit-of-midi-show-control-history"
+ },
+ {
+  "name": "Ambient Lockit",
+  "year": "1992",
+  "kind": "Film and video",
+  "carries": "Position, plus a sync pulse",
+  "detail": "Boxes on cameras and recorders share timecode and genlock and can correct each other by radio.",
+  "source_url": "https://ambient.de/en/timecode-metadata/"
+ },
+ {
+  "name": "MIDI Time Code",
+  "year": "1996 (as described)",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Four quarter-frame messages per frame",
+  "detail": "Carries SMPTE-style position over MIDI for sequencers working to picture or tape.",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "name": "Open Sound Control time tags",
+  "year": "2002",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "64 bits, about 200 picoseconds",
+  "detail": "A bundle of messages can carry the exact time it should take effect; used in music and show software.",
+  "source_url": "https://opensoundcontrol.stanford.edu/spec-1_0.html"
+ },
+ {
+  "name": "Traktor Sync",
+  "year": "2002 (Bonedo; Pro Mobile says 2004)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "detail": "Matches a deck to the tempo and beats of a reference.",
+  "source_url": "https://www.bonedo.de/artikel/native-instruments-traktor-evolution-der-dj-software/"
+ },
+ {
+  "name": "DAT or MiniDisc with click",
+  "year": "2003",
+  "kind": "Audio",
+  "carries": "Click on one channel, music on the other",
+  "detail": "A stage method described by Gavin Harrison; the click channel goes only to the musicians. The year is the article's.",
+  "source_url": "https://www.soundonsound.com/techniques/preparing-backing-tracks-live-use"
+ },
+ {
+  "name": "Eight-track digital recorder",
+  "year": "2003",
+  "kind": "Audio",
+  "carries": "Stems plus click",
+  "rate": "Track eight for the click",
+  "detail": "Harrison's survey covers ADAT and similar machines. The year is the article's.",
+  "source_url": "https://www.soundonsound.com/techniques/playing-backing-tracks"
+ },
+ {
+  "name": "Pro DJ Link and Beat Sync",
+  "year": "2009 (Link), 2012 (nexus Beat Sync)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "detail": "Ethernet link between Pioneer DJ and AlphaTheta players; also read by lighting and video tools.",
+  "source_url": "https://djtechtools.com/2017/07/19/decoding-pioneer-pro-link-connect-cdjs-ableton-link/"
+ },
+ {
+  "name": "Korg MA-1",
+  "year": "2011",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "30 to 252 beats per minute",
+  "detail": "Pocket practice metronome, on sale from August 2011.",
+  "source_url": "https://www.notreble.com/buzz/2011/08/14/korg-releases-ma-1-solo-metronome/"
+ },
+ {
+  "name": "RTP-MIDI",
+  "year": "2011 (RFC 6295)",
+  "kind": "Network",
+  "carries": "Tempo, position, start and stop",
+  "detail": "Carries timestamped MIDI commands over IP networks and repairs losses with a recovery journal.",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6295"
+ },
+ {
+  "name": "Serato Smart Sync",
+  "year": "2012 (announced)",
+  "kind": "DJ",
+  "carries": "Tempo, position",
+  "detail": "Locks beatgrids, tempo and bar position between decks, or tempo alone.",
+  "source_url": "https://cdm.link/2012/10/scratch-that-itch-serato-dj-the-future-of-serato-first-integrated-hardware-from-pioneer-gallery/"
+ },
+ {
+  "name": "Seiko EPM5000 e-Pendulum",
+  "year": "2013",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "40 to 208 beats per minute",
+  "detail": "A quartz-timed swinging arm with a remote control, on sale in Japan from early November 2013.",
+  "source_url": "https://kyodonewsprwire.jp/prwfile/release/M100636/201310085228/_prw_PR1fl_7d3PeKWX.pdf"
+ },
+ {
+  "name": "Ableton Link",
+  "year": "2016 (in Live 9.6)",
+  "kind": "Network",
+  "carries": "Tempo, position, start and stop",
+  "detail": "Music apps on one network share tempo, beat and phase with no leader; start and stop are optional.",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "name": "UltraSync BLUE Bluetooth timecode",
+  "year": "2018",
+  "kind": "Network",
+  "carries": "Position",
+  "detail": "One unit syncs up to four iPhones and writes timecode into their files.",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/ultrasync-blue-brings-the-power-of-professional-multicamera-and-audio-sync-to-the-iphone"
+ },
+ {
+  "name": "PTP for broadcast (SMPTE ST 2059)",
+  "year": "2021 (current edition)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "8 sync messages a second by default",
+  "detail": "Television plants derive timecode and video sync from one network clock.",
+  "source_url": "https://pub.smpte.org/latest/st2059-2/st2059-2-2021.pdf"
+ },
+ {
+  "name": "Korg Volca sync",
+  "year": "2023 (as described)",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "2 pulses per quarter note",
+  "detail": "A 3.5 mm analog pulse chaining Volcas and other small synths.",
+  "source_url": "https://www.soundonsound.com/techniques/sync-outside-box"
+ },
+ {
+  "name": "MIDI 2.0 jitter reduction timestamps",
+  "year": "2023 (version 1.1.1)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "Ticks of 1/31,250 second",
+  "detail": "Optional time stamps that let receivers restore the sender's spacing.",
+  "source_url": "https://amei.or.jp/midistandardcommittee/MIDI2.0/MIDI2.0-DOCS/M2-104-UM_v1-1-1_UMP_and_MIDI_2-0_Protocol_Specification.pdf"
+ },
+ {
+  "name": "ArtTimeCode (Art-Net 4)",
+  "year": "2025 (current revision)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "24, 25, 29.97 drop-frame and 30 frames per second",
+  "detail": "Sends timecode over a lighting network.",
+  "source_url": "https://art-net.org.uk/downloads/art-net.pdf"
+ },
+ {
+  "name": "Extensible time label (SMPTE ST 2120-1)",
+  "year": "2026",
+  "kind": "Film and video",
+  "carries": "Position",
+  "detail": "A new label for each piece of media, meant to work alongside timecode and possibly succeed it.",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "name": "Boss DB-90 Dr. Beat",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "30 to 250 beats per minute, accurate to within 0.1 percent",
+  "detail": "Counts aloud in a human voice and follows a sequencer through its MIDI input.",
+  "source_url": "https://www.boss.info/uk/products/db-90"
+ },
+ {
+  "name": "Seiko digital quartz metronome, three memories",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "1 to 300 beats per minute",
+  "detail": "Stores three tempos, for players who switch between pieces. Listed in Seiko's 2025 catalog.",
+  "source_url": "https://sii.co.jp/music/english/download/catalog/2025_catalog_E.pdf"
+ },
+ {
+  "name": "Wittner Super-Mini-Taktell",
+  "year": "",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "208 ticks per minute at its top standard setting",
+  "detail": "A 94-gram pendulum metronome, used by James Pantaleone for his synchronization experiments, published in 2002.",
+  "source_url": "https://www.uaa.alaska.edu/academics/college-of-arts-and-sciences/departments/physics-and-astronomy/_documents/metro.pdf"
+ },
+ {
+  "name": "Soundbrenner Pulse",
+  "year": "",
+  "kind": "Network",
+  "carries": "A pulse you feel",
+  "detail": "Worn on the body, it vibrates on each beat; up to five connect to one app over Bluetooth, for bands. Reviewed in November 2016.",
+  "source_url": "https://www.soundonsound.com/reviews/soundbrenner-pulse"
+ },
+ {
+  "name": "Time Guru app",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo, with gaps",
+  "detail": "Mutes beats at random so players can test their own sense of time. Reviewed in 2020.",
+  "source_url": "https://harpcolumn.com/blog/metronome-apps-you-can-count-on"
+ },
+ {
+  "name": "Doepfer A-100 clock, gate and trigger",
+  "year": "",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "detail": "0 to 5 volt square-edged signals that step sequencers and fire envelopes in modular systems.",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "name": "Doepfer A-160 clock divider",
+  "year": "",
+  "kind": "MIDI and gates",
+  "carries": "A pulse",
+  "rate": "Divides by 2, 4, 8, 16, 32 and 64",
+  "detail": "Turns one modular clock into six slower ones.",
+  "source_url": "https://www.analoguehaven.com/doepfer/a-160/manual.pdf"
+ },
+ {
+  "name": "Frame click (punched)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Beat, by ear",
+  "rate": "1,440 divided by frames per beat, at 24 frames a second",
+  "detail": "Holes punched beside the picture click at regular spacings, with eight possible positions in each frame.",
+  "source_url": "https://phaedrus-audio.com/music_2_picture.htm"
+ },
+ {
+  "name": "Newman System",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Cue points and tempo, by eye",
+  "detail": "Streamers, flutters and punches on the picture, developed by Alfred Newman at Fox.",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "name": "Guide cue track",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Section names, by voice",
+  "detail": "Voice cues for the intro, verse and chorus, heard in in-ear monitors.",
+  "source_url": "https://christianitytoday.com/ct/2024/april-web-only/contemporary-worship-music-drummer-church-band-tech-genre.html"
+ },
+ {
+  "name": "Radial SW8-USB",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Eight channels from main or backup computer",
+  "rate": "1 kHz tone; switches in as little as 10 ms",
+  "detail": "Moves to the backup computer when the main one drops out. Three units link for 24 channels.",
+  "source_url": "https://www.radialeng.com/wp-content/uploads/2026/03/SW8-USB-owners-manual-WEB-03-2026.pdf"
+ },
+ {
+  "name": "Clapperboard",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "detail": "One visible, audible clap at the start of a take lets the editor line up picture and sound.",
+  "source_url": "https://www.nfsa.gov.au/collection/curated/asset/103090-clapperboard-set-oz"
+ },
+ {
+  "name": "Film edge numbers and KeyKode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "A number every half foot of film",
+  "detail": "Labs and editors use the printed numbers and matching barcodes to find an exact frame of film.",
+  "source_url": "https://kodak.com/en/motion/page/keykode-numbers"
+ },
+ {
+  "name": "Crystal sync",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "rate": "24 or 25 frames per second",
+  "detail": "A quartz crystal holds the camera speed steady, which did away with the cable to the recorder.",
+  "source_url": "https://www.redsharknews.com/audio/item/6347-one-audio-recorder-to-rule-them-all-a-look-back-at-the-nagra-iv"
+ },
+ {
+  "name": "Linear timecode (LTC)",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Position",
+  "rate": "80 bits per frame, at 24, 25, 30 or 30/1.001 frames per second",
+  "detail": "Timecode as an audio signal, sent to recorders, lighting desks and video servers.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "name": "Vertical interval timecode (VITC)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "90 bits per codeword",
+  "detail": "Timecode hidden in unseen lines of an analog picture, readable when the tape is slow or stopped.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "name": "Drop-frame timecode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "30/1.001 frames per second; 108 numbers skipped per hour",
+  "detail": "American-style television uses it to keep the count close to the clock on the wall.",
+  "source_url": "https://evertz.com/resources/The-Right-Time.pdf"
+ },
+ {
+  "name": "High frame rate timecode (ST 12-3)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Above 60 Hz, up to 960 frames",
+  "detail": "Extends the timecode count to high frame rate video.",
+  "source_url": "https://www.tvtechnology.com/opinions/time-code-for-the-ages"
+ },
+ {
+  "name": "Burned-in timecode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Same as the picture",
+  "detail": "Numbers printed on the image so editors, composers and sound crews can name a frame.",
+  "source_url": "https://www.audiomasterclass.com/blog/burnt-in-timecode-get-your-hit-points-right"
+ },
+ {
+  "name": "Genlock",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "detail": "A master signal tells each camera when to begin a frame, for long takes and multicamera shoots.",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock"
+ },
+ {
+  "name": "Word clock",
+  "year": "",
+  "kind": "Audio",
+  "carries": "A pulse",
+  "rate": "Matches the audio sample rate",
+  "detail": "Digital recorders and mixers share it so that samples stay in step.",
+  "source_url": "https://www.soundonsound.com/techniques/digital-clocking-explained"
+ },
+ {
+  "name": "Rhythmo band",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Cue points",
+  "detail": "A dubbing script that runs in sync to mark the exact point where each phrase should be spoken.",
+  "source_url": "https://monocle.com/culture/media-industry/film-dubbing-titrafilm-france/"
+ },
+ {
+  "name": "Tentacle Sync E",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "23.98, 24, 25, 29.97, 29.97 drop-frame and 30 frames per second",
+  "detail": "Small timecode generator for cameras and recorders, rated at under one frame of drift in 24 hours.",
+  "source_url": "https://manuals.tentaclesync.com/en/sync-e-manual.html"
+ },
+ {
+  "name": "Stalling's tick system",
+  "year": "c. 1929",
+  "kind": "Audio",
+  "carries": "Beat, by ear",
+  "rate": "A tick every 8, 10 or 12 frames",
+  "detail": "Recorded ticks played to each musician through an earphone. The date is Carl Stalling's own recollection, in The Cartoon Music Book.",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "name": "Rhythmicon",
+  "year": "c. 1931",
+  "kind": "Mechanical",
+  "carries": "A pulse",
+  "detail": "Light through spinning perforated discs plays overtone-ratio rhythms, one per key.",
+  "source_url": "https://si.edu/object/rhythmicon%3Anmah_606700"
+ },
+ {
+  "name": "Wurlitzer SideMan",
+  "year": "c. 1959",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "36 to 195 beats per minute",
+  "detail": "A rotating arm over contacts, with a rod that sets the tempo by hand.",
+  "source_url": "https://collections.nmc.ca/objects/334/wurlitzer-sideman"
+ },
+ {
+  "name": "Raymond Scott Circle Machine",
+  "year": "c. 1959",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "detail": "A photocell turning above a ring of lamps; Scott used it on commercial jingles.",
+  "source_url": "https://www.raymondscott.net/?p=1498"
+ }
+]

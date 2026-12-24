@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Click track",
+  "definition": "A metronome pulse the performers can hear, there to help them play in time.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/glossary/click-track"
+ },
+ {
+  "term": "Count-in",
+  "definition": "A bar or two of beats before the music that sets the speed and the meter. Also called a count-off.",
+  "section": "basics",
+  "source_url": "https://www.sweetwater.com/insync/count-off-count/"
+ },
+ {
+  "term": "Position",
+  "definition": "Where you are in a piece or recording, as opposed to how fast it's going. Timecode carries it; plain MIDI clock doesn't.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "term": "Phase",
+  "definition": "Whether two things at the same tempo also land together. Ableton Link lines it up over a chosen number of beats.",
+  "section": "basics",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "Quantum",
+  "definition": "In Ableton Link, the length in beats over which apps line up with each other.",
+  "section": "basics",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "Drift",
+  "definition": "The slow slide between two clocks that each run very slightly fast or slow.",
+  "section": "basics",
+  "source_url": "https://static.bhphotovideo.com/explora/video/tips-and-solutions/timecode-versus-sync-how-they-differ-and-why-it-matters"
+ },
+ {
+  "term": "Parts per million (ppm)",
+  "definition": "A measure of clock error. At 0.2 ppm a clock is out by about 17 milliseconds after a day.",
+  "section": "basics",
+  "source_url": "https://tentaclesync.com/sync-e"
+ },
+ {
+  "term": "Precision Time Protocol (PTP)",
+  "definition": "IEEE 1588, a way for machines on a network to share one time of day using hardware timestamps.",
+  "section": "basics",
+  "source_url": "https://www.rs-online.com/designspark/an-introduction-to-ieee-1588-precision-time-protocol"
+ },
+ {
+  "term": "Just noticeable difference",
+  "definition": "The smallest change people can pick out in a test, such as an added delay in milliseconds.",
+  "section": "basics",
+  "source_url": "https://epub.uni-regensburg.de/59003/1/JND_Audio_Latency.pdf"
+ },
+ {
+  "term": "Metronome",
+  "definition": "A device that sounds an adjustable number of beats per minute to fix a tempo.",
+  "section": "metronome",
+  "source_url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/metronome"
+ },
+ {
+  "term": "Double-weighted pendulum",
+  "definition": "A rod with a weight on each side of its pivot, which can swing slowly without being long.",
+  "section": "metronome",
+  "source_url": "https://momh.org.uk/exhibitions/johann-nepomuk-maelzel-1772-1838"
+ },
+ {
+  "term": "Escapement",
+  "definition": "The part that lets a clockwork spring push the pendulum once per swing, and makes the tick.",
+  "section": "metronome",
+  "source_url": "https://cambridge.org/core/books/measure/maelzels-metronome/720B9ED61CD844C8619AD0C8EEC2AB72"
+ },
+ {
+  "term": "Chronomètre",
+  "definition": "Étienne Loulié's 1696 pendulum for setting musical tempo: a bullet on a cord with 72 settings.",
+  "section": "metronome",
+  "source_url": "https://archive.org/stream/imslp-of-music-and-musicians-grove-george/PMLP192599-A_Dictionary_of_music_and_musicians_v2_1880_UCBerkeley_djvu.txt"
+ },
+ {
+  "term": "Pendulum steps",
+  "definition": "The traditional metronome settings, 40, 42, 44 and so on, kept as a mode on some electronic models.",
+  "section": "metronome",
+  "source_url": "https://www.korg.com/us/products/tuners/ma_1/index.php"
+ },
+ {
+  "term": "Panharmonicon",
+  "definition": "Maelzel's mechanical orchestra of military-band instruments, shown in Vienna in 1804.",
+  "section": "metronome",
+  "source_url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/maelzel-johannes-nepomuk"
+ },
+ {
+  "term": "Gap click",
+  "definition": "Practice in which the click drops out for a bar and returns, to show whether you held the tempo.",
+  "section": "metronome",
+  "source_url": "https://www.musicradar.com/news/10-ways-for-drummers-to-develop-better-timing"
+ }
+]

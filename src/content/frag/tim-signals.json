@@ -1,0 +1,227 @@
+[
+ {
+  "name": "Clapperboard",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "One visible, audible clap at the start of a take lets the editor line up picture and sound.",
+  "source_url": "https://www.nfsa.gov.au/collection/curated/asset/103090-clapperboard-set-oz"
+ },
+ {
+  "name": "Film edge numbers and KeyKode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "A number every half foot of film",
+  "detail": "Labs and editors use the printed numbers and matching barcodes to find an exact frame of film.",
+  "source_url": "https://kodak.com/en/motion/page/keykode-numbers"
+ },
+ {
+  "name": "Pilot tone",
+  "year": "1953 (one account)",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "rate": "50 or 60 Hz",
+  "detail": "A tone from the camera recorded beside the sound, so the tape could be played back at the camera's speed.",
+  "source_url": "https://richardhess.com/notes/formats/magnetic-media/magnetic-tapes/analog-audio/synchronization/"
+ },
+ {
+  "name": "Neopilot",
+  "year": "1962",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "rate": "Not stated",
+  "detail": "Nagra III recorders carried the sync tone as two narrow, opposite-phase tracks. Mix dates it to 1963.",
+  "source_url": "https://local695.com/magazine/the-nagra-recorder-stefan-kudelski-tribute"
+ },
+ {
+  "name": "Crystal sync",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Tempo (running speed)",
+  "rate": "24 or 25 frames per second",
+  "detail": "A quartz crystal holds the camera speed steady, which did away with the cable to the recorder.",
+  "source_url": "https://www.redsharknews.com/audio/item/6347-one-audio-recorder-to-rule-them-all-a-look-back-at-the-nagra-iv"
+ },
+ {
+  "name": "Instant replay cue beeps",
+  "year": "1963",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "Director Tony Verna used beeps on an Ampex machine to find a play quickly.",
+  "source_url": "https://www.dga.org/News/Guild-News/2013/December-2013/InstantReplay50th"
+ },
+ {
+  "name": "EECO time code",
+  "year": "1967",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Not stated",
+  "detail": "Numbered video frames for electronic tape editing, drawing on a NASA telemetry method.",
+  "source_url": "https://www.controlgeek.net/blog/2023-2-17-a-bit-of-smpte-time-code-history"
+ },
+ {
+  "name": "O'Donnell film time index",
+  "year": "1975 (US patents granted)",
+  "kind": "Film and video",
+  "carries": "Start and stop",
+  "rate": "First-frame mark lasting four frames",
+  "detail": "Marked the first frame of each shot along the edge of movie film, ahead of a time code in hours, minutes and seconds.",
+  "source_url": "https://uspto.report/patent/grant/3877799"
+ },
+ {
+  "name": "SMPTE timecode (ST 12)",
+  "year": "1975",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "One address per frame",
+  "detail": "The hours, minutes, seconds and frames address used across film, television and live shows.",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "name": "Linear timecode (LTC)",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Position",
+  "rate": "80 bits per frame, at 24, 25, 30 or 30/1.001 frames per second",
+  "detail": "Timecode as an audio signal, sent to recorders, lighting desks and video servers.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "name": "Vertical interval timecode (VITC)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "90 bits per codeword",
+  "detail": "Timecode hidden in unseen lines of an analog picture, readable when the tape is slow or stopped.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "name": "Drop-frame timecode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "30/1.001 frames per second; 108 numbers skipped per hour",
+  "detail": "American-style television uses it to keep the count close to the clock on the wall.",
+  "source_url": "https://evertz.com/resources/The-Right-Time.pdf"
+ },
+ {
+  "name": "High frame rate timecode (ST 12-3)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Above 60 Hz, up to 960 frames",
+  "detail": "Extends the timecode count to high frame rate video.",
+  "source_url": "https://www.tvtechnology.com/opinions/time-code-for-the-ages"
+ },
+ {
+  "name": "Burned-in timecode",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Same as the picture",
+  "detail": "Numbers printed on the image so editors, composers and sound crews can name a frame.",
+  "source_url": "https://www.audiomasterclass.com/blog/burnt-in-timecode-get-your-hit-points-right"
+ },
+ {
+  "name": "Genlock",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "A pulse",
+  "rate": "Not stated",
+  "detail": "A master signal tells each camera when to begin a frame, for long takes and multicamera shoots.",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock"
+ },
+ {
+  "name": "Word clock",
+  "year": "",
+  "kind": "Audio",
+  "carries": "A pulse",
+  "rate": "Matches the audio sample rate",
+  "detail": "Digital recorders and mixers share it so that samples stay in step.",
+  "source_url": "https://www.soundonsound.com/techniques/digital-clocking-explained"
+ },
+ {
+  "name": "Rhythmo band",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Cue points",
+  "rate": "Not stated",
+  "detail": "A dubbing script that runs in sync to mark the exact point where each phrase should be spoken.",
+  "source_url": "https://monocle.com/culture/media-industry/film-dubbing-titrafilm-france/"
+ },
+ {
+  "name": "Ambient Lockit",
+  "year": "1992",
+  "kind": "Film and video",
+  "carries": "Position, plus a sync pulse",
+  "rate": "Not stated",
+  "detail": "Boxes on cameras and recorders share timecode and genlock and can correct each other by radio.",
+  "source_url": "https://ambient.de/en/timecode-metadata/"
+ },
+ {
+  "name": "MIDI Show Control",
+  "year": "1991",
+  "kind": "MIDI and gates",
+  "carries": "Start and stop",
+  "rate": "Not stated",
+  "detail": "Tells lighting desks and other show equipment to GO, STOP or RESUME a cue.",
+  "source_url": "https://controlgeek.net/blog/2023-2-17-a-bit-of-midi-show-control-history"
+ },
+ {
+  "name": "Open Sound Control time tags",
+  "year": "2002",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "64 bits, about 200 picoseconds",
+  "detail": "A bundle of messages can carry the exact time it should take effect; used in music and show software.",
+  "source_url": "https://opensoundcontrol.stanford.edu/spec-1_0.html"
+ },
+ {
+  "name": "UltraSync BLUE Bluetooth timecode",
+  "year": "2018",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "Not stated",
+  "detail": "One unit syncs up to four iPhones and writes timecode into their files.",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/ultrasync-blue-brings-the-power-of-professional-multicamera-and-audio-sync-to-the-iphone"
+ },
+ {
+  "name": "Tentacle Sync E",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "23.98, 24, 25, 29.97, 29.97 drop-frame and 30 frames per second",
+  "detail": "Small timecode generator for cameras and recorders, rated at under one frame of drift in 24 hours.",
+  "source_url": "https://manuals.tentaclesync.com/en/sync-e-manual.html"
+ },
+ {
+  "name": "ArtTimeCode (Art-Net 4)",
+  "year": "2025 (current revision)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "24, 25, 29.97 drop-frame and 30 frames per second",
+  "detail": "Sends timecode over a lighting network.",
+  "source_url": "https://art-net.org.uk/downloads/art-net.pdf"
+ },
+ {
+  "name": "PTP for broadcast (SMPTE ST 2059)",
+  "year": "2021 (current edition)",
+  "kind": "Network",
+  "carries": "Position",
+  "rate": "8 sync messages a second by default",
+  "detail": "Television plants derive timecode and video sync from one network clock.",
+  "source_url": "https://pub.smpte.org/latest/st2059-2/st2059-2-2021.pdf"
+ },
+ {
+  "name": "Extensible time label (SMPTE ST 2120-1)",
+  "year": "2026",
+  "kind": "Film and video",
+  "carries": "Position",
+  "rate": "Not stated",
+  "detail": "A new label for each piece of media, meant to work alongside timecode and possibly succeed it.",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ }
+]

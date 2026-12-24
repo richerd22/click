@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Synchronization of metronomes",
+  "url": "https://www.uaa.alaska.edu/academics/college-of-arts-and-sciences/departments/physics-and-astronomy/_documents/metro.pdf",
+  "why": "The soda-can experiment in full, with enough detail to repeat it on a kitchen table."
+ },
+ {
+  "title": "Johann Nepomuk MAELZEL (1772-1838)",
+  "url": "https://momh.org.uk/exhibitions/johann-nepomuk-maelzel-1772-1838",
+  "why": "Early metronomes from Paris and London, with the Winkel story told plainly."
+ },
+ {
+  "title": "Measure: In Pursuit of Musical Time, chapter 11",
+  "url": "https://cambridge.org/core/books/measure/winkels-prototype/CA5C8C60492998D2C29044802BDD19A1",
+  "why": "Marc Moskovitz's 2022 book on musical timekeeping, open here at Winkel's prototype."
+ },
+ {
+  "title": "The secret of the synchronized pendulums",
+  "url": "https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/",
+  "why": "Huygens' clocks explained by two of the people who study them."
+ },
+ {
+  "title": "Concert for a hundred ticking things",
+  "url": "https://gaudeamus.nl/en/jubileum/ligetis-poeme-symphonique-the-premiere-in-1963/",
+  "why": "The organizers' account of the premiere, with the film that wasn't broadcast."
+ },
+ {
+  "title": "SMPTE & MTC (MIDI Time Code)",
+  "url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code",
+  "why": "A 1996 explainer that is still clear on what MIDI clock can't tell you."
+ }
+]

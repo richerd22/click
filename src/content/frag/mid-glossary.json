@@ -1,0 +1,116 @@
+[
+ {
+  "term": "MIDI clock",
+  "definition": "A message sent 24 times per quarter note so a receiver can work out the tempo.",
+  "section": "midi",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "term": "PPQN",
+  "definition": "Pulses per quarter note: how finely a machine divides a beat, or how often a clock ticks.",
+  "section": "midi",
+  "source_url": "https://www.muzines.co.uk/articles/rock-around-the-clocks/9452"
+ },
+ {
+  "term": "Song Position Pointer",
+  "definition": "A MIDI message giving a place in the song, counted in steps of six clocks from the start.",
+  "section": "midi",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "term": "MIDI Time Code",
+  "definition": "Hours, minutes, seconds and frames sent over MIDI in quarter-frame pieces, with no tempo.",
+  "section": "midi",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "term": "DIN sync",
+  "definition": "Roland's pre-MIDI clock on a five-pin plug, with one wire for start and stop and one for pulses.",
+  "section": "midi",
+  "source_url": "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications"
+ },
+ {
+  "term": "Gate",
+  "definition": "A voltage that stays high for as long as a note or key is held.",
+  "section": "midi",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "term": "Trigger",
+  "definition": "A pulse whose rising edge starts an event.",
+  "section": "midi",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "term": "Clock divider",
+  "definition": "A module that takes in one clock and puts out slower ones, such as a half or a quarter of the speed.",
+  "section": "midi",
+  "source_url": "https://www.analoguehaven.com/doepfer/a-160/manual.pdf"
+ },
+ {
+  "term": "FSK",
+  "definition": "Frequency shift keying: clock pulses turned into two alternating tones that tape can record.",
+  "section": "midi",
+  "source_url": "https://www.muzines.co.uk/articles/sync-explained/1387"
+ },
+ {
+  "term": "Smart FSK",
+  "definition": "FSK with song position hidden in the tones, so a sequencer can join from mid-song.",
+  "section": "midi",
+  "source_url": "https://www.soundonsound.com/reviews/philip-rees-ts1"
+ },
+ {
+  "term": "Jitter",
+  "definition": "Timing that wobbles around the right spot from one tick to the next.",
+  "section": "midi",
+  "source_url": "https://www.e-rm.de/data/E-RM_report_Jitter_02_14_EN.pdf"
+ },
+ {
+  "term": "Ableton Link",
+  "definition": "Network sync for tempo, beat and phase in which no single participant owns the tempo.",
+  "section": "midi",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "Beatmatching",
+  "definition": "Making two tracks run at the same speed with their beats lined up.",
+  "section": "dj",
+  "source_url": "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+ },
+ {
+  "term": "Pitch riding",
+  "definition": "Small, quick moves of the pitch slider to keep a track in line.",
+  "section": "dj",
+  "source_url": "https://blog.zzounds.com/2020/02/25/using-pitch-riding-to-improve-your-mixing/"
+ },
+ {
+  "term": "Beatgrid",
+  "definition": "Markers laid over a track showing where software thinks the beats and bars fall.",
+  "section": "dj",
+  "source_url": "https://support.serato.com/hc/en-us/articles/360001274936-Beatgrid"
+ },
+ {
+  "term": "Key lock",
+  "definition": "Time-stretching that holds a track's pitch while its tempo changes.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2014/03/16/keylock-in-dj-softwares-compared-serato-dj-traktor-pro-virtual-dj/"
+ },
+ {
+  "term": "Quantize",
+  "definition": "Snapping recorded notes, cue points or loops to the nearest beat division.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/"
+ },
+ {
+  "term": "Phase meter",
+  "definition": "A display showing where a player is within the beat and bar.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/"
+ },
+ {
+  "term": "Pro DJ Link",
+  "definition": "The Ethernet network linking Pioneer DJ and AlphaTheta players and mixers.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2017/07/19/decoding-pioneer-pro-link-connect-cdjs-ableton-link/"
+ }
+]

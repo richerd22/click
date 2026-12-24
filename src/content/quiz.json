@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What did the Dutch commission say was really Maelzel's?",
+  "options": [
+   "The pendulum",
+   "The spring",
+   "The scale of numbers",
+   "The wooden box"
+  ],
+  "answer": 2,
+  "why": "The mechanism was Winkel's.",
+  "section": "metronome"
+ },
+ {
+  "q": "When most people tap along to a click, where do they land?",
+  "options": [
+   "Exactly on it",
+   "A little early",
+   "A little late",
+   "On the off beat"
+  ],
+  "answer": 1,
+  "why": "They predict the beat, and the prediction runs ahead.",
+  "section": "body"
+ },
+ {
+  "q": "How many MIDI clock pulses make a quarter note?",
+  "options": [
+   "4",
+   "16",
+   "96",
+   "24"
+  ],
+  "answer": 3,
+  "why": "Before 1983, Roland, Linn and Oberheim each counted differently.",
+  "section": "midi"
+ },
+ {
+  "q": "Where did the click track grow up?",
+  "options": [
+   "In cartoon studios",
+   "In military bands",
+   "In discos",
+   "In radio drama"
+  ],
+  "answer": 0,
+  "why": "Music had to land on drawings running at 24 frames a second.",
+  "section": "studio"
+ },
+ {
+  "q": "What does timecode tell a machine?",
+  "options": [
+   "How loud to play",
+   "Which key it's in",
+   "Where it is",
+   "How fast to run"
+  ],
+  "answer": 2,
+  "why": "It's an address in hours, minutes, seconds and frames.",
+  "section": "timecode"
+ },
+ {
+  "q": "Which animal out-tapped 10 undergraduates in 2025?",
+  "options": [
+   "A cockatoo",
+   "A sea lion",
+   "A chimpanzee",
+   "A horse"
+  ],
+  "answer": 1,
+  "why": "Ronan was steadier than the students at all three speeds.",
+  "section": "body"
+ },
+ {
+  "q": "How do the gaps on a classic metronome change as it gets faster?",
+  "options": [
+   "They stay the same",
+   "They shrink",
+   "They are random",
+   "They grow"
+  ],
+  "answer": 3,
+  "why": "Each notch is a similar change in proportion.",
+  "section": "metronome"
+ },
+ {
+  "q": "What did Brahms say the metronome was worth, for all music?",
+  "options": [
+   "Nothing",
+   "A great deal",
+   "Half a florin",
+   "Ask Clara"
+  ],
+  "answer": 0,
+  "why": "He told George Henschel it was of no value.",
+  "section": "tempo"
+ },
+ {
+  "q": "Two metronomes are both accurate to 0.1 percent. What happens over a song?",
+  "options": [
+   "They lock together",
+   "One stops",
+   "They drift apart",
+   "Nothing measurable"
+  ],
+  "answer": 2,
+  "why": "The small error keeps adding up in one direction.",
+  "section": "basics"
+ },
+ {
+  "q": "What can sync not do for a DJ?",
+  "options": [
+   "Match the speed",
+   "Choose the record",
+   "Line up the beats",
+   "Follow a grid"
+  ],
+  "answer": 1,
+  "why": "It lines up beats. Taste is still manual.",
+  "section": "dj"
+ }
+]

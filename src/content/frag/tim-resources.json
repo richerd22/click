@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Why Does Timecode Sometimes Start at 1:00:00:00 and Should It Start There Today?",
+  "url": "https://larryjordan.com/articles/why-did-timecode-use-to-start-at-1000000-and-should-it-today/",
+  "why": "A veteran editing trainer on why so many timelines begin at hour one."
+ },
+ {
+  "title": "Timecode is Not Time: Reinventing SMPTE ST-12 for the Cloud Era",
+  "url": "https://blog.frame.io/2022/07/11/reinventing-timecode-for-the-cloud/",
+  "why": "Editors explain clearly what timecode can and can't do."
+ },
+ {
+  "title": "Timecode vs. Genlock: Why timecode may not be enough to keep your set in sync",
+  "url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock",
+  "why": "A location sound recordist on why matching timecode isn't enough for long takes."
+ },
+ {
+  "title": "Understanding Standards: TLX",
+  "url": "https://smpte.substack.com/p/understanding-standards-tlx",
+  "why": "SMPTE's own plain introduction to what may follow timecode."
+ },
+ {
+  "title": "Timecoding a Rock Show",
+  "url": "https://plsn.com/?p=230616",
+  "why": "A lighting programmer's account of timecode failing on a rock show, twice."
+ },
+ {
+  "title": "How Phish's lighting designer jams with the band",
+  "url": "https://artdaily.com/news/159990/How-Phish-s-lighting-designer-jams-with-the-band",
+  "why": "What it takes to light a band that never plays the same show."
+ }
+]

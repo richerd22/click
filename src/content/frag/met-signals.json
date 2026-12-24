@@ -1,0 +1,119 @@
+[
+ {
+  "name": "Loulié's chronomètre",
+  "year": "1696",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "72 settings",
+  "detail": "A bullet on a cord of adjustable length, described in a book of music lessons.",
+  "source_url": "https://archive.org/stream/imslp-of-music-and-musicians-grove-george/PMLP192599-A_Dictionary_of_music_and_musicians_v2_1880_UCBerkeley_djvu.txt"
+ },
+ {
+  "name": "Winkel's chronometer",
+  "year": "1814",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "Not stated",
+  "detail": "The double-weighted pendulum prototype, inscribed November 27, 1814 and sent to the Royal Dutch Institute in Amsterdam in August 1815.",
+  "source_url": "https://cambridge.org/core/books/measure/winkels-prototype/CA5C8C60492998D2C29044802BDD19A1"
+ },
+ {
+  "name": "Maelzel's metronome, early scale",
+  "year": "1815",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "50 to 160 beats per minute",
+  "detail": "Clockwork with an audible tick, for composers and players sharing a tempo by number; the scale later became 40 to 208.",
+  "source_url": "https://jimclifford.ca/early_encyclopedia_britannica/articles/1860/eb_8th_1860_010856.html"
+ },
+ {
+  "name": "Fournier's métronome perfectionné",
+  "year": "1825",
+  "kind": "Mechanical",
+  "carries": "Tempo, with a marked downbeat",
+  "rate": "30 to 208 on its dial",
+  "detail": "A bell sounds the beats, louder on the downbeat, for players who need the meter too.",
+  "source_url": "https://cambridge.org/core/books/measure/new-currents/A9A0266ACBC6F6A911C937FE821BA52D"
+ },
+ {
+  "name": "Franz electric metronome",
+  "year": "1938",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "40 to 208 beats per minute",
+  "detail": "A synchronous motor in place of a spring, for anyone near a wall socket; made until June 1994.",
+  "source_url": "https://www.franzmfg.com/history.htm"
+ },
+ {
+  "name": "Boss DB-66 Dr. Beat",
+  "year": "1984",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "35 to 250 beats per minute",
+  "detail": "Sliders mix quarters, eighths, sixteenths and triplets for practicing musicians; tap a key to set the speed.",
+  "source_url": "https://www.boss.info/us/products/db-66/"
+ },
+ {
+  "name": "Boss DB-90 Dr. Beat",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "30 to 250 beats per minute, accurate to within 0.1 percent",
+  "detail": "Counts aloud in a human voice and follows a sequencer through its MIDI input.",
+  "source_url": "https://www.boss.info/uk/products/db-90"
+ },
+ {
+  "name": "Korg MA-1",
+  "year": "2011",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "30 to 252 beats per minute",
+  "detail": "Pocket practice metronome, on sale from August 2011.",
+  "source_url": "https://www.notreble.com/buzz/2011/08/14/korg-releases-ma-1-solo-metronome/"
+ },
+ {
+  "name": "Seiko EPM5000 e-Pendulum",
+  "year": "2013",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "40 to 208 beats per minute",
+  "detail": "A quartz-timed swinging arm with a remote control, on sale in Japan from early November 2013.",
+  "source_url": "https://kyodonewsprwire.jp/prwfile/release/M100636/201310085228/_prw_PR1fl_7d3PeKWX.pdf"
+ },
+ {
+  "name": "Seiko digital quartz metronome, three memories",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo",
+  "rate": "1 to 300 beats per minute",
+  "detail": "Stores three tempos, for players who switch between pieces. Listed in Seiko's 2025 catalog.",
+  "source_url": "https://sii.co.jp/music/english/download/catalog/2025_catalog_E.pdf"
+ },
+ {
+  "name": "Wittner Super-Mini-Taktell",
+  "year": "",
+  "kind": "Mechanical",
+  "carries": "Tempo",
+  "rate": "208 ticks per minute at its top standard setting",
+  "detail": "A 94-gram pendulum metronome, used by James Pantaleone for his synchronization experiments, published in 2002.",
+  "source_url": "https://www.uaa.alaska.edu/academics/college-of-arts-and-sciences/departments/physics-and-astronomy/_documents/metro.pdf"
+ },
+ {
+  "name": "Soundbrenner Pulse",
+  "year": "",
+  "kind": "Network",
+  "carries": "A pulse you feel",
+  "rate": "Not stated",
+  "detail": "Worn on the body, it vibrates on each beat; up to five connect to one app over Bluetooth, for bands. Reviewed in November 2016.",
+  "source_url": "https://www.soundonsound.com/reviews/soundbrenner-pulse"
+ },
+ {
+  "name": "Time Guru app",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Tempo, with gaps",
+  "rate": "Not stated",
+  "detail": "Mutes beats at random so players can test their own sense of time. Reviewed in 2020.",
+  "source_url": "https://harpcolumn.com/blog/metronome-apps-you-can-count-on"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who really invented the metronome?",
+  "a": "Dietrich Nikolaus Winkel of Amsterdam devised the double-weighted pendulum. Johann Maelzel added the scale, patented it in Paris in 1815 and gave it its name.",
+  "section": "metronome"
+ },
+ {
+  "q": "Why does a metronome go from 40 to 208?",
+  "a": "That became the usual scale after an earlier one ran from 50 to 160. It has 39 settings, with bigger gaps at faster speeds.",
+  "section": "metronome"
+ },
+ {
+  "q": "Should I practice with a metronome?",
+  "a": "Many drum teachers recommend it for finding places where you rush, and warn against leaning on it all the time. Gap-click practice, where the sound drops out for a bar, is a middle way.",
+  "section": "metronome"
+ },
+ {
+  "q": "Why do metronomes on a moving board sync up?",
+  "a": "Each one nudges the board, and the board nudges the others. In a 2002 study it took tens of seconds at 208 ticks a minute.",
+  "section": "metronome"
+ },
+ {
+  "q": "What is the difference between a click track and timecode?",
+  "a": "A click tells you how fast the music is going. Timecode gives every frame an address, so a machine can tell where it is.",
+  "section": "basics"
+ },
+ {
+  "q": "How much audio delay can people notice?",
+  "a": "It depends on the job. In a 2024 test people pressing keys noticed about 49 milliseconds of added delay on average, while performers hearing themselves in monitors can object to far less.",
+  "section": "basics"
+ },
+ {
+  "q": "Why do two metronomes drift apart?",
+  "a": "No two clocks run at exactly the same speed. Two devices each accurate to within 0.1 percent could be nearly half a second apart after four minutes, if one runs fast and the other slow.",
+  "section": "basics"
+ },
+ {
+  "q": "What is a count-in?",
+  "a": "A bar or two of beats before the music starts, setting the tempo and the meter for everyone.",
+  "section": "basics"
+ }
+]

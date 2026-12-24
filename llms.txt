@@ -1,0 +1,65 @@
+# The Click: metronomes, click tracks, timecode, MIDI clock and the sync button
+
+> An independent, cited guide to the click: who really invented the metronome, how click tracks began in cartoons, what BPM allegro is, why people tap early, how timecode and MIDI clock work, and what the DJ sync button does.
+
+Independent cited field guide, 24,671 words, 421 sources, updated December 2026. Independent. Not affiliated with any maker, standards body, venue or artist. General information.
+
+## Sections
+- [Everybody on one](https://click.cold.fyi/basics/): "The click" is any steady signal that people or machines agree to follow. Some signals say how fast the music is going, others say exactly where in it everyone is, and mixing up the two causes much of the confusion. No two clocks run at quite the same speed, so the job is deciding which one is in charge.
+- [The box Maelzel didn't invent](https://click.cold.fyi/metronome/): The working idea behind the metronome, a short pendulum weighted at both ends, came from Dietrich Nikolaus Winkel in Amsterdam. Johann Maelzel saw it, failed to buy it, added a scale of numbers and patented it in Paris in 1815 under the name everybody still uses. A Dutch academy later sided with Winkel, by which time the boxes had Maelzel's name on them.
+- [How fast is allegro?](https://click.cold.fyi/tempo/): Allegro is somewhere between 109 and 168 beats per minute, depending on whose chart is taped to the practice room wall. The word is Italian for merry, and it was describing a mood long before anyone could put a number on it. Numbers arrived with the metronome, and composers, conductors, drummers and DJs have been arguing with them ever since.
+- [Holes punched in the film](https://click.cold.fyi/studio/): The click track grew up around film studios, where music had to land on pictures that ran at 24 frames a second. By 1930 Disney had filed a patent for feeding recorded beats to every musician through a headphone. Pop records picked the habit up in the 1970s, and in 1979 two thirds of the biggest American hits kept time steadily enough to suggest one.
+- [Nobody is on time](https://click.cold.fyi/body/): Ask people to tap along with a click and most of them tap early, by a few hundredths of a second. Bands wander, crowds speed up, and nearly half the big hits of the years before 1978 end faster than they began. Listeners often don't mind, and in one experiment they preferred it.
+- [One in the ear](https://click.cold.fyi/stage/): On most click-led shows the audience never hears the thing holding it together. A click, a voice counting the sections and sometimes the musical director run to the players' ears, while the tracks go to the speakers. Bands have worked this way since at least the 1970s, when Keith Moon wore headphones to follow The Who's tapes, and some acts still refuse it.
+- [01:00:00:00](https://click.cold.fyi/timecode/): Timecode gives every frame of picture its own address in hours, minutes, seconds and frames, so any machine can find the same instant. It began as a way to edit videotape in 1967 and became a US standard in 1975. It says where you are but not how fast to run, which is why sets also use genlock and studios use word clock.
+- [24 ticks to the quarter note](https://click.cold.fyi/midi/): Machines share a beat by counting pulses, and MIDI clock settled on 24 of them per quarter note. Before 1983 Roland, Linn and Oberheim each counted differently, so a drum machine and a sequencer could agree on the tempo and still run at half or double speed. The clock has outlived most of the boxes it was written for, and players still argue about which one should send it.
+- [Who follows whom](https://click.cold.fyi/show/): Lights, video and effects follow a show in one of three ways: a person calls the cue, a hand presses the button, or a machine reads timecode and does it for them. Plenty of shows mix them. Anything that can hurt someone keeps a trained operator with a way to stop it, whatever the clock says.
+- [The button they argue about](https://click.cold.fyi/dj/): Beatmatching means making two records run at the same speed and land on the same beat, and DJs did it by ear for decades before software offered to do it for them. Traktor had a sync button in the early 2000s and Pioneer put Beat Sync on a club player in 2012, and the argument has never quite stopped. Sync lines up beats. It can't pick the record, hear the phrase or follow a drummer who speeds up in the chorus.
+
+## Tools and data
+- Every sync signal: metronomes, click tracks, timecode, MIDI clock and DJ links: https://click.cold.fyi/signals/ (data https://click.cold.fyi/signals.json)
+- Documented tempos: marks, scores, songs, bodies and records: https://click.cold.fyi/tempos/ (data https://click.cold.fyi/tempos.json)
+- https://click.cold.fyi/sections.json, https://click.cold.fyi/sources.json, https://click.cold.fyi/timeline.json
+- Everything on one page: https://click.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Timecode",
+  "definition": "A label giving each frame an address in hours, minutes, seconds and frames.",
+  "section": "timecode",
+  "source_url": "https://rode.com/en-us/about/news-info/what-is-timecode-and-why-do-you-need-it"
+ },
+ {
+  "term": "LTC",
+  "definition": "Linear timecode: timecode sent as an audio signal, 80 bits for each frame.",
+  "section": "timecode",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "term": "VITC",
+  "definition": "Vertical interval timecode: timecode tucked into lines of an analog picture that viewers never see.",
+  "section": "timecode",
+  "source_url": "https://www.production-expert.com/home-page/2016/12/6/timecode-101-part-1?format=amp"
+ },
+ {
+  "term": "Drop-frame",
+  "definition": "A way of counting 29.97 video that skips 108 frame numbers an hour to stay close to clock time.",
+  "section": "timecode",
+  "source_url": "https://evertz.com/resources/The-Right-Time.pdf"
+ },
+ {
+  "term": "Jam sync",
+  "definition": "Briefly feeding timecode to a camera or recorder so that its own clock matches.",
+  "section": "timecode",
+  "source_url": "https://rode.com/en-us/about/news-info/what-is-timecode-and-why-do-you-need-it"
+ },
+ {
+  "term": "Genlock",
+  "definition": "A master signal that makes cameras start each frame together.",
+  "section": "timecode",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock"
+ },
+ {
+  "term": "Word clock",
+  "definition": "The signal that sets how many audio samples a digital device plays each second.",
+  "section": "timecode",
+  "source_url": "https://www.soundonsound.com/techniques/digital-clocking-explained"
+ },
+ {
+  "term": "Pilot tone",
+  "definition": "A 50 or 60 Hz tone recorded beside film sound to track the camera's speed.",
+  "section": "timecode",
+  "source_url": "https://richardhess.com/notes/formats/magnetic-media/magnetic-tapes/analog-audio/synchronization/"
+ },
+ {
+  "term": "KeyKode",
+  "definition": "Kodak's barcode version of the numbers printed along the edge of film.",
+  "section": "timecode",
+  "source_url": "https://kodak.com/en/motion/page/keykode-numbers"
+ },
+ {
+  "term": "Burned-in timecode",
+  "definition": "Timecode printed on the picture itself.",
+  "section": "timecode",
+  "source_url": "https://www.audiomasterclass.com/blog/burnt-in-timecode-get-your-hit-points-right"
+ },
+ {
+  "term": "Daily jam",
+  "definition": "A once-a-day reset that clears the leftover error in a drop-frame clock.",
+  "section": "timecode",
+  "source_url": "https://pub.smpte.org/doc/st2059-1/20201209-pub/st2059-1-2021.pdf"
+ },
+ {
+  "term": "TLX",
+  "definition": "Extensible time label, SMPTE's newer way of labeling media, first published in 2026.",
+  "section": "timecode",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "term": "Stand by",
+  "definition": "The stage manager's call that a cue is about to happen.",
+  "section": "show",
+  "source_url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Technical_Theatre_Practicum_(Boltz)/01%3A_Chapters/1.12%3A_Cueing_Scripts"
+ },
+ {
+  "term": "Busking",
+  "definition": "Running lights live to the music without a preprogrammed list of cues.",
+  "section": "show",
+  "source_url": "https://plsn.com/archives/february-2018/the-genre-series-concerts"
+ },
+ {
+  "term": "MIDI Show Control",
+  "definition": "A MIDI standard for telling show equipment to go, stop or resume.",
+  "section": "show",
+  "source_url": "https://midi.org/?p=1440"
+ },
+ {
+  "term": "Previsualization",
+  "definition": "Programming a show against a 3D model of the stage before the real one exists.",
+  "section": "show",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/thewireaspxentryid3319addview"
+ },
+ {
+  "term": "Deadman control",
+  "definition": "A trigger the operator must keep holding. Let go and the show stops.",
+  "section": "show",
+  "source_url": "https://help.cobrafiringsystems.com/hc/en-us/articles/5778378563995"
+ },
+ {
+  "term": "After Roll",
+  "definition": "The grandMA3 setting that keeps the count going for a set time when timecode stops.",
+  "section": "show",
+  "source_url": "https://help.malighting.com/grandMA3/2.2/HTML/timecode_slots.html"
+ }
+]

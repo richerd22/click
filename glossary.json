@@ -1,0 +1,524 @@
+[
+ {
+  "term": "Ableton Link",
+  "definition": "Network sync for tempo, beat and phase in which no single participant owns the tempo.",
+  "section": "midi",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "After Roll",
+  "definition": "The grandMA3 setting that keeps the count going for a set time when timecode stops.",
+  "section": "show",
+  "source_url": "https://help.malighting.com/grandMA3/2.2/HTML/timecode_slots.html"
+ },
+ {
+  "term": "Allegro",
+  "definition": "An Italian tempo word that means merry or lively. Published charts put it anywhere from 109 to 168 beats per minute.",
+  "section": "tempo",
+  "source_url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "term": "Andante",
+  "definition": "A walking pace, neither fast nor slow.",
+  "section": "tempo",
+  "source_url": "https://www.classicfm.com/discover-music/musical-terms/"
+ },
+ {
+  "term": "ASLSP",
+  "definition": "John Cage's piece whose title stands for as slow as possible, now a 639-year organ performance in Halberstadt, Germany.",
+  "section": "tempo",
+  "source_url": "https://www.euronews.com/culture/2026/08/05/the-longest-musical-composition-in-the-world-changes-chords-for-the-first-time-in-two-year"
+ },
+ {
+  "term": "Auricle",
+  "definition": "Film scoring software by Ron and Richard Grant, introduced in 1983, used to prepare and adjust clicks.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "Auto switcher",
+  "definition": "A box that listens for a steady tone from the main playback computer and moves to the backup when it drops out.",
+  "section": "stage",
+  "source_url": "https://www.radialeng.com/wp-content/uploads/2026/03/SW8-USB-owners-manual-WEB-03-2026.pdf"
+ },
+ {
+  "term": "Bar sheet",
+  "definition": "A cartoon planning page that sets the timing out with music notation, key dialogue and sound effects.",
+  "section": "studio",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "term": "Beat deafness",
+  "definition": "A rare difficulty in finding or moving to the beat in music.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240972"
+ },
+ {
+  "term": "Beatgrid",
+  "definition": "Markers laid over a track showing where software thinks the beats and bars fall.",
+  "section": "dj",
+  "source_url": "https://support.serato.com/hc/en-us/articles/360001274936-Beatgrid"
+ },
+ {
+  "term": "Beatmatching",
+  "definition": "Making two tracks run at the same speed with their beats lined up.",
+  "section": "dj",
+  "source_url": "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+ },
+ {
+  "term": "BPM",
+  "definition": "Beats per minute, the count DJs use to match records. British columnist James Hamilton explained it to readers in January 1979.",
+  "section": "tempo",
+  "source_url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/"
+ },
+ {
+  "term": "Burned-in timecode",
+  "definition": "Timecode printed on the picture itself.",
+  "section": "timecode",
+  "source_url": "https://www.audiomasterclass.com/blog/burnt-in-timecode-get-your-hit-points-right"
+ },
+ {
+  "term": "Busking",
+  "definition": "Running lights live to the music without a preprogrammed list of cues.",
+  "section": "show",
+  "source_url": "https://plsn.com/archives/february-2018/the-genre-series-concerts"
+ },
+ {
+  "term": "Cadence",
+  "definition": "Steps per minute in walking or running.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526248/"
+ },
+ {
+  "term": "Chronomètre",
+  "definition": "Étienne Loulié's 1696 pendulum for setting musical tempo: a bullet on a cord with 72 settings.",
+  "section": "metronome",
+  "source_url": "https://archive.org/stream/imslp-of-music-and-musicians-grove-george/PMLP192599-A_Dictionary_of_music_and_musicians_v2_1880_UCBerkeley_djvu.txt"
+ },
+ {
+  "term": "Click track",
+  "definition": "A metronome pulse the performers can hear, there to help them play in time.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/glossary/click-track"
+ },
+ {
+  "term": "Clock divider",
+  "definition": "A module that takes in one clock and puts out slower ones, such as a half or a quarter of the speed.",
+  "section": "midi",
+  "source_url": "https://www.analoguehaven.com/doepfer/a-160/manual.pdf"
+ },
+ {
+  "term": "Count-in",
+  "definition": "A bar or two of beats before the music that sets the speed and the meter. Also called a count-off.",
+  "section": "basics",
+  "source_url": "https://www.sweetwater.com/insync/count-off-count/"
+ },
+ {
+  "term": "Daily jam",
+  "definition": "A once-a-day reset that clears the leftover error in a drop-frame clock.",
+  "section": "timecode",
+  "source_url": "https://pub.smpte.org/doc/st2059-1/20201209-pub/st2059-1-2021.pdf"
+ },
+ {
+  "term": "Deadman control",
+  "definition": "A trigger the operator must keep holding. Let go and the show stops.",
+  "section": "show",
+  "source_url": "https://help.cobrafiringsystems.com/hc/en-us/articles/5778378563995"
+ },
+ {
+  "term": "DIN sync",
+  "definition": "Roland's pre-MIDI clock on a five-pin plug, with one wire for start and stop and one for pulses.",
+  "section": "midi",
+  "source_url": "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications"
+ },
+ {
+  "term": "Double-weighted pendulum",
+  "definition": "A rod with a weight on each side of its pivot, which can swing slowly without being long.",
+  "section": "metronome",
+  "source_url": "https://momh.org.uk/exhibitions/johann-nepomuk-maelzel-1772-1838"
+ },
+ {
+  "term": "Drift",
+  "definition": "The slow slide between two clocks that each run very slightly fast or slow.",
+  "section": "basics",
+  "source_url": "https://static.bhphotovideo.com/explora/video/tips-and-solutions/timecode-versus-sync-how-they-differ-and-why-it-matters"
+ },
+ {
+  "term": "Drop-frame",
+  "definition": "A way of counting 29.97 video that skips 108 frame numbers an hour to stay close to clock time.",
+  "section": "timecode",
+  "source_url": "https://evertz.com/resources/The-Right-Time.pdf"
+ },
+ {
+  "term": "Escapement",
+  "definition": "The part that lets a clockwork spring push the pendulum once per swing, and makes the tick.",
+  "section": "metronome",
+  "source_url": "https://cambridge.org/core/books/measure/maelzels-metronome/720B9ED61CD844C8619AD0C8EEC2AB72"
+ },
+ {
+  "term": "Extratone",
+  "definition": "An electronic genre that runs at about 1,000 beats per minute, and sometimes much faster.",
+  "section": "tempo",
+  "source_url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre"
+ },
+ {
+  "term": "Flutter",
+  "definition": "A run of punched film frames broken up by unpunched ones, visible at the edge of a conductor's sight.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Frame click",
+  "definition": "A tempo written as film frames per beat, with eighths of a frame for finer steps. At 24 frames a second, 12-0 is 120 beats per minute.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "FSK",
+  "definition": "Frequency shift keying: clock pulses turned into two alternating tones that tape can record.",
+  "section": "midi",
+  "source_url": "https://www.muzines.co.uk/articles/sync-explained/1387"
+ },
+ {
+  "term": "Gap click",
+  "definition": "Practice in which the click drops out for a bar and returns, to show whether you held the tempo.",
+  "section": "metronome",
+  "source_url": "https://www.musicradar.com/news/10-ways-for-drummers-to-develop-better-timing"
+ },
+ {
+  "term": "Gate",
+  "definition": "A voltage that stays high for as long as a note or key is held.",
+  "section": "midi",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "term": "Genlock",
+  "definition": "A master signal that makes cameras start each frame together.",
+  "section": "timecode",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock"
+ },
+ {
+  "term": "Guide track",
+  "definition": "A recorded voice in the band's ears that calls out the sections of a song.",
+  "section": "stage",
+  "source_url": "https://christianitytoday.com/ct/2024/april-web-only/contemporary-worship-music-drummer-church-band-tech-genre.html"
+ },
+ {
+  "term": "Hammerklavier",
+  "definition": "Beethoven's Piano Sonata Op. 106, whose first movement is marked half note = 138.",
+  "section": "tempo",
+  "source_url": "https://community.ams.org/notices/201309/rnoti-p1146.pdf"
+ },
+ {
+  "term": "Humanize",
+  "definition": "A software function that moves notes off the grid, usually at random.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202537"
+ },
+ {
+  "term": "In-ear monitor",
+  "definition": "An earpiece that gives a performer a private mix, often including the click.",
+  "section": "stage",
+  "source_url": "https://www.soundonsound.com/people/why-love-ear-monitors"
+ },
+ {
+  "term": "Jam sync",
+  "definition": "Briefly feeding timecode to a camera or recorder so that its own clock matches.",
+  "section": "timecode",
+  "source_url": "https://rode.com/en-us/about/news-info/what-is-timecode-and-why-do-you-need-it"
+ },
+ {
+  "term": "Jitter",
+  "definition": "Timing that wobbles around the right spot from one tick to the next.",
+  "section": "midi",
+  "source_url": "https://www.e-rm.de/data/E-RM_report_Jitter_02_14_EN.pdf"
+ },
+ {
+  "term": "Just noticeable difference",
+  "definition": "The smallest change people can pick out in a test, such as an added delay in milliseconds.",
+  "section": "basics",
+  "source_url": "https://epub.uni-regensburg.de/59003/1/JND_Audio_Latency.pdf"
+ },
+ {
+  "term": "Key lock",
+  "definition": "Time-stretching that holds a track's pitch while its tempo changes.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2014/03/16/keylock-in-dj-softwares-compared-serato-dj-traktor-pro-virtual-dj/"
+ },
+ {
+  "term": "KeyKode",
+  "definition": "Kodak's barcode version of the numbers printed along the edge of film.",
+  "section": "timecode",
+  "source_url": "https://kodak.com/en/motion/page/keykode-numbers"
+ },
+ {
+  "term": "Knudson Book",
+  "definition": "Project Tempo, Carroll Knudson's 1965 book of tables relating tempo, clicks and running time.",
+  "section": "studio",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "term": "Laid-back",
+  "definition": "Played slightly after the beat on purpose.",
+  "section": "body",
+  "source_url": "https://core.ac.uk/download/185504536.pdf"
+ },
+ {
+  "term": "LTC",
+  "definition": "Linear timecode: timecode sent as an audio signal, 80 bits for each frame.",
+  "section": "timecode",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "term": "Metronome",
+  "definition": "A device that sounds an adjustable number of beats per minute to fix a tempo.",
+  "section": "metronome",
+  "source_url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/metronome"
+ },
+ {
+  "term": "Microtiming",
+  "definition": "Small shifts of notes off the exact grid, usually measured in milliseconds.",
+  "section": "body",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050221"
+ },
+ {
+  "term": "MIDI clock",
+  "definition": "A message sent 24 times per quarter note so a receiver can work out the tempo.",
+  "section": "midi",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "term": "MIDI Show Control",
+  "definition": "A MIDI standard for telling show equipment to go, stop or resume.",
+  "section": "show",
+  "source_url": "https://midi.org/?p=1440"
+ },
+ {
+  "term": "MIDI Time Code",
+  "definition": "Hours, minutes, seconds and frames sent over MIDI in quarter-frame pieces, with no tempo.",
+  "section": "midi",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "term": "Negative mean asynchrony",
+  "definition": "The habit of tapping slightly before a click. In one test pianists, singers and untrained people were about 50 ms early.",
+  "section": "body",
+  "source_url": "https://link.springer.com/article/10.3758/s13423-012-0371-2"
+ },
+ {
+  "term": "Newman System",
+  "definition": "Alfred Newman's arrangement of streamers, flutters and punches for conducting to picture, developed at Fox.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Panharmonicon",
+  "definition": "Maelzel's mechanical orchestra of military-band instruments, shown in Vienna in 1804.",
+  "section": "metronome",
+  "source_url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/maelzel-johannes-nepomuk"
+ },
+ {
+  "term": "Parts per million (ppm)",
+  "definition": "A measure of clock error. At 0.2 ppm a clock is out by about 17 milliseconds after a day.",
+  "section": "basics",
+  "source_url": "https://tentaclesync.com/sync-e"
+ },
+ {
+  "term": "Pendulum steps",
+  "definition": "The traditional metronome settings, 40, 42, 44 and so on, kept as a mode on some electronic models.",
+  "section": "metronome",
+  "source_url": "https://www.korg.com/us/products/tuners/ma_1/index.php"
+ },
+ {
+  "term": "Phase",
+  "definition": "Whether two things at the same tempo also land together. Ableton Link lines it up over a chosen number of beats.",
+  "section": "basics",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "Phase meter",
+  "definition": "A display showing where a player is within the beat and bar.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/"
+ },
+ {
+  "term": "Pilot tone",
+  "definition": "A 50 or 60 Hz tone recorded beside film sound to track the camera's speed.",
+  "section": "timecode",
+  "source_url": "https://richardhess.com/notes/formats/magnetic-media/magnetic-tapes/analog-audio/synchronization/"
+ },
+ {
+  "term": "Pitch riding",
+  "definition": "Small, quick moves of the pitch slider to keep a track in line.",
+  "section": "dj",
+  "source_url": "https://blog.zzounds.com/2020/02/25/using-pitch-riding-to-improve-your-mixing/"
+ },
+ {
+  "term": "Playback engineer",
+  "definition": "The person who builds and runs a show's backing tracks, click, cues and timecode.",
+  "section": "stage",
+  "source_url": "https://www.ableton.com/en/blog/playback-specialists-behind-your-favorite-live-shows/"
+ },
+ {
+  "term": "Position",
+  "definition": "Where you are in a piece or recording, as opposed to how fast it's going. Timecode carries it; plain MIDI clock doesn't.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "term": "PPQN",
+  "definition": "Pulses per quarter note: how finely a machine divides a beat, or how often a clock ticks.",
+  "section": "midi",
+  "source_url": "https://www.muzines.co.uk/articles/rock-around-the-clocks/9452"
+ },
+ {
+  "term": "Precision Time Protocol (PTP)",
+  "definition": "IEEE 1588, a way for machines on a network to share one time of day using hardware timestamps.",
+  "section": "basics",
+  "source_url": "https://www.rs-online.com/designspark/an-introduction-to-ieee-1588-precision-time-protocol"
+ },
+ {
+  "term": "Previsualization",
+  "definition": "Programming a show against a 3D model of the stage before the real one exists.",
+  "section": "show",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/thewireaspxentryid3319addview"
+ },
+ {
+  "term": "Pro DJ Link",
+  "definition": "The Ethernet network linking Pioneer DJ and AlphaTheta players and mixers.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2017/07/19/decoding-pioneer-pro-link-connect-cdjs-ableton-link/"
+ },
+ {
+  "term": "Punch",
+  "definition": "A mark on the picture, once a hole in the film, that shows a conductor the exact moment to hit.",
+  "section": "studio",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "term": "Pushed",
+  "definition": "Played slightly before the beat on purpose.",
+  "section": "body",
+  "source_url": "https://core.ac.uk/download/185504536.pdf"
+ },
+ {
+  "term": "Quantize",
+  "definition": "Snapping recorded notes, cue points or loops to the nearest beat division.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/"
+ },
+ {
+  "term": "Quantum",
+  "definition": "In Ableton Link, the length in beats over which apps line up with each other.",
+  "section": "basics",
+  "source_url": "https://ableton.github.io/link"
+ },
+ {
+  "term": "Redundant playback",
+  "definition": "Two synchronized machines playing the same show, with a switcher that moves to the second if the first fails.",
+  "section": "stage",
+  "source_url": "https://www.ableton.com/en/blog/playback-specialists-behind-your-favorite-live-shows/"
+ },
+ {
+  "term": "Rubato",
+  "definition": "Bending a strict tempo by borrowing time for expression.",
+  "section": "tempo",
+  "source_url": "https://www.classicfm.com/discover-music/musical-terms/"
+ },
+ {
+  "term": "Smart FSK",
+  "definition": "FSK with song position hidden in the tones, so a sequencer can join from mid-song.",
+  "section": "midi",
+  "source_url": "https://www.soundonsound.com/reviews/philip-rees-ts1"
+ },
+ {
+  "term": "Song Position Pointer",
+  "definition": "A MIDI message giving a place in the song, counted in steps of six clocks from the start.",
+  "section": "midi",
+  "source_url": "https://midi.org/?p=96"
+ },
+ {
+  "term": "Stand by",
+  "definition": "The stage manager's call that a cue is about to happen.",
+  "section": "show",
+  "source_url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Technical_Theatre_Practicum_(Boltz)/01%3A_Chapters/1.12%3A_Cueing_Scripts"
+ },
+ {
+  "term": "Streamer",
+  "definition": "A vertical line that crosses the screen to warn a conductor that a cue is about to arrive.",
+  "section": "studio",
+  "source_url": "https://acousticstoday.org/issues/2013AT/Apr2013/files/basic-html/page24.html"
+ },
+ {
+  "term": "Swing ratio",
+  "definition": "How long the first of a pair of eighth notes lasts compared with the second.",
+  "section": "body",
+  "source_url": "https://acoustics.org/pressroom/httpdocs/137th/friberg.html"
+ },
+ {
+  "term": "Tactus",
+  "definition": "The steady beat of Renaissance music, shown by a hand moving down and up.",
+  "section": "tempo",
+  "source_url": "https://www.kazu-classicalguitar.co.uk/essays/tempi/part1/note-values-tactus-mensural-notation"
+ },
+ {
+  "term": "Tempo map",
+  "definition": "A list of tempo changes that makes a recording program's bars and beats line up with a real performance.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/techniques/pro-tools-how-create-tempo-maps"
+ },
+ {
+  "term": "Tempo modulation",
+  "definition": "A change of speed in which a note value from the old tempo becomes a different note value in the new one. Often called metric modulation.",
+  "section": "tempo",
+  "source_url": "https://www.cambridge.org/core/product/0B4FE501A63DF7B5D6B5D01167795990/core-reader"
+ },
+ {
+  "term": "The pocket",
+  "definition": "A groove in which every player's placement against the beat stays constant and agrees.",
+  "section": "body",
+  "source_url": "https://musicradar.com/news/drums/drummer-phil-gould-explains-the-secrets-of-groove-629872"
+ },
+ {
+  "term": "Tick system",
+  "definition": "Carl Stalling's name for the recorded ticks his cartoon musicians heard through an earphone, spaced in film frames.",
+  "section": "studio",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "term": "Timecode",
+  "definition": "A label giving each frame an address in hours, minutes, seconds and frames.",
+  "section": "timecode",
+  "source_url": "https://rode.com/en-us/about/news-info/what-is-timecode-and-why-do-you-need-it"
+ },
+ {
+  "term": "TLX",
+  "definition": "Extensible time label, SMPTE's newer way of labeling media, first published in 2026.",
+  "section": "timecode",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "term": "Trigger",
+  "definition": "A pulse whose rising edge starts an event.",
+  "section": "midi",
+  "source_url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "term": "VITC",
+  "definition": "Vertical interval timecode: timecode tucked into lines of an analog picture that viewers never see.",
+  "section": "timecode",
+  "source_url": "https://www.production-expert.com/home-page/2016/12/6/timecode-101-part-1?format=amp"
+ },
+ {
+  "term": "Warp marker",
+  "definition": "In Ableton Live, a pin that ties a moment in a recording to a place on the timeline.",
+  "section": "studio",
+  "source_url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping"
+ },
+ {
+  "term": "Word clock",
+  "definition": "The signal that sets how many audio samples a digital device plays each second.",
+  "section": "timecode",
+  "source_url": "https://www.soundonsound.com/techniques/digital-clocking-explained"
+ }
+]

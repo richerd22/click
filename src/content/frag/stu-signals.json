@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Bouncing ball film",
+  "year": "1928",
+  "kind": "Film and video",
+  "carries": "Tempo, by eye",
+  "rate": "Not stated",
+  "detail": "A small ball rises and falls with the music on the projected picture. Garity's later patent says conductors found it hard to follow.",
+  "source_url": "https://patents.google.com/patent/US1919364"
+ },
+ {
+  "name": "Stalling's tick system",
+  "year": "c. 1929",
+  "kind": "Audio",
+  "carries": "Beat, by ear",
+  "rate": "A tick every 8, 10 or 12 frames",
+  "detail": "Recorded ticks played to each musician through an earphone. The date is Carl Stalling's own recollection, in The Cartoon Music Book.",
+  "source_url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "name": "Garity beat film",
+  "year": "1930",
+  "kind": "Film and video",
+  "carries": "Beat, by ear",
+  "rate": "Not stated",
+  "detail": "Beats on a film sound track are read by a photocell and sent to headphones for each player and the conductor. Filed May 9, 1930.",
+  "source_url": "https://patents.google.com/patent/US1919364"
+ },
+ {
+  "name": "Fleischer punched tempo film",
+  "year": "1931",
+  "kind": "Film and video",
+  "carries": "Beat and tempo changes, by eye",
+  "rate": "Not stated",
+  "detail": "Holes in the beat frames let projector light through; different hole counts warn of a tempo change. Filed January 17, 1931.",
+  "source_url": "https://patents.google.com/patent/US1907774"
+ },
+ {
+  "name": "Music stand tempo lights",
+  "year": "1931",
+  "kind": "Film and video",
+  "carries": "Tempo, by eye",
+  "rate": "Not stated",
+  "detail": "A Disney patent suggests flashing small lights fixed to the musicians' stands.",
+  "source_url": "https://patents.google.com/patent/US1941341A/en"
+ },
+ {
+  "name": "Frame click (punched)",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Beat, by ear",
+  "rate": "1,440 divided by frames per beat, at 24 frames a second",
+  "detail": "Holes punched beside the picture click at regular spacings, with eight possible positions in each frame.",
+  "source_url": "https://phaedrus-audio.com/music_2_picture.htm"
+ },
+ {
+  "name": "Newman System",
+  "year": "",
+  "kind": "Film and video",
+  "carries": "Cue points and tempo, by eye",
+  "rate": "Not stated",
+  "detail": "Streamers, flutters and punches on the picture, developed by Alfred Newman at Fox.",
+  "source_url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "name": "Knudson Book (Project Tempo)",
+  "year": "1965",
+  "kind": "Film and video",
+  "carries": "Click timings, in print",
+  "rate": "Not stated",
+  "detail": "Music editor Carroll Knudson's tables relating tempo, clicks and running time.",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "name": "Reference pulse on tape",
+  "year": "1977",
+  "kind": "Audio",
+  "carries": "Timing pulse for a synthesizer",
+  "rate": "Not stated",
+  "detail": "Robbie Wedel had a pulse recorded on track 16 so the Moog could lock to the first take of I Feel Love.",
+  "source_url": "https://www.soundonsound.com/techniques/classic-tracks-donna-summer-feel-love"
+ },
+ {
+  "name": "Auricle",
+  "year": "1983",
+  "kind": "Film and video",
+  "carries": "Clicks",
+  "rate": "Not stated",
+  "detail": "Film scoring software by Ron and Richard Grant.",
+  "source_url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "name": "DAT or MiniDisc with click",
+  "year": "2003",
+  "kind": "Audio",
+  "carries": "Click on one channel, music on the other",
+  "rate": "Not stated",
+  "detail": "A stage method described by Gavin Harrison; the click channel goes only to the musicians. The year is the article's.",
+  "source_url": "https://www.soundonsound.com/techniques/preparing-backing-tracks-live-use"
+ },
+ {
+  "name": "Eight-track digital recorder",
+  "year": "2003",
+  "kind": "Audio",
+  "carries": "Stems plus click",
+  "rate": "Track eight for the click",
+  "detail": "Harrison's survey covers ADAT and similar machines. The year is the article's.",
+  "source_url": "https://www.soundonsound.com/techniques/playing-backing-tracks"
+ },
+ {
+  "name": "Guide cue track",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Section names, by voice",
+  "rate": "Not stated",
+  "detail": "Voice cues for the intro, verse and chorus, heard in in-ear monitors.",
+  "source_url": "https://christianitytoday.com/ct/2024/april-web-only/contemporary-worship-music-drummer-church-band-tech-genre.html"
+ },
+ {
+  "name": "Radial SW8-USB",
+  "year": "",
+  "kind": "Audio",
+  "carries": "Eight channels from main or backup computer",
+  "rate": "1 kHz tone; switches in as little as 10 ms",
+  "detail": "Moves to the backup computer when the main one drops out. Three units link for 24 channels.",
+  "source_url": "https://www.radialeng.com/wp-content/uploads/2026/03/SW8-USB-owners-manual-WEB-03-2026.pdf"
+ }
+]

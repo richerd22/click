@@ -1,0 +1,2528 @@
+[
+ {
+  "n": 1,
+  "key": "met-avid-click",
+  "title": "Avid: How to Create a Click Track in Pro Tools",
+  "url": "https://www.avid.com/pro-tools/user-guide/create-click-track"
+ },
+ {
+  "n": 2,
+  "key": "met-psw",
+  "title": "ProSoundWeb: Church Sound: Fun With Timecode",
+  "url": "https://www.prosoundweb.com/church-sound-fun-with-timecode/"
+ },
+ {
+  "n": 3,
+  "key": "met-apple",
+  "title": "Apple Support: Edit to the beat in Final Cut Pro for Mac",
+  "url": "https://support.apple.com/guide/final-cut-pro/ver65b55a2b7/mac"
+ },
+ {
+  "n": 4,
+  "key": "met-serato",
+  "title": "Serato Support: Beat Sync",
+  "url": "https://support.serato.com/hc/en-us/articles/227627128-Beat-Sync"
+ },
+ {
+  "n": 5,
+  "key": "met-plsn",
+  "title": "PLSN: Slaying the Beast: A Modern Tale of Timecode",
+  "url": "https://plsn.com/articles/technopolis/slaying-the-beast-a-modern-tale-of-timecode"
+ },
+ {
+  "n": 6,
+  "key": "met-midi-rt",
+  "title": "IEEE Computer Society Press: System Real Time Messages",
+  "url": "https://www.lim.di.unimi.it/IEEE/MIDI/SOT3.HTM"
+ },
+ {
+  "n": 7,
+  "key": "met-smpte",
+  "title": "SMPTE: Understanding Standards: Time Code",
+  "url": "https://www.smpte.org/blog/understanding-standards-time-code"
+ },
+ {
+  "n": 8,
+  "key": "met-sos-mtc",
+  "title": "Sound On Sound: SMPTE & MTC (MIDI Time Code)",
+  "url": "https://www.soundonsound.com/techniques/smpte-mtc-midi-time-code"
+ },
+ {
+  "n": 9,
+  "key": "met-bh",
+  "title": "B&H Explora: Timecode versus Sync: How They Differ and Why it Matters",
+  "url": "https://static.bhphotovideo.com/explora/video/tips-and-solutions/timecode-versus-sync-how-they-differ-and-why-it-matters"
+ },
+ {
+  "n": 10,
+  "key": "met-link",
+  "title": "Ableton: Link Documentation",
+  "url": "https://ableton.github.io/link"
+ },
+ {
+  "n": 11,
+  "key": "met-codm",
+  "title": "Concise Oxford Dictionary of Music, via Encyclopedia.com: metronome",
+  "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/metronome"
+ },
+ {
+  "n": 12,
+  "key": "met-ptp",
+  "title": "DesignSpark: Audio Video Bridging: An Introduction to IEEE 1588 Precision Time Protocol",
+  "url": "https://www.rs-online.com/designspark/an-introduction-to-ieee-1588-precision-time-protocol"
+ },
+ {
+  "n": 13,
+  "key": "met-ma3",
+  "title": "MA Lighting: Timecode Show (grandMA3 User Manual 2.5)",
+  "url": "https://help.malighting.com/grandMA3/2.5/HTML/timecode.html"
+ },
+ {
+  "n": 14,
+  "key": "met-db90",
+  "title": "BOSS: DB-90 Dr. Beat",
+  "url": "https://www.boss.info/uk/products/db-90"
+ },
+ {
+  "n": 15,
+  "key": "met-tentacle",
+  "title": "Tentacle Sync: SYNC E | Small & Lightweight Timecode Generator",
+  "url": "https://tentaclesync.com/sync-e"
+ },
+ {
+  "n": 16,
+  "key": "met-itu",
+  "title": "ITU-R BT.1359-1: Relative timing of sound and vision for broadcasting",
+  "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf"
+ },
+ {
+  "n": 17,
+  "key": "met-lester",
+  "title": "Audio Engineering Society: The Effects of Latency on Live Sound Monitoring",
+  "url": "https://aes.org/publications/elibrary-page/?id=14256"
+ },
+ {
+  "n": 18,
+  "key": "met-jnd",
+  "title": "Audio Mostly 2024: Measuring the Just Noticeable Difference for Audio Latency",
+  "url": "https://epub.uni-regensburg.de/59003/1/JND_Audio_Latency.pdf"
+ },
+ {
+  "n": 19,
+  "key": "met-rasch",
+  "title": "Mens en Melodie: Synchronisatie bij ensemblespel",
+  "url": "https://publications.tno.nl/publication/34637177/fvRTQS/rasch1979synchronisatie.pdf"
+ },
+ {
+  "n": 20,
+  "key": "met-chafe",
+  "title": "Perception: Effect of temporal separation on synchronization in rhythmic performance",
+  "url": "https://ccrma.stanford.edu/~jcaceres/publications/PDFs/journals/2010-chafe_caceres_gurevich-Perception-effect_sync_rhythm-p6465.pdf"
+ },
+ {
+  "n": 21,
+  "key": "met-chafe09",
+  "title": "Stanford CCRMA: Temporal Separation in Duo Rhythmic Performance",
+  "url": "https://ccrma.stanford.edu/~cc/vox/temporal-separation-perception.pdf"
+ },
+ {
+  "n": 22,
+  "key": "met-mw",
+  "title": "Merriam-Webster: click",
+  "url": "https://www.merriam-webster.com/dictionary/click"
+ },
+ {
+  "n": 23,
+  "key": "met-oald",
+  "title": "Oxford Learner's Dictionaries: Definition of click noun from the Oxford Advanced Learner's Dictionary",
+  "url": "https://www.oxfordlearnersdictionaries.com/definition/english/click_2"
+ },
+ {
+  "n": 24,
+  "key": "metx-sos-gloss",
+  "title": "Sound On Sound: Click Track",
+  "url": "https://www.soundonsound.com/glossary/click-track"
+ },
+ {
+  "n": 25,
+  "key": "met-sweetwater",
+  "title": "Sweetwater inSync: Count off (Count in)",
+  "url": "https://www.sweetwater.com/insync/count-off-count/"
+ },
+ {
+  "n": 26,
+  "key": "met-avid-count",
+  "title": "Avid: How to Use Countoff in Pro Tools | Recording Count-In Guide",
+  "url": "https://www.avid.com/pro-tools/user-guide/countoff"
+ },
+ {
+  "n": 27,
+  "key": "met-eb1860",
+  "title": "Encyclopaedia Britannica Historical Editions: METRONOME (1860)",
+  "url": "https://jimclifford.ca/early_encyclopedia_britannica/articles/1860/eb_8th_1860_010856.html"
+ },
+ {
+  "n": 28,
+  "key": "met-amcyc",
+  "title": "The American Cyclopaedia: Metronome",
+  "url": "https://chestofbooks.com/reference/American-Cyclopaedia-7/Metronome.html"
+ },
+ {
+  "n": 29,
+  "key": "met-measure11",
+  "title": "Cambridge Core: Winkel's Prototype (Chapter 11) - Measure",
+  "url": "https://cambridge.org/core/books/measure/winkels-prototype/CA5C8C60492998D2C29044802BDD19A1"
+ },
+ {
+  "n": 30,
+  "key": "met-grove",
+  "title": "A Dictionary of Music and Musicians, Volume II (Macmillan, 1880), via Internet Archive",
+  "url": "https://archive.org/stream/imslp-of-music-and-musicians-grove-george/PMLP192599-A_Dictionary_of_music_and_musicians_v2_1880_UCBerkeley_djvu.txt"
+ },
+ {
+  "n": 31,
+  "key": "met-measure12",
+  "title": "Cambridge Core: Maelzel's Metronome (Chapter 12) - Measure",
+  "url": "https://cambridge.org/core/books/measure/maelzels-metronome/720B9ED61CD844C8619AD0C8EEC2AB72"
+ },
+ {
+  "n": 32,
+  "key": "met-meinel",
+  "title": "University of Regensburg: Das Regensburger Mälzel-Metronom von 1816: Biographie eines Objekts",
+  "url": "https://epub.uni-regensburg.de/55488/1/Meinel_Maelzel-Metronom_2023.pdf"
+ },
+ {
+  "n": 33,
+  "key": "met-momh",
+  "title": "Museum of Music History: Johann Nepomuk MAELZEL (1772-1838)",
+  "url": "https://momh.org.uk/exhibitions/johann-nepomuk-maelzel-1772-1838"
+ },
+ {
+  "n": 34,
+  "key": "met-donat",
+  "title": "BBC Music Magazine (Classical Music): Who invented the metronome?",
+  "url": "https://www.classical-music.com/articles/who-invented-the-metronome"
+ },
+ {
+  "n": 35,
+  "key": "met-measure15",
+  "title": "Cambridge Core: New Currents (Chapter 15) - Measure",
+  "url": "https://cambridge.org/core/books/measure/new-currents/A9A0266ACBC6F6A911C937FE821BA52D"
+ },
+ {
+  "n": 36,
+  "key": "met-puls",
+  "title": "Bulletin of the Scientific Instrument Society: Recreating the Pulsilogium of Santorio: Outlines for a Historically-Engaged Endeavour",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420152"
+ },
+ {
+  "n": 37,
+  "key": "met-franz-hist",
+  "title": "Franz Manufacturing Company: history of the metronome",
+  "url": "https://www.franzmfg.com/history.htm"
+ },
+ {
+  "n": 38,
+  "key": "met-measure6",
+  "title": "Cambridge Core: New Systems (Chapter 6) - Measure",
+  "url": "https://cambridge.org/core/books/measure/new-systems/B114AD097ABE1CCDE5A789DCF20B72D9"
+ },
+ {
+  "n": 39,
+  "key": "met-tau",
+  "title": "Tel Aviv University: The Metronome",
+  "url": "https://tau.ac.il/education/muse/museum/galileo/metronom.html"
+ },
+ {
+  "n": 40,
+  "key": "met-purdue",
+  "title": "Purdue University Department of Physics and Astronomy: Demos, 1S-04 Metronome",
+  "url": "https://www.physics.purdue.edu/demos/display_page.php?item=1S-04"
+ },
+ {
+  "n": 41,
+  "key": "met-pantaleone",
+  "title": "American Journal of Physics: Synchronization of metronomes",
+  "url": "https://www.uaa.alaska.edu/academics/college-of-arts-and-sciences/departments/physics-and-astronomy/_documents/metro.pdf"
+ },
+ {
+  "n": 42,
+  "key": "met-scimus",
+  "title": "Science Museum Group: Metronome, Malzel type",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co1332/metronome-malzel-type-metronome"
+ },
+ {
+  "n": 43,
+  "key": "metx-epm13",
+  "title": "Seiko Instruments, via Kyodo News PR Wire: 世界初 リモコン式のクオーツ振り子メトロノーム「EPM5000」発売",
+  "url": "https://kyodonewsprwire.jp/prwfile/release/M100636/201310085228/_prw_PR1fl_7d3PeKWX.pdf"
+ },
+ {
+  "n": 44,
+  "key": "met-seiko-epm",
+  "title": "Seiko Instruments: The All New Revolutionary \"Quartz e-Pendulum Metronome\" (EPM5000)",
+  "url": "https://www.sii.co.jp/music/english/products/metronome/epm5000.html"
+ },
+ {
+  "n": 45,
+  "key": "met-korg",
+  "title": "Korg: MA-1 - Solo Metronome",
+  "url": "https://www.korg.com/us/products/tuners/ma_1/index.php"
+ },
+ {
+  "n": 46,
+  "key": "metx-korg11",
+  "title": "No Treble: Korg Releases MA-1 Solo Metronome",
+  "url": "https://www.notreble.com/buzz/2011/08/14/korg-releases-ma-1-solo-metronome/"
+ },
+ {
+  "n": 47,
+  "key": "met-bhaus",
+  "title": "Beethoven-Haus Bonn: Hörrohre Beethovens, 1813 - Anonyme Fotografie, um 1910",
+  "url": "https://www.beethoven.de/en/media/view/6536380897296384"
+ },
+ {
+  "n": 48,
+  "key": "met-thayer",
+  "title": "Project Gutenberg: The Life of Ludwig van Beethoven, Volume II",
+  "url": "https://www.gutenberg.org/files/43592/43592-h/43592-h.htm"
+ },
+ {
+  "n": 49,
+  "key": "met-lindahall",
+  "title": "Linda Hall Library: Scientist of the Day - Johann Nepomuk Maelzel",
+  "url": "https://www.lindahall.org/about/news/scientist-of-the-day/johann-nepomuk-maelzel/"
+ },
+ {
+  "n": 50,
+  "key": "met-bakers",
+  "title": "Baker's Biographical Dictionary of Musicians, via Encyclopedia.com: Maelzel, Johannes Nepomuk",
+  "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/maelzel-johannes-nepomuk"
+ },
+ {
+  "n": 51,
+  "key": "met-interlude",
+  "title": "Interlude: The Componium of Dietrich Nikolaus Winkel",
+  "url": "https://interlude.hk/componium-dietrich-nikolaus-winkel/"
+ },
+ {
+  "n": 52,
+  "key": "met-joa",
+  "title": "Journal of Antiques and Collectibles: Keeping Perfect Time: The Metronome's History & Role in Music",
+  "url": "https://journalofantiques.com/?p=20329"
+ },
+ {
+  "n": 53,
+  "key": "met-hood",
+  "title": "Hood Museum of Art: Seth Thomas metronome, Scientific Instrument",
+  "url": "https://hoodmuseum.dartmouth.edu/objects/2002.1.34091"
+ },
+ {
+  "n": 54,
+  "key": "metx-wittner",
+  "title": "German Pavilion, NAMM Show: Wittner - Setting the Standard in Precision for 130 Years",
+  "url": "https://namm.german-pavilion.com/en/sites/products-services/169116"
+ },
+ {
+  "n": 55,
+  "key": "met-namm",
+  "title": "NAMM: Horst Wittner",
+  "url": "https://namm.org/library/oral-history/horst-wittner"
+ },
+ {
+  "n": 56,
+  "key": "met-sos-roland",
+  "title": "Sound On Sound: The History Of Roland: Part 2",
+  "url": "https://www.soundonsound.com/people/history-roland-part-2"
+ },
+ {
+  "n": 57,
+  "key": "met-db66",
+  "title": "BOSS: DB-66 Dr. Beat",
+  "url": "https://www.boss.info/us/products/db-66/"
+ },
+ {
+  "n": 58,
+  "key": "met-seiko-cat",
+  "title": "Seiko Instruments: High Performance Metronome with 3-Channel Setting Memory (2025 catalog)",
+  "url": "https://sii.co.jp/music/english/download/catalog/2025_catalog_E.pdf"
+ },
+ {
+  "n": 59,
+  "key": "met-harp",
+  "title": "Harp Column: Metronome Apps You Can Count On",
+  "url": "https://harpcolumn.com/blog/metronome-apps-you-can-count-on"
+ },
+ {
+  "n": 60,
+  "key": "met-sos-pulse",
+  "title": "Sound On Sound: Soundbrenner Pulse",
+  "url": "https://www.soundonsound.com/reviews/soundbrenner-pulse"
+ },
+ {
+  "n": 61,
+  "key": "met-franz-patent",
+  "title": "Google Patents: Drive mechanism for electric metronomes or the like (US2715841A)",
+  "url": "https://patents.google.com/patent/US2715841A/"
+ },
+ {
+  "n": 62,
+  "key": "met-md",
+  "title": "Modern Drummer: Modern Drummer Education Team Weighs In On: Practicing With a Metronome",
+  "url": "https://www.moderndrummer.com/?p=19285"
+ },
+ {
+  "n": 63,
+  "key": "met-notreble",
+  "title": "No Treble: Metronomes: The Debate for Bassists",
+  "url": "https://www.notreble.com/buzz/2012/11/28/metronomes-the-debate-for-bassists/"
+ },
+ {
+  "n": 64,
+  "key": "metx-berlin",
+  "title": "All About Jazz: Jeff Berlin: Still the Ace of Bass",
+  "url": "https://www.allaboutjazz.com/jeff-berlin-still-the-ace-of-bass-jeff-berlin-by-john-patten"
+ },
+ {
+  "n": 65,
+  "key": "met-mcgill",
+  "title": "Experimental Brain Research: Musical training enhances temporal adaptation of auditory-motor synchronization",
+  "url": "https://escholarship.mcgill.ca/downloads/kk91fs53v"
+ },
+ {
+  "n": 66,
+  "key": "met-chester",
+  "title": "University of Chester: Sensorimotor Synchronisation and Entrainment in Musical Timekeeping: Metronome Configurations and Preliminary Implications for Music Education",
+  "url": "https://chesterrep.openrepository.com/server/api/core/bitstreams/5de886f7-bff0-49be-b3f5-939661d1319b/content"
+ },
+ {
+  "n": 67,
+  "key": "met-wsu",
+  "title": "Australian Journal of Music Education: A preliminary study : is the metronome harmful or helpful?",
+  "url": "https://researchers.westernsydney.edu.au/en/publications/a-preliminary-study-is-the-metronome-harmful-or-helpful/"
+ },
+ {
+  "n": 68,
+  "key": "met-musicradar",
+  "title": "MusicRadar: \"It's often more difficult to play with a consistently even feel at slower tempos than fast ones\": 10 tips to help drummers to develop better timing",
+  "url": "https://www.musicradar.com/news/10-ways-for-drummers-to-develop-better-timing"
+ },
+ {
+  "n": 69,
+  "key": "met-physworld",
+  "title": "Physics World: The secret of the synchronized pendulums",
+  "url": "https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/"
+ },
+ {
+  "n": 70,
+  "key": "met-ccrma",
+  "title": "CCRMA Wiki, Stanford: Ligeti Poeme Symphonique",
+  "url": "https://ccrma.stanford.edu/wiki/Ligeti_Poeme_Symphonique"
+ },
+ {
+  "n": 71,
+  "key": "met-gaudeamus",
+  "title": "Gaudeamus: Concert for a hundred ticking things",
+  "url": "https://gaudeamus.nl/en/jubileum/ligetis-poeme-symphonique-the-premiere-in-1963/"
+ },
+ {
+  "n": 72,
+  "key": "met-moma",
+  "title": "MoMA: Man Ray. Indestructible Object (or Object to Be Destroyed)",
+  "url": "https://www.moma.org/collection/works/81209"
+ },
+ {
+  "n": 73,
+  "key": "metx-metmanray",
+  "title": "The Metropolitan Museum of Art: Man Ray, object 907041",
+  "url": "https://www.metmuseum.org/art/collection/search/907041"
+ },
+ {
+  "n": 74,
+  "key": "met-momalearn",
+  "title": "MoMA Learning: Man Ray. Indestructible Object. 1964 (replica of 1923 original)",
+  "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/man-ray-indestructible-object-1964-replica-of-1923-original/"
+ },
+ {
+  "n": 75,
+  "key": "tem-tactus",
+  "title": "Kazu Suwa: Note Values, Tactus and Mensural Notation (Tempi Part 1)",
+  "url": "https://www.kazu-classicalguitar.co.uk/essays/tempi/part1/note-values-tactus-mensural-notation"
+ },
+ {
+  "n": 76,
+  "key": "tem-jerold",
+  "title": "Performance Practice Review: Numbers and Tempo: 1630-1800",
+  "url": "https://core.ac.uk/download/70972204.pdf"
+ },
+ {
+  "n": 77,
+  "key": "tem-mw",
+  "title": "Merriam-Webster: Allegro Definition & Meaning",
+  "url": "https://www.merriam-webster.com/dictionary/allegro"
+ },
+ {
+  "n": 78,
+  "key": "tem-cfmterms",
+  "title": "Classic FM: Musical terms: A glossary of useful terminology",
+  "url": "https://www.classicfm.com/discover-music/musical-terms/"
+ },
+ {
+  "n": 79,
+  "key": "tem-mosel",
+  "title": "The Beethoven Project: How Fast Shall We Play?",
+  "url": "https://thebeethovenproject.com/how-fast-shall-we-play/"
+ },
+ {
+  "n": 80,
+  "key": "temx-moselthesis",
+  "title": "University of Cape Town (Stewart Young): A Reappraisal of Tempo, Character and their Relationship, with particular respect to the music of Beethoven and Schumann (Volume Two)",
+  "url": "https://open.uct.ac.za/bitstreams/a7f5e4a5-3c90-4f02-b8b2-9413dd2c3083/download"
+ },
+ {
+  "n": 81,
+  "key": "tem-ninth",
+  "title": "Early Music (Oxford University Research Archive): The metronome marks for Beethoven's Ninth Symphony in context",
+  "url": "https://ora.ox.ac.uk/objects/uuid:d3f8c956-be7c-4064-bde9-9cdb387fb0a8/files/sp8418p07c"
+ },
+ {
+  "n": 82,
+  "key": "tem-lumen",
+  "title": "Lumen Learning: Tempo Markings and Changes",
+  "url": "https://courses.lumenlearning.com/rangercollege-musicappreciation/chapter/tempo-markings-and-changes/"
+ },
+ {
+  "n": 83,
+  "key": "tem-masterclass",
+  "title": "MasterClass: Music 101: What Is Tempo? How Is Tempo Used in Music?",
+  "url": "https://www.masterclass.com/articles/music-101-what-is-tempo-how-is-tempo-used-in-music"
+ },
+ {
+  "n": 84,
+  "key": "tem-vsm",
+  "title": "Virtual Sheet Music: Free Online Metronome - Real Metronome",
+  "url": "https://virtualsheetmusic.com/metronome"
+ },
+ {
+  "n": 85,
+  "key": "tem-yousician",
+  "title": "Yousician: Tempo: How Fast Should You Play a Song",
+  "url": "https://yousician.com/blog/tempo"
+ },
+ {
+  "n": 86,
+  "key": "tem-bbcmm",
+  "title": "BBC Music Magazine: Allegro meaning: what does the instruction allegro mean in music?",
+  "url": "https://www.classical-music.com/apple-news-ingest/what-does-allegro-mean-in-music"
+ },
+ {
+  "n": 87,
+  "key": "tem-ni",
+  "title": "Native Instruments: How to use tempo in music to create dynamics and shape emotions",
+  "url": "https://blog.native-instruments.com/tempo-in-music/"
+ },
+ {
+  "n": 88,
+  "key": "tem-bonn",
+  "title": "Beethoven-Haus Bonn: Metronome",
+  "url": "https://www.beethoven.de/en/glossar_archiv/view/6222527068110848/Metronom"
+ },
+ {
+  "n": 89,
+  "key": "tem-ams",
+  "title": "Notices of the American Mathematical Society: Was Something Wrong with Beethoven's Metronome?",
+  "url": "https://community.ams.org/notices/201309/rnoti-p1146.pdf"
+ },
+ {
+  "n": 90,
+  "key": "tem-plos",
+  "title": "PLOS ONE: Conductors' tempo choices shed light over Beethoven's metronome",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743971"
+ },
+ {
+  "n": 91,
+  "key": "tem-eroica",
+  "title": "UCLA (eScholarship): Tempo and Character in Beethoven's Symphony No. 3, Op. 55 (Eroica): A Performer's Guide",
+  "url": "https://escholarship.org/content/qt0zg3z97s/qt0zg3z97s.pdf?t=pjxjat"
+ },
+ {
+  "n": 92,
+  "key": "tem-henschel",
+  "title": "George Henschel (Richard G. Badger, 1907): Personal Recollections of Johannes Brahms",
+  "url": "https://s9.imslp.org/files/imglnks/usimg/0/07/IMSLP161893-PMLP290721-GHenschel_Personal_Recollections_of_Johannes_Brahms_ocr.pdf"
+ },
+ {
+  "n": 93,
+  "key": "tem-roxburgh",
+  "title": "Conducting for a New Era (Boydell & Brewer): Metronome marks",
+  "url": "https://cambridge.org/core/books/conducting-for-a-new-era/metronome-marks/CB578F267A652B3344E5922D8E2B0D82"
+ },
+ {
+  "n": 94,
+  "key": "tem-puccini",
+  "title": "College Music Symposium (San Francisco Opera): Problems of Tempo in Puccini's Arias",
+  "url": "https://www.sfopera.com/contentassets/6aa7ce0b12dc468ca5585afc3ba9a0e5/problems-of-tempo-in-puccinis-operas.pdf"
+ },
+ {
+  "n": 95,
+  "key": "tem-bolero",
+  "title": "Utah Symphony: Ravel - Boléro",
+  "url": "https://usuo.org/explore/2018/12/ravel-bolero-2/"
+ },
+ {
+  "n": 96,
+  "key": "tem-bach",
+  "title": "Smithsonian Magazine: Are Classical Music Performances Speeding Up?",
+  "url": "https://www.smithsonianmag.com/smart-news/study-bach-compositions-suggests-classical-music-performances-are-speeding-180970667/"
+ },
+ {
+  "n": 97,
+  "key": "tem-sole",
+  "title": "arXiv: Towards Revised Tempo Indications for Beethoven's Piano and Cello Sonatas: Czerny, Moscheles, Kolisch, and Recorded Practice 1930-2012",
+  "url": "https://arxiv.org/html/2604.18631"
+ },
+ {
+  "n": 98,
+  "key": "tem-rheingold",
+  "title": "Cambridge Opera Journal (White Rose Research Online): Richter's Wagner: a new source for tempi in Das Rheingold",
+  "url": "https://eprints.whiterose.ac.uk/80546/8/COJ"
+ },
+ {
+  "n": 99,
+  "key": "tem-wnyc",
+  "title": "WNYC: Battling Over Brahms",
+  "url": "https://wnyc.org/story/battling-over-brahms/"
+ },
+ {
+  "n": 100,
+  "key": "tem-gould",
+  "title": "Leonard Bernstein Office: The Truth About a Legend",
+  "url": "https://leonardbernstein.com/lectures/writings/the-truth-about-a-legend-glenn-gould"
+ },
+ {
+  "n": 101,
+  "key": "tem-ableton",
+  "title": "Ableton: Tempo and genre - Learning Music",
+  "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+ },
+ {
+  "n": 102,
+  "key": "tem-izotope",
+  "title": "iZotope: Using Different Tempos To Make Beats For Different Genres",
+  "url": "https://www.izotope.com/en/learn/using-different-tempos-to-make-beats-for-different-genres"
+ },
+ {
+  "n": 103,
+  "key": "tem-discobeats",
+  "title": "James Hamilton's Disco Page: January 13, 1979: All the currently played disco material arranged by number of Beats Per Minute",
+  "url": "https://jameshamiltonsdiscopage.com/1979/01/13/january-13-1979-all-the-currently-played-disco-material-arranged-by-number-of-beats-per-minute"
+ },
+ {
+  "n": 104,
+  "key": "tem-sciam",
+  "title": "Scientific American: Pop Music Became More Moody in Past 50 Years",
+  "url": "https://www.scientificamerican.com/article/scientists-discover-trends-in-pop-music/"
+ },
+ {
+  "n": 105,
+  "key": "tem-rs",
+  "title": "Rolling Stone: Pop Hits Were Really Slow (Again) in 2018",
+  "url": "https://www.rollingstone.com/music/music-news/pop-hits-2018-slow-tempo-788045/"
+ },
+ {
+  "n": 106,
+  "key": "tem-orf",
+  "title": "ORF: Der Krise zum Trotz: Pop wird heiterer und schneller",
+  "url": "https://orf.at/stories/3172910/"
+ },
+ {
+  "n": 107,
+  "key": "tem-hamilton",
+  "title": "James Hamilton's Disco Page: January 6, 1979: To BPM Or Not To BPM",
+  "url": "https://jameshamiltonsdiscopage.com/1979/01/06/january-6-1979-to-bpm-or-not-to-bpm/"
+ },
+ {
+  "n": 108,
+  "key": "tem-djhistory",
+  "title": "DJ History: James Hamilton's Disco Pages 1975-82",
+  "url": "https://djhistory.com/read/james-hamiltons-disco-pages-1975-82/"
+ },
+ {
+  "n": 109,
+  "key": "tem-hamiltonjan",
+  "title": "James Hamilton's Disco Page: January 27, 1979: Disco jocks are now thinking more than ever before about mixing their records",
+  "url": "https://jameshamiltonsdiscopage.com/1979/01/27/january-27-1979-disco-jocks-are-now-thinking-more-than-ever-before-about-mixing-their-records"
+ },
+ {
+  "n": 110,
+  "key": "temx-weafeb17",
+  "title": "James Hamilton's Disco Page: February 17, 1979: Players Association, Herbie Hancock, Caroline Crawford, Rick James, Mike Mandel",
+  "url": "https://jameshamiltonsdiscopage.com/1979/02/17/february-17-1979-players-association-herbie-hancock-caroline-crawford-rick-james-mike-mandel/"
+ },
+ {
+  "n": 111,
+  "key": "tem-wea",
+  "title": "James Hamilton's Disco Page: February 24, 1979: WEA's LV Set",
+  "url": "https://jameshamiltonsdiscopage.com/1979/02/24/february-24-1979-weas-lv-set/"
+ },
+ {
+  "n": 112,
+  "key": "tem-cage",
+  "title": "Euronews: The longest musical composition in the world changes chords for the first time in two years",
+  "url": "https://www.euronews.com/culture/2026/08/05/the-longest-musical-composition-in-the-world-changes-chords-for-the-first-time-in-two-year"
+ },
+ {
+  "n": 113,
+  "key": "temx-cageproject",
+  "title": "John-Cage-Orgel-Kunst-Projekt Halberstadt: The project (table of sound changes)",
+  "url": "https://aslsp.org/the-project.html"
+ },
+ {
+  "n": 114,
+  "key": "tem-cagesmith",
+  "title": "Smithsonian Magazine: This Organ Is Playing a 639-Year-Long Song. It Just Changed Chords for the First Time in Two Years",
+  "url": "https://www.smithsonianmag.com/smart-news/crowds-watch-an-organ-playing-a-639-year-long-song-change-chords-180983750/"
+ },
+ {
+  "n": 115,
+  "key": "tem-extratone",
+  "title": "Bandcamp Daily: An Introduction to Extratone: The World's Fastest Music Genre",
+  "url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre"
+ },
+ {
+  "n": 116,
+  "key": "tem-berklee",
+  "title": "Berklee: Why Lead Sheets?",
+  "url": "https://www.berklee.edu/news/why-lead-sheets"
+ },
+ {
+  "n": 117,
+  "key": "tem-carter",
+  "title": "Popular Music (Cambridge): Pivot Mixing: Tempo Modulation in Electronic Dance Music",
+  "url": "https://www.cambridge.org/core/product/0B4FE501A63DF7B5D6B5D01167795990/core-reader"
+ },
+ {
+  "n": 118,
+  "key": "stu-garity",
+  "title": "Google Patents: US1919364A - Method of and means for scoring motion pictures",
+  "url": "https://patents.google.com/patent/US1919364"
+ },
+ {
+  "n": 119,
+  "key": "stu-stalling",
+  "title": "The Cartoon Music Book (Chicago Review Press, 2002): An Interview with Carl Stalling",
+  "url": "https://www.chicagoreviewpress.com/the-cartoon-music-book-products-9781556524738.php"
+ },
+ {
+  "n": 120,
+  "key": "stu-scl",
+  "title": "Society of Composers & Lyricists: Max Steiner",
+  "url": "https://thescl.com/hall-of-fame/max-steiner/"
+ },
+ {
+  "n": 121,
+  "key": "stu-awn",
+  "title": "Animation World Network: Music for Animation: The Golden Years",
+  "url": "https://www.awn.com/print/animationworld/music-animation-golden-years"
+ },
+ {
+  "n": 122,
+  "key": "stux-wegele",
+  "title": "Peter Wegele, Der Filmkomponist Max Steiner (Böhlau, 2012), page 27, quoting Steiner's memoir Notes To You",
+  "url": "https://austria-forum.org/web-books/en/maxsteiner00de2012isds/000027"
+ },
+ {
+  "n": 123,
+  "key": "stu-sosclick",
+  "title": "Sound on Sound: Q. When was the click invented?",
+  "url": "https://www.soundonsound.com/sound-advice/q-when-was-click-invented"
+ },
+ {
+  "n": 124,
+  "key": "stu-fleischer",
+  "title": "Google Patents: US1907774A - Tempo indicating motion picture film",
+  "url": "https://patents.google.com/patent/US1907774"
+ },
+ {
+  "n": 125,
+  "key": "stux-d23",
+  "title": "D23: Wilfred Jackson",
+  "url": "https://d23.com/walt-disney-legend/wilfred-jackson/"
+ },
+ {
+  "n": 126,
+  "key": "stu-cinephile",
+  "title": "Cinephile: Lunacy at Termite Terrace: The Slapstick Style of Warner Bros. Animation",
+  "url": "https://ojs.library.ubc.ca/index.php/cinephile/article/download/197955/192368/247296"
+ },
+ {
+  "n": 127,
+  "key": "stu-photoplay",
+  "title": "Google Patents: US1941341A - Method and apparatus for synchronizing photoplays",
+  "url": "https://patents.google.com/patent/US1941341A/en"
+ },
+ {
+  "n": 128,
+  "key": "stu-meandri",
+  "title": "Ilario Meandri, University of Turin repository: Tecniche e prassi di sincronizzazione musica e immagine: dal processo compositivo alla recording session",
+  "url": "https://iris.unito.it/retrieve/e27ce426-d2b7-2581-e053-d805fe0acbaa/Tecniche%20e%20prassi%20di%20sincronizzazione%20musica%20immagine.pdf"
+ },
+ {
+  "n": 129,
+  "key": "stux-silent",
+  "title": "San Francisco Silent Film Festival: Silly Symphonies, 1929-1935",
+  "url": "https://silentfilm.org/silly-symphonies-1929-1935/"
+ },
+ {
+  "n": 130,
+  "key": "stux-phaedrus",
+  "title": "Phaedrus Audio: Music to picture",
+  "url": "https://phaedrus-audio.com/music_2_picture.htm"
+ },
+ {
+  "n": 131,
+  "key": "stu-at24",
+  "title": "Acoustics Today: Shawn Murphy, Motion Picture Scoring Stages: An Overview (page 24)",
+  "url": "https://acousticstoday.org/issues/2013AT/Apr2013/files/basic-html/page24.html"
+ },
+ {
+  "n": 132,
+  "key": "stu-harman",
+  "title": "Harman Professional: Live Movie Concerts: Experiencing Classic Films with Composer and Conductor David Newman",
+  "url": "https://pro.harman.com/insights/?p=1606"
+ },
+ {
+  "n": 133,
+  "key": "stux-tvacad",
+  "title": "Television Academy: Ron Grant",
+  "url": "https://www.televisionacademy.com/bios/ron-grant"
+ },
+ {
+  "n": 134,
+  "key": "stu-at35",
+  "title": "Acoustics Today: Shawn Murphy, Motion Picture Scoring Stages: An Overview (page 35)",
+  "url": "https://acousticstoday.org/issues/2013AT/Apr2013/files/basic-html/page35.html"
+ },
+ {
+  "n": 135,
+  "key": "stu-integral",
+  "title": "Integral: Tempo Variability in Billboard Hot 100 Songs, 1966-1995: Patterns, Click Tracks, and Historical Change",
+  "url": "https://theory.esm.rochester.edu/integral/?p=9705"
+ },
+ {
+  "n": 136,
+  "key": "stu-stayin",
+  "title": "Sound on Sound: Classic Tracks: The Bee Gees 'Stayin' Alive'",
+  "url": "https://www.soundonsound.com/techniques/classic-tracks-bee-gees-stayin-alive"
+ },
+ {
+  "n": 137,
+  "key": "stu-ifeellove",
+  "title": "Sound on Sound: Classic Tracks: Donna Summer 'I Feel Love'",
+  "url": "https://www.soundonsound.com/techniques/classic-tracks-donna-summer-feel-love"
+ },
+ {
+  "n": 138,
+  "key": "stu-bartos",
+  "title": "Sound on Sound: Karl Bartos: Elektric Music & Kraftwerk",
+  "url": "https://www.soundonsound.com/people/karl-bartos-elektric-music-kraftwerk"
+ },
+ {
+  "n": 139,
+  "key": "stu-kraftwerk",
+  "title": "MusicRadar: When the computer came along, the magic was over because we didn't play together anymore: How technology ultimately killed Kraftwerk",
+  "url": "https://www.musicradar.com/artists/when-the-computer-came-along-the-magic-was-over-because-we-didnt-play-together-anymore-how-technology-ultimately-killed-kraftwerk"
+ },
+ {
+  "n": 140,
+  "key": "stu-oicrm",
+  "title": "Revue musicale OICRM: Finding a Fingerprint. Microtiming and Tempo Variability in Five Renowned Rock Drummers",
+  "url": "https://revuemusicaleoicrm.org/vol12-n2/microtiming-tempo-variability-rock-drummers/"
+ },
+ {
+  "n": 141,
+  "key": "stu-johns",
+  "title": "Guitar Player: Recording engineer Glyn Johns on why he never used click tracks when working with the Rolling Stones, Beatles and Led Zeppelin",
+  "url": "https://www.guitarplayer.com/makers/glyn-johns-on-why-he-never-records-to-click-tracks"
+ },
+ {
+  "n": 142,
+  "key": "stu-tool",
+  "title": "MusicRadar: Danny Carey reveals that Tool have never recorded to a click",
+  "url": "https://www.musicradar.com/news/tool-have-never-recorded-to-a-click-danny-carey-rick-beato-interview"
+ },
+ {
+  "n": 143,
+  "key": "stu-vig",
+  "title": "American Songwriter: Butch Vig Remembers 'Nevermind' 30 Years Later",
+  "url": "https://americansongwriter.com/butch-vig-remembers-nevermind-30-years-later"
+ },
+ {
+  "n": 144,
+  "key": "stux-spin",
+  "title": "SPIN: Jon Stewart's Nirvana Interview Reveals Lost Song",
+  "url": "https://www.spinmagazine.com/2011/09/jon-stewarts-nirvana-interview-reveals-lost-song/"
+ },
+ {
+  "n": 145,
+  "key": "stu-tempomap",
+  "title": "Sound on Sound: Pro Tools: How To Create Tempo Maps",
+  "url": "https://www.soundonsound.com/techniques/pro-tools-how-create-tempo-maps"
+ },
+ {
+  "n": 146,
+  "key": "stu-beatdetective",
+  "title": "Sound on Sound: Beat Detective In Pro Tools",
+  "url": "https://www.soundonsound.com/techniques/beat-detective-pro-tools"
+ },
+ {
+  "n": 147,
+  "key": "stu-ablewarp",
+  "title": "Ableton: Audio Clips, Tempo, and Warping - Ableton Reference Manual Version 12",
+  "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping"
+ },
+ {
+  "n": 148,
+  "key": "stu-leader",
+  "title": "Sound on Sound: Ableton Live: Leader Warping",
+  "url": "https://www.soundonsound.com/techniques/ableton-live-leader-warping"
+ },
+ {
+  "n": 149,
+  "key": "stu-bowes",
+  "title": "Classical Music: The life of a Hollywood session musician is often stressful and rarely credited... but never dull",
+  "url": "https://www.classical-music.com/features/tv-and-film-music/session-musicians"
+ },
+ {
+  "n": 150,
+  "key": "stu-anthems",
+  "title": "Sound on Sound: Jake Jackson: Recording The 2012 Olympic Anthems",
+  "url": "https://www.soundonsound.com/techniques/jake-jackson-recording-2012-olympic-anthems"
+ },
+ {
+  "n": 151,
+  "key": "stu-calgary",
+  "title": "University of Calgary: Music community united by a mouse and metronome",
+  "url": "https://www.ucalgary.ca/news/music-community-united-mouse-and-metronome"
+ },
+ {
+  "n": 152,
+  "key": "stu-variety",
+  "title": "Variety via Yahoo: Following 'Catastrophic Job Losses,' Film Scoring Gears Up to Return as Hollywood Reopens",
+  "url": "https://www.yahoo.com/entertainment/following-catastrophic-job-losses-film-004505013.html"
+ },
+ {
+  "n": 153,
+  "key": "tem-repp",
+  "title": "Psychonomic Bulletin & Review: Sensorimotor synchronization: A review of recent research (2006-2012)",
+  "url": "https://link.springer.com/article/10.3758/s13423-012-0371-2"
+ },
+ {
+  "n": 154,
+  "key": "tem-rates",
+  "title": "Advances in Cognitive Psychology (DOAJ): Rate limits of sensorimotor synchronization",
+  "url": "https://doaj.org/article/dc3f29b3977e4adf8dfe9aa998eb40de"
+ },
+ {
+  "n": 155,
+  "key": "tem-macdougall",
+  "title": "Journal of Applied Physiology: Marching to the beat of the same drummer: the spontaneous tempo of human locomotion",
+  "url": "https://cspeech.ucd.ie/Fred/docs/MacDougallMoore.pdf"
+ },
+ {
+  "n": 156,
+  "key": "tem-styns",
+  "title": "Human Movement Science: Walking on music",
+  "url": "https://core.ac.uk/download/55699008.pdf"
+ },
+ {
+  "n": 157,
+  "key": "tem-palmer",
+  "title": "Philosophical Transactions of the Royal Society B: Losing the beat: deficits in temporal coordination",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240972"
+ },
+ {
+  "n": 158,
+  "key": "tem-winkler",
+  "title": "PNAS: Newborn infants detect the beat in music",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631079"
+ },
+ {
+  "n": 159,
+  "key": "tem-york",
+  "title": "University of York: New research shows babies are born to dance",
+  "url": "https://www.york.ac.uk/news-and-events/news/2010/research/dance/"
+ },
+ {
+  "n": 160,
+  "key": "tem-snowball",
+  "title": "Patel and others (ICMPC 2008): Investigating the human-specificity of synchronization to music",
+  "url": "https://web.uvic.ca/~aschloss/course_mat/MUS%20511/ARTICLES%20AND%20REFS%20FOR%20320/Patel.pdf"
+ },
+ {
+  "n": 161,
+  "key": "tem-birds",
+  "title": "Science News: Birds bust a move to musical beats",
+  "url": "https://www.sciencenews.org/article/birds-bust-move-musical-beats"
+ },
+ {
+  "n": 162,
+  "key": "tem-ronan",
+  "title": "UC Santa Cruz: Rhythmically trained sea lion returns for an encore - and performs as well as humans",
+  "url": "https://news.ucsc.edu/2025/05/ronan-sea-lion-beats-humans/"
+ },
+ {
+  "n": 163,
+  "key": "tem-mathieu",
+  "title": "Science News: A man lost in musical time",
+  "url": "https://www.sciencenews.org/article/man-lost-musical-time"
+ },
+ {
+  "n": 164,
+  "key": "tem-adam",
+  "title": "Frontiers (PMC): The ADaptation and Anticipation Model (ADAM) of sensorimotor synchronization",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677131"
+ },
+ {
+  "n": 165,
+  "key": "tem-quartet",
+  "title": "Journal of the Royal Society Interface: Optimal feedback correction in string quartet synchronization",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3928944"
+ },
+ {
+  "n": 166,
+  "key": "tem-trio",
+  "title": "Journal of New Music Research: The Tight-interlocked Rhythm Section: Production and Perception of Synchronisation in Jazz Trio Performance",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5706983"
+ },
+ {
+  "n": 167,
+  "key": "tem-sos",
+  "title": "Sound On Sound: A Matter Of Timing",
+  "url": "https://www.soundonsound.com/people/matter-timing"
+ },
+ {
+  "n": 168,
+  "key": "tem-integraltable",
+  "title": "Integral: Tempo Variability in Billboard Hot 100 Songs, 1966-1995 (PDF with tempo tables)",
+  "url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2025/08/Integral_Vol38_Carter_Von_Appen.pdf"
+ },
+ {
+  "n": 169,
+  "key": "tem-pushed",
+  "title": "Journal of the Acoustical Society of America: Effects of instructed timing and tempo on snare drum sound in drum kit performance",
+  "url": "https://core.ac.uk/download/185504536.pdf"
+ },
+ {
+  "n": 170,
+  "key": "tem-gouldphil",
+  "title": "MusicRadar: Drummer Phil Gould explains the secrets of groove",
+  "url": "https://musicradar.com/news/drums/drummer-phil-gould-explains-the-secrets-of-groove-629872"
+ },
+ {
+  "n": 171,
+  "key": "tem-swing",
+  "title": "Acoustical Society of America: Jazz Drummers' Swing Ratio in Relation to Tempo",
+  "url": "https://acoustics.org/pressroom/httpdocs/137th/friberg.html"
+ },
+ {
+  "n": 172,
+  "key": "tem-senn",
+  "title": "Frontiers in Psychology: The Effect of Expert Performance Microtiming on Listeners' Experience of Groove in Swing or Funk Music",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050221"
+ },
+ {
+  "n": 173,
+  "key": "tem-heads",
+  "title": "Frontiers in Psychology: Microtiming in Swing and Funk affects the body movement behavior of music expert listeners",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542135"
+ },
+ {
+  "n": 174,
+  "key": "tem-hennig",
+  "title": "PLOS ONE: The Nature and Perception of Fluctuations in Human Musical Rhythms",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202537"
+ },
+ {
+  "n": 175,
+  "key": "tem-porcaro",
+  "title": "PLOS ONE: Fluctuations of Hi-Hat Timing and Dynamics in a Virtuoso Drum Track of a Popular Music Recording",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454559"
+ },
+ {
+  "n": 176,
+  "key": "tem-run",
+  "title": "Sports Medicine - Open: Spontaneous Entrainment of Running Cadence to Music Tempo",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526248/"
+ },
+ {
+  "n": 177,
+  "key": "tem-mcintosh",
+  "title": "Journal of Neurology, Neurosurgery & Psychiatry: Rhythmic auditory-motor facilitation of gait patterns in patients with Parkinson's disease",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC486690"
+ },
+ {
+  "n": 178,
+  "key": "tem-ghai",
+  "title": "Scientific Reports: Effect of rhythmic auditory cueing on parkinsonian gait: A systematic review and meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5764963"
+ },
+ {
+  "n": 179,
+  "key": "temx-ahaguide",
+  "title": "American Heart Association: Part 7: Adult Basic Life Support",
+  "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+ },
+ {
+  "n": 180,
+  "key": "tem-aha",
+  "title": "American Heart Association: CPR Fact Sheet",
+  "url": "https://heart.org/en/-/media/Files/Nation-of-Lifesavers/2025-CPR-Fact-Sheet.pdf?sc_lang=en"
+ },
+ {
+  "n": 181,
+  "key": "tem-cleveland",
+  "title": "Cleveland Clinic: Lifesaving Beats: How CPR Songs Make a Difference",
+  "url": "https://health.clevelandclinic.org/life-saving-beats-how-cpr-songs-make-a-difference"
+ },
+ {
+  "n": 182,
+  "key": "tem-neda",
+  "title": "arXiv: Self-organization in the Concert Hall: the Dynamics of Rhythmic Applause",
+  "url": "https://arxiv.org/pdf/cond-mat/0003001"
+ },
+ {
+  "n": 183,
+  "key": "tem-connick",
+  "title": "Classic FM: Jazz pianist finds ingenious way to correct audience clapping on the wrong beat",
+  "url": "https://classicfm.com/discover-music/instruments/piano/harry-connick-clapping-audience-rhythmic-displacement"
+ },
+ {
+  "n": 184,
+  "key": "stu-prep",
+  "title": "Sound on Sound: Preparing Backing Tracks For Live Use",
+  "url": "https://www.soundonsound.com/techniques/preparing-backing-tracks-live-use"
+ },
+ {
+  "n": 185,
+  "key": "stu-phone",
+  "title": "MusicRadar: The drummer's guide to running click and backing tracks from a phone or sample pad",
+  "url": "https://www.musicradar.com/news/how-to-run-click-and-backing-tracks-from-phone--drum-sample-pad-live"
+ },
+ {
+  "n": 186,
+  "key": "stu-escude",
+  "title": "Sound on Sound: Laura Escudé: Show Designer & Playback Engineer",
+  "url": "https://www.soundonsound.com/people/laura-escude-show-designer-playback-engineer"
+ },
+ {
+  "n": 187,
+  "key": "stu-iem",
+  "title": "Sound on Sound: Why I Love... In-ear Monitors",
+  "url": "https://www.soundonsound.com/people/why-love-ear-monitors"
+ },
+ {
+  "n": 188,
+  "key": "stu-blackpink",
+  "title": "Mix: Exclusive: Inside The Audio of Blackpink's 'Born Pink Encore' Tour",
+  "url": "https://www.mixonline.com/live-sound/tours/exclusive-inside-the-audio-of-blackpinks-born-pink-tour"
+ },
+ {
+  "n": 189,
+  "key": "stux-ct",
+  "title": "Christianity Today: Your Church Drummer Has More and Less to Do These Days",
+  "url": "https://christianitytoday.com/ct/2024/april-web-only/contemporary-worship-music-drummer-church-band-tech-genre.html"
+ },
+ {
+  "n": 190,
+  "key": "stu-ableplay",
+  "title": "Ableton: The Big Playback: Meet The Specialists Behind Your Favorite Live Shows",
+  "url": "https://www.ableton.com/en/blog/playback-specialists-behind-your-favorite-live-shows/"
+ },
+ {
+  "n": 191,
+  "key": "stu-baba",
+  "title": "Mix: Classic Tracks: The Who's \"Baba O'Riley\"",
+  "url": "https://www.mixonline.com/recording/classic-tracks/the-whos-baba-oriley-classic-tracks"
+ },
+ {
+  "n": 192,
+  "key": "stu-intmus",
+  "title": "International Musician and Recording World: On Tour With The Who's Road Crew, December 1975",
+  "url": "https://thewho.net/whotabs/articles/197512_who_intlmusician.html"
+ },
+ {
+  "n": 193,
+  "key": "stu-pridden",
+  "title": "Sound On Stage: Quadrophenia (Backstage With The 'Oo)",
+  "url": "https://www.muzines.co.uk/articles/quadrophenia/13615"
+ },
+ {
+  "n": 194,
+  "key": "stu-money",
+  "title": "Mix: Classic Tracks: Pink Floyd's \"Money\"",
+  "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-pink-floyds-money"
+ },
+ {
+  "n": 195,
+  "key": "stux-floyd",
+  "title": "Sound On Stage: Welcome to the Machine (Part 2): The Story of Pink Floyd's Live Sound",
+  "url": "https://www.muzines.co.uk/articles/welcome-to-the-machine/13656?theme=1"
+ },
+ {
+  "n": 196,
+  "key": "stu-playing",
+  "title": "Sound on Sound: Playing Backing Tracks",
+  "url": "https://www.soundonsound.com/techniques/playing-backing-tracks"
+ },
+ {
+  "n": 197,
+  "key": "stu-soundgirls",
+  "title": "SoundGirls: The Wild West of Playback Engineering",
+  "url": "https://soundgirls.org/?p=49701"
+ },
+ {
+  "n": 198,
+  "key": "stu-sw8",
+  "title": "Radial Engineering: Radial SW8-USB Owner's Manual",
+  "url": "https://www.radialeng.com/wp-content/uploads/2026/03/SW8-USB-owners-manual-WEB-03-2026.pdf"
+ },
+ {
+  "n": 199,
+  "key": "stu-newcastle",
+  "title": "Louder: How The Who overcame internal strife and a drummer behaving like a 'Saudi prince' to make their most poignant album",
+  "url": "https://www.loudersound.com/music/albums/the-who-quadrophenia-story"
+ },
+ {
+  "n": 200,
+  "key": "stu-vanhalen",
+  "title": "MusicRadar: Might as well jump: Van Halen suffer major malfunction onstage",
+  "url": "https://www.musicradar.com/guitarist/might-as-well-jump-van-halen-suffer-major-malfunction-onstage-244021"
+ },
+ {
+  "n": 201,
+  "key": "stux-weber",
+  "title": "Guitar World: The true story behind Van Halen's out-of-tune Jump performance",
+  "url": "https://guitarworld.com/news/the-true-story-behind-van-halens-infamous-out-of-tune-jump-performance-has-finally-been-revealed"
+ },
+ {
+  "n": 202,
+  "key": "stu-bowl",
+  "title": "Hollywood Bowl: Screen Time",
+  "url": "https://www.hollywoodbowl.com/about/watch-and-listen/screen-time"
+ },
+ {
+  "n": 203,
+  "key": "stu-polyphia",
+  "title": "The Music: God-Tier Polyphia Drummer's Drum Tech saves the day after click-track fails",
+  "url": "https://themusic.com/news/god-tier-polyphia-drummers-drum-tech-saves-day-after-click-track-fails/iI6Qmp2cn54/01-06-22"
+ },
+ {
+  "n": 204,
+  "key": "stu-fir",
+  "title": "Metal Injection: Backing Tracks At Live Shows Causes A Stir After FALLING IN REVERSE Cancels Their Show Due To Missing Laptops",
+  "url": "https://metalinjection.net/news/backing-tracks-at-live-shows-causes-a-stir-after-falling-in-reverse-cancels-their-show-due-to-missing-laptops"
+ },
+ {
+  "n": 205,
+  "key": "stu-yun",
+  "title": "BroadwayWorld: Behind the Scenes and Screens of a Broadway Conductor",
+  "url": "https://broadwayworld.com/article/Behind-the-Scenes-and-Screens-of-a-Broadway-Conductor-20260413"
+ },
+ {
+  "n": 206,
+  "key": "stu-podium",
+  "title": "A View from the Podium: Electronic music in the theatre: Of course it's about the money, but it's also about the music.",
+  "url": "https://viewfromthepodium.com/electronic-music-in-the-theatre-of-course-its-about-the-money-but-its-also-about-the-music/"
+ },
+ {
+  "n": 207,
+  "key": "stu-cbso",
+  "title": "City of Birmingham Symphony Orchestra: The Art of conducting: Star Wars Original Trilogy live in concert",
+  "url": "https://cbso.co.uk/stories/the-art-of-conducting-the-star-wars-original-trilogy-in-concert"
+ },
+ {
+  "n": 208,
+  "key": "stu-halftime",
+  "title": "Halftime Magazine: Technology On and Off the Field",
+  "url": "https://halftimemag.com/features/technology-on-and-off-the-field.html"
+ },
+ {
+  "n": 209,
+  "key": "stu-dci",
+  "title": "Drum Corps International: 12 things you might not know about 2017's \"Top 12\"",
+  "url": "https://www.dci.org/news/12-things-you-might-not-know-about-2017s-top-12"
+ },
+ {
+  "n": 210,
+  "key": "stu-london",
+  "title": "Sound on Sound: Peter Cobbin & Kirsty Whalley",
+  "url": "https://www.soundonsound.com/techniques/peter-cobbin-kirsty-whalley"
+ },
+ {
+  "n": 211,
+  "key": "stu-nation",
+  "title": "The Nation: The Rolling Stones Haven't Missed a Beat",
+  "url": "https://thenation.com/article/culture/rolling-stones-steve-jordan"
+ },
+ {
+  "n": 212,
+  "key": "stu-gvf",
+  "title": "Blabbermouth: Why GRETA VAN FLEET Doesn't Play To A Click Track Live Or In The Studio",
+  "url": "https://blabbermouth.net/news/why-greta-van-fleet-doesnt-play-to-a-click-track-live-or-in-the-studio"
+ },
+ {
+  "n": 213,
+  "key": "stu-clough",
+  "title": "Sound on Sound: Sean Clough: Click Track Constraints On Musical Expression",
+  "url": "https://www.soundonsound.com/people/sean-clough-click-track-constraints-musical-expression"
+ },
+ {
+  "n": 214,
+  "key": "stu-ucr",
+  "title": "Ultimate Classic Rock: Bands Using Teleprompters and Backing Tracks: Is It Cheating?",
+  "url": "https://ultimateclassicrock.com/bands-teleprompters-backing-tracks/"
+ },
+ {
+  "n": 215,
+  "key": "stu-flea",
+  "title": "CBS News: Red Hot Chili Peppers didn't play live at Super Bowl halftime",
+  "url": "https://www.cbsnews.com/amp/news/red-hot-chili-peppers-didnt-play-live-at-super-bowl-halftime"
+ },
+ {
+  "n": 216,
+  "key": "stu-esc",
+  "title": "ESC Insight: The Lampenius Rule: Live Instruments Return To The Song Contest",
+  "url": "https://escinsight.com/2026/05/15/the-lampenius-rule-live-instruments-return-to-the-song-contest/"
+ },
+ {
+  "n": 217,
+  "key": "stu-eurovision",
+  "title": "Eurovision Song Contest: Let's hear it for the backing singers!",
+  "url": "https://eurovision.tv/story/eurovision-2021-backing-vocals"
+ },
+ {
+  "n": 218,
+  "key": "stu-802",
+  "title": "Local 802 AFM: Are recordings allowed in live theatrical performances?",
+  "url": "https://local802afm.org/allegro/articles/recording-vp-december-2019"
+ },
+ {
+  "n": 219,
+  "key": "stu-gibbs",
+  "title": "Journal of the Society for American Music: Synthesizers, Virtual Orchestras, and Ableton Live: Digitally Rendered Music on Broadway and Musicians' Union Resistance",
+  "url": "https://www.cambridge.org/core/journals/journal-of-the-society-for-american-music/article/abs/synthesizers-virtual-orchestras-and-ableton-live-digitally-rendered-music-on-broadway-and-musicians-union-resistance/18305BE43A9A17A945BD4ADDFDAF710A"
+ },
+ {
+  "n": 220,
+  "key": "stu-nballet",
+  "title": "Arts Professional: Northern Ballet confirms switch to recorded music",
+  "url": "https://artsprofessional.co.uk/news/northern-ballet-confirms-switch-recorded-music"
+ },
+ {
+  "n": 221,
+  "key": "stu-mu",
+  "title": "Gramophone: MU rejects using recorded music in place of live orchestra at Northern Ballet",
+  "url": "https://gramophone.co.uk/articles/mu-rejects-using-recorded-music-in-place-of-live-orchestra-at-northern-ballet"
+ },
+ {
+  "n": 222,
+  "key": "tim-rode",
+  "title": "RODE: What is Timecode and Why Do You Need It?",
+  "url": "https://rode.com/en-us/about/news-info/what-is-timecode-and-why-do-you-need-it"
+ },
+ {
+  "n": 223,
+  "key": "tim-itu780",
+  "title": "ITU-R: BR.780-2 Time and control code standards, for production applications",
+  "url": "https://www.itu.int/dms_pubrec/itu-r/rec/br/R-REC-BR.780-2-200504-W!!PDF-E.pdf"
+ },
+ {
+  "n": 224,
+  "key": "tim-frameio",
+  "title": "Frame.io: Timecode is Not Time: Reinventing SMPTE ST-12 for the Cloud Era",
+  "url": "https://blog.frame.io/2022/07/11/reinventing-timecode-for-the-cloud/"
+ },
+ {
+  "n": 225,
+  "key": "tim-nfsa",
+  "title": "National Film and Sound Archive of Australia: Clapperboard from the set of Oz",
+  "url": "https://www.nfsa.gov.au/collection/curated/asset/103090-clapperboard-set-oz"
+ },
+ {
+  "n": 226,
+  "key": "tim-kodak",
+  "title": "Kodak: Kodak Film KEYKODE Numbers",
+  "url": "https://kodak.com/en/motion/page/keykode-numbers"
+ },
+ {
+  "n": 227,
+  "key": "tim-hess",
+  "title": "Richard L Hess: Synchronization",
+  "url": "https://richardhess.com/notes/formats/magnetic-media/magnetic-tapes/analog-audio/synchronization/"
+ },
+ {
+  "n": 228,
+  "key": "tim-local695",
+  "title": "IATSE Local 695: The Nagra Recorder - Stefan Kudelski Tribute",
+  "url": "https://local695.com/magazine/the-nagra-recorder-stefan-kudelski-tribute"
+ },
+ {
+  "n": 229,
+  "key": "tim-mix",
+  "title": "Mix: 1957 Stefan Kudelski Nagra III Tape Recorder",
+  "url": "https://www.mixonline.com/technology/1957-stefan-kudelski-nagra-iii-tape-recorder-377965"
+ },
+ {
+  "n": 230,
+  "key": "tim-redshark",
+  "title": "RedShark News: One audio recorder to rule them all: Remembering the mighty Nagra",
+  "url": "https://www.redsharknews.com/audio/item/6347-one-audio-recorder-to-rule-them-all-a-look-back-at-the-nagra-iv"
+ },
+ {
+  "n": 231,
+  "key": "timx-schwartz",
+  "title": "Google Patents: Pilottonverfahren (DE1058366B)",
+  "url": "https://patents.google.com/patent/DE1058366B/de"
+ },
+ {
+  "n": 232,
+  "key": "timx-nagra",
+  "title": "Kudelski Group: NAGRA Kudelski Group history",
+  "url": "https://www.nagra.com/group/history"
+ },
+ {
+  "n": 233,
+  "key": "timx-momsr",
+  "title": "Museum of Magnetic Sound Recording: Nagra Reel to Reel Tape Recorder Manufacturers - The Kudelski company",
+  "url": "https://museumofmagneticsoundrecording.org/ManufacturersNagra.html"
+ },
+ {
+  "n": 234,
+  "key": "tim-huntington",
+  "title": "John Huntington: A Bit of SMPTE Time Code History",
+  "url": "https://www.controlgeek.net/blog/2023-2-17-a-bit-of-smpte-time-code-history"
+ },
+ {
+  "n": 235,
+  "key": "tim-bridge",
+  "title": "The Broadcast Bridge: The Need for a Replacement Timecode Standard",
+  "url": "https://www.thebroadcastbridge.com/content/entry/12283/the-need-for-a-replacement-timecode-standard?cat_id=36"
+ },
+ {
+  "n": 236,
+  "key": "tim-tlx",
+  "title": "SMPTE: ST 2120-1:2026-03 Extensible Time Label - Structure",
+  "url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf"
+ },
+ {
+  "n": 237,
+  "key": "timx-wirth",
+  "title": "ProVideo Coalition: SMPTE Time Code - Virtually Unchanged After Almost 50 Years",
+  "url": "https://www.provideocoalition.com/timecode-virtually-unchanged-after-almost-50-years/"
+ },
+ {
+  "n": 238,
+  "key": "timx-odonnell",
+  "title": "USPTO Report: Method and apparatus for providing indexing codes on movie film and associated magnetic tape (US 3,858,967)",
+  "url": "https://uspto.report/patent/grant/3858967"
+ },
+ {
+  "n": 239,
+  "key": "tim-patent",
+  "title": "USPTO Report: Method of recording the first frame in a time index system (US 3,877,799)",
+  "url": "https://uspto.report/patent/grant/3877799"
+ },
+ {
+  "n": 240,
+  "key": "timx-cinecan",
+  "title": "Cinema Canada (December-January 1976): New Film Editing Techniques",
+  "url": "https://cinemacanada.athabascau.ca/index.php/cinema/article/download/441/512.pdf"
+ },
+ {
+  "n": 241,
+  "key": "tim-avaa",
+  "title": "AV Artifact Atlas: SMPTE Time Code",
+  "url": "https://www.avartifactatlas.com/artifacts/smpte_time_code.html"
+ },
+ {
+  "n": 242,
+  "key": "tim-rees",
+  "title": "Phil Rees: SMPTE EBU timecode by Phil Rees",
+  "url": "http://www.philrees.co.uk/articles/timecode.htm"
+ },
+ {
+  "n": 243,
+  "key": "tim-prodexp",
+  "title": "Production Expert: Timecode - Part 1 - A History And Basic Formats",
+  "url": "https://www.production-expert.com/home-page/2016/12/6/timecode-101-part-1?format=amp"
+ },
+ {
+  "n": 244,
+  "key": "tim-sfu",
+  "title": "Simon Fraser University: Time Code",
+  "url": "https://www.sfu.ca/~gotfrit/ZAP_Sept.3_99/t/tcode_dropframe.html"
+ },
+ {
+  "n": 245,
+  "key": "tim-hoffner",
+  "title": "TV Tech: Will the End of NTSC Be the End of 59.94?",
+  "url": "https://www.tvtechnology.com/opinions/will-the-end-of-ntsc-be-the-end-of-5994"
+ },
+ {
+  "n": 246,
+  "key": "tim-evertz",
+  "title": "Evertz: The Right Time",
+  "url": "https://evertz.com/resources/The-Right-Time.pdf"
+ },
+ {
+  "n": 247,
+  "key": "tim-watkinson",
+  "title": "The Broadcast Bridge: Timing: Part 5 - NTSC Frame Rates",
+  "url": "https://www.thebroadcastbridge.com/content/entry/17256/timing-part-5-ntsc-frame-rates?cat_id=50"
+ },
+ {
+  "n": 248,
+  "key": "tim-defilippis",
+  "title": "TV Tech: Time Code for the Ages",
+  "url": "https://www.tvtechnology.com/opinions/time-code-for-the-ages"
+ },
+ {
+  "n": 249,
+  "key": "tim-2059-1",
+  "title": "SMPTE: ST 2059-1:2021 Generation and Alignment of Interface Signals to the SMPTE Epoch",
+  "url": "https://pub.smpte.org/doc/st2059-1/20201209-pub/st2059-1-2021.pdf"
+ },
+ {
+  "n": 250,
+  "key": "tim-jordan",
+  "title": "Larry Jordan: Why Does Timecode Sometimes Start at 1:00:00:00 and Should It Start There Today?",
+  "url": "https://larryjordan.com/articles/why-did-timecode-use-to-start-at-1000000-and-should-it-today/"
+ },
+ {
+  "n": 251,
+  "key": "tim-ten",
+  "title": "Network Ten: Program Delivery Technical Specifications 2026 Domestic Version 1.0",
+  "url": "https://www.paramountanz.com.au/wp-content/uploads/2026/03/10.01.SPEC_Technical-Delivery-Domestic-2026-1.0.pdf"
+ },
+ {
+  "n": 252,
+  "key": "tim-clearcast",
+  "title": "Clearcast: Clearcast Library Upload Specs",
+  "url": "https://clearcast.co.uk/wp-content/uploads/2024/07/Clearcast-Library-Technical-Specification-Guide-v1.6.pdf"
+ },
+ {
+  "n": 253,
+  "key": "tim-tentacle",
+  "title": "Tentacle Sync: SYNC E Manual (en)",
+  "url": "https://manuals.tentaclesync.com/en/sync-e-manual.html"
+ },
+ {
+  "n": 254,
+  "key": "tim-ambient",
+  "title": "Ambient: Lockit timecode by Ambient",
+  "url": "https://ambient.de/en/timecode-metadata/"
+ },
+ {
+  "n": 255,
+  "key": "tim-ultrasync",
+  "title": "TV Tech: UltraSync BLUE Brings the Power of Professional Multicamera and Audio Sync to the iPhone",
+  "url": "https://www.tvtechnology.com/the-wire-blog/ultrasync-blue-brings-the-power-of-professional-multicamera-and-audio-sync-to-the-iphone"
+ },
+ {
+  "n": 256,
+  "key": "tim-newsshooter",
+  "title": "Newsshooter: New Blackmagic Camera ProDock Supports External Genlock and Timecode to iPhone",
+  "url": "https://www.newsshooter.com/2025/09/09/new-blackmagic-camera-prodock-supports-external-genlock-and-timecode-to-iphone/"
+ },
+ {
+  "n": 257,
+  "key": "tim-rapp",
+  "title": "TV Tech: Timecode vs. Genlock: Why timecode may not be enough to keep your set in sync",
+  "url": "https://www.tvtechnology.com/the-wire-blog/timecode-vs-genlock"
+ },
+ {
+  "n": 258,
+  "key": "tim-sosclock",
+  "title": "Sound On Sound: Digital Clocking Explained",
+  "url": "https://www.soundonsound.com/techniques/digital-clocking-explained"
+ },
+ {
+  "n": 259,
+  "key": "tim-mellor",
+  "title": "Audio Masterclass: Burnt-in timecode - get your hit points right",
+  "url": "https://www.audiomasterclass.com/blog/burnt-in-timecode-get-your-hit-points-right"
+ },
+ {
+  "n": 260,
+  "key": "tim-npr",
+  "title": "NPR: He Invented Instant Replay, The TV Trick We Now Take For Granted",
+  "url": "https://www.npr.org/sections/thetwo-way/2015/01/20/378570541/he-invented-instant-replay-the-tv-trick-we-now-take-for-granted"
+ },
+ {
+  "n": 261,
+  "key": "tim-dga",
+  "title": "Directors Guild of America: 50 Years of Instant Replay",
+  "url": "https://www.dga.org/News/Guild-News/2013/December-2013/InstantReplay50th"
+ },
+ {
+  "n": 262,
+  "key": "tim-evs",
+  "title": "TV Tech: Slow Motion Instant Replay Controllers: EVS Broadcast Equipment Americas: Live Slow Motion",
+  "url": "https://www.tvtechnology.com/news/font-colorcc0000slow-motion-instant-replay-controllersfontbrevs-broadcast-equipment-americas-live-slow-motion"
+ },
+ {
+  "n": 263,
+  "key": "tim-monocle",
+  "title": "Monocle: Syncing feeling",
+  "url": "https://monocle.com/culture/media-industry/film-dubbing-titrafilm-france/"
+ },
+ {
+  "n": 264,
+  "key": "tim-ebutt",
+  "title": "EBU: Tech 3370, EBU-TT Part 3: EBU-TT in Live Subtitling applications: System model and content profile for authoring and contributions",
+  "url": "https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/tech/tech3370.pdf"
+ },
+ {
+  "n": 265,
+  "key": "tim-2059-2",
+  "title": "SMPTE: ST 2059-2:2021 SMPTE Profile for Use of IEEE-1588 Precision Time Protocol in Professional Broadcast Applications",
+  "url": "https://pub.smpte.org/latest/st2059-2/st2059-2-2021.pdf"
+ },
+ {
+  "n": 266,
+  "key": "tim-simpson",
+  "title": "TV Tech: Timing and Sync: An Epic on Epochs",
+  "url": "https://tvtechnology.com/opinions/timing-and-sync-an-epic-on-epochs"
+ },
+ {
+  "n": 267,
+  "key": "tim-sciam",
+  "title": "Scientific American: The Leap Second's Time Is Up: World Votes to Stop Pausing Clocks",
+  "url": "https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/"
+ },
+ {
+  "n": 268,
+  "key": "tim-tlxsub",
+  "title": "SMPTE: Understanding Standards: TLX",
+  "url": "https://smpte.substack.com/p/understanding-standards-tlx"
+ },
+ {
+  "n": 269,
+  "key": "timx-drafts",
+  "title": "SMPTE: Public Committee Drafts (public CDs)",
+  "url": "https://www.smpte.org/public-committee-drafts"
+ },
+ {
+  "n": 270,
+  "key": "timx-updated",
+  "title": "SMPTE: Standards Overview: Recently Updated Documents",
+  "url": "https://www.smpte.org/standards/recently-updated-documents"
+ },
+ {
+  "n": 271,
+  "key": "mid-si-rhythmicon",
+  "title": "Smithsonian Institution: Rhythmicon",
+  "url": "https://si.edu/object/rhythmicon%3Anmah_606700"
+ },
+ {
+  "n": 272,
+  "key": "mid-rbma-rhythmicon",
+  "title": "Red Bull Music Academy Daily: The Legend of the Rhythmicon, the World's First Drum Machine",
+  "url": "https://daily.redbullmusicacademy.com/2015/06/rhythmicon-feature"
+ },
+ {
+  "n": 273,
+  "key": "mid-vse-rhythmate",
+  "title": "Vintage Synth Explorer: Chamberlin Rhythmate",
+  "url": "https://vintagesynth.com/chamberlin/rhythmate"
+ },
+ {
+  "n": 274,
+  "key": "mid-scimus",
+  "title": "Science Museum Blog: In Search Of The Beat",
+  "url": "https://blog.sciencemuseum.org.uk/in-search-of-the-beat/"
+ },
+ {
+  "n": 275,
+  "key": "mid-nmc-sideman",
+  "title": "National Music Centre: Wurlitzer SideMan",
+  "url": "https://collections.nmc.ca/objects/334/wurlitzer-sideman"
+ },
+ {
+  "n": 276,
+  "key": "mid-scott-circle",
+  "title": "RaymondScott.net: Circle Machines and Sequencers: The Untold History of Raymond Scott's Electronica",
+  "url": "https://www.raymondscott.net/?p=1498"
+ },
+ {
+  "n": 277,
+  "key": "mid-scott-moog",
+  "title": "The Raymond Scott Archives: BOB MOOG's memories of his friend and colleague Raymond Scott",
+  "url": "https://raymondscott.blogspot.com/2012/05/bob-moogs-memories-of-raymond-scott.html"
+ },
+ {
+  "n": 278,
+  "key": "mid-moog960",
+  "title": "ModularSynthesis: 960 Sequential Controller",
+  "url": "https://www.modularsynthesis.com/moog/960/960.htm"
+ },
+ {
+  "n": 279,
+  "key": "mid-doepfer-tech",
+  "title": "Doepfer: Technical Details A-100",
+  "url": "https://doepfer.de/a100_man/a100t_e.htm"
+ },
+ {
+  "n": 280,
+  "key": "mid-doepfer-a160",
+  "title": "Doepfer: System A - 100 Clock Divider A-160",
+  "url": "https://www.analoguehaven.com/doepfer/a-160/manual.pdf"
+ },
+ {
+  "n": 281,
+  "key": "mid-sos-outside",
+  "title": "Sound On Sound: Sync Outside The Box",
+  "url": "https://www.soundonsound.com/techniques/sync-outside-box"
+ },
+ {
+  "n": 282,
+  "key": "mid-volca",
+  "title": "Korg: Specifications, volca beats - ANALOGUE RHYTHM MACHINE",
+  "url": "https://korg.com/se/products/dj/volca_beats/page_2.php"
+ },
+ {
+  "n": 283,
+  "key": "mid-808-spec",
+  "title": "Roland: TR-808: Technical Specifications",
+  "url": "https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications"
+ },
+ {
+  "n": 284,
+  "key": "mid-ladyada",
+  "title": "ladyada.net: The Din Sync Standard",
+  "url": "https://ladyada.net/wiki/_export/xhtml/x0x/dinsync"
+ },
+ {
+  "n": 285,
+  "key": "mid-cr78",
+  "title": "Roland Articles: CR-78: The Whole Story",
+  "url": "https://articles.roland.com/?p=75463"
+ },
+ {
+  "n": 286,
+  "key": "midx-cr78spec",
+  "title": "Roland: CR-78: Technical Specifications",
+  "url": "https://support.roland.com/hc/en-us/articles/201934399-CR-78-Technical-Specifications"
+ },
+ {
+  "n": 287,
+  "key": "midx-zoe-cr78",
+  "title": "Zoe Blade's notebook: CR-78",
+  "url": "https://notebook.zoeblade.com/CR-78.html"
+ },
+ {
+  "n": 288,
+  "key": "mid-909",
+  "title": "Roland: The TR-909 Story",
+  "url": "https://www.roland.com/global/promos/909day/"
+ },
+ {
+  "n": 289,
+  "key": "mid-emm-kitchen",
+  "title": "Electronics & Music Maker (January 1985): Everything but the Kitchen... (Part 3)",
+  "url": "https://www.muzines.co.uk/articles/everything-but-the-kitchen/8998?theme=1"
+ },
+ {
+  "n": 290,
+  "key": "mid-register",
+  "title": "The Register: MIDI daddy Dave Smith: '30 years of version 1.0 shows we got it right'",
+  "url": "https://www.theregister.com/2013/08/28/midi_daddy_dave_smith_talk_to_el_reg/?page=1"
+ },
+ {
+  "n": 291,
+  "key": "mid-emm-kms30",
+  "title": "Electronics & Music Maker (February 1985): Korg KMS30",
+  "url": "https://www.muzines.co.uk/articles/korg-kms30/1800"
+ },
+ {
+  "n": 292,
+  "key": "mid-whenissync",
+  "title": "One Two Testing (August 1985): When Is Sync",
+  "url": "https://www.muzines.co.uk/articles/when-is-sync/11830"
+ },
+ {
+  "n": 293,
+  "key": "mid-midi-ch6",
+  "title": "The MIDI Association: MIDI History Chapter 6-MIDI Begins 1981-1983",
+  "url": "https://midi.org/?p=1120"
+ },
+ {
+  "n": 294,
+  "key": "mid-npr",
+  "title": "NPR: The MIDI Revolution: Synthesizing Music For The Masses",
+  "url": "https://www.npr.org/sections/therecord/2013/05/12/182874125/the-midi-revolution-synthesizing-music-for-the-masses"
+ },
+ {
+  "n": 295,
+  "key": "mid-midi-summary",
+  "title": "The MIDI Association: Summary of MIDI 1.0 Messages",
+  "url": "https://midi.org/?p=96"
+ },
+ {
+  "n": 296,
+  "key": "mid-lockwood",
+  "title": "Sound On Sound (July 1992): Rock Around The Clocks",
+  "url": "https://www.muzines.co.uk/articles/rock-around-the-clocks/9452"
+ },
+ {
+  "n": 297,
+  "key": "mid-erm",
+  "title": "E-RM: The Impact of Clock Jitter on MIDI syncable DAWs",
+  "url": "https://www.e-rm.de/data/E-RM_report_Jitter_02_14_EN.pdf"
+ },
+ {
+  "n": 298,
+  "key": "mid-thom",
+  "title": "Harvey Mudd College: An In-Depth Analysis of Real-Time MIDI Performance",
+  "url": "https://www.cs.hmc.edu/~bthom/publications/ICMC_04.pdf"
+ },
+ {
+  "n": 299,
+  "key": "mid-omniclock",
+  "title": "Sound On Sound: Rapid Flow Omniclock",
+  "url": "https://www.soundonsound.com/reviews/rapid-flow-omniclock"
+ },
+ {
+  "n": 300,
+  "key": "mid-live-manual",
+  "title": "Ableton: Synchronizing with Link, Tempo Follower, and MIDI (Reference Manual Version 12)",
+  "url": "https://www.ableton.com/en/live-manual/12/synchronizing-with-link-tempo-follower-and-midi"
+ },
+ {
+  "n": 301,
+  "key": "mid-ble",
+  "title": "NIME 2019: Practical Considerations for MIDI over Bluetooth Low Energy as a Wireless Interface",
+  "url": "https://www.nime.org/proceedings/2019/nime2019_paper006.pdf"
+ },
+ {
+  "n": 302,
+  "key": "mid-netmidi",
+  "title": "The MIDI Association: Network MIDI 2.0 (UDP) Overview",
+  "url": "https://midi.org/?p=4322"
+ },
+ {
+  "n": 303,
+  "key": "mid-ump",
+  "title": "MIDI Association / AMEI: Universal MIDI Packet (UMP) Format and MIDI 2.0 Protocol, version 1.1.1",
+  "url": "https://amei.or.jp/midistandardcommittee/MIDI2.0/MIDI2.0-DOCS/M2-104-UM_v1-1-1_UMP_and_MIDI_2-0_Protocol_Specification.pdf"
+ },
+ {
+  "n": 304,
+  "key": "mid-midi2",
+  "title": "The MIDI Association: Details about MIDI 2.0, MIDI-CI, Profiles and Property Exchange (Updated June, 2023)",
+  "url": "https://midi.org/?p=442"
+ },
+ {
+  "n": 305,
+  "key": "mid-windows",
+  "title": "Windows Experience Blog: Making music with MIDI just got a real boost in Windows 11",
+  "url": "https://blogs.windows.com/windowsexperience/2026/02/17/making-music-with-midi-just-got-a-real-boost-in-windows-11/"
+ },
+ {
+  "n": 306,
+  "key": "mid-syncexplained",
+  "title": "Home & Studio Recording (March 1989): Sync Explained",
+  "url": "https://www.muzines.co.uk/articles/sync-explained/1387"
+ },
+ {
+  "n": 307,
+  "key": "mid-ts1",
+  "title": "Sound On Sound: Philip Rees TS1",
+  "url": "https://www.soundonsound.com/reviews/philip-rees-ts1"
+ },
+ {
+  "n": 308,
+  "key": "mid-pps100",
+  "title": "Sound On Sound (June 1989): J.L. Cooper PPS100",
+  "url": "https://www.muzines.co.uk/articles/j-l-cooper-pps100/4567"
+ },
+ {
+  "n": 309,
+  "key": "mid-linn1",
+  "title": "Attack Magazine: Roger Linn On Swing, Groove & The Magic Of The MPC's Timing",
+  "url": "https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/"
+ },
+ {
+  "n": 310,
+  "key": "mid-linn2",
+  "title": "Attack Magazine: Roger Linn On Swing, Groove & The Magic Of The MPC's Timing (page 2)",
+  "url": "https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/2/"
+ },
+ {
+  "n": 311,
+  "key": "mid-link-live",
+  "title": "Ableton: Ableton Link: now available in Live 9",
+  "url": "https://www.ableton.com/en/blog/link-now-available-in-live/"
+ },
+ {
+  "n": 312,
+  "key": "mid-fact-link",
+  "title": "FACT: Ableton Live 9.6 released",
+  "url": "https://factmag.com/2016/02/03/ableton-live-9-6-released-link"
+ },
+ {
+  "n": 313,
+  "key": "mid-link-desktop",
+  "title": "Ableton: Link is now available for desktop apps",
+  "url": "https://www.ableton.com/en/blog/link-now-available-for-desktop-apps/"
+ },
+ {
+  "n": 314,
+  "key": "mid-sweetwater",
+  "title": "Sweetwater: How to Sync MIDI Devices",
+  "url": "https://www.sweetwater.com/insync/how-to-sync-midi-devices/"
+ },
+ {
+  "n": 315,
+  "key": "mid-cdm-terms",
+  "title": "CDM: Let's dump master-slave terms: they're vague, horrible, and we're better off without them",
+  "url": "https://cdm.link/2020/06/lets-dump-master-slave-terms/"
+ },
+ {
+  "n": 316,
+  "key": "mid-cdm-inout",
+  "title": "CDM: Start making sense: just use 'in' and 'out' for MIDI clock, if in doubt",
+  "url": "https://cdm.link/2020/06/start-making-sense-just-use-in-and-out-for-midi-clock-if-in-doubt/"
+ },
+ {
+  "n": 317,
+  "key": "midx-mma",
+  "title": "The MIDI Association: The MMA adopts 8 new MIDI 2.0 specifications",
+  "url": "https://midi.org/?p=862"
+ },
+ {
+  "n": 318,
+  "key": "tim-genre",
+  "title": "PLSN: The Genre Series: Concerts",
+  "url": "https://plsn.com/archives/february-2018/the-genre-series-concerts"
+ },
+ {
+  "n": 319,
+  "key": "tim-namm",
+  "title": "NAMM: All In Time: Timecoded Lighting Programming for Umphrey's McGee",
+  "url": "https://ww1.namm.org/node/50176"
+ },
+ {
+  "n": 320,
+  "key": "tim-lose",
+  "title": "ALIA: Tech Topic: To Timecode, or Not To Timecode?",
+  "url": "https://alia.com.au/tech-topic-to-timecode-or-not-to-timecode/"
+ },
+ {
+  "n": 321,
+  "key": "tim-boltz",
+  "title": "Christopher R. Boltz, Humanities LibreTexts: 1.12: Cueing Scripts",
+  "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Technical_Theatre_Practicum_(Boltz)/01%3A_Chapters/1.12%3A_Cueing_Scripts"
+ },
+ {
+  "n": 322,
+  "key": "tim-magicbird",
+  "title": "Live Design: Show Control in Magic/Bird on Broadway",
+  "url": "https://www.livedesignonline.com/theatre/show-control-magicbird-broadway"
+ },
+ {
+  "n": 323,
+  "key": "tim-maext",
+  "title": "MA Lighting: grandMA3 User Manual 2.5: External Connections",
+  "url": "https://help.malighting.com/grandMA3/2.5/HTML/timecode_external_connections.html"
+ },
+ {
+  "n": 324,
+  "key": "tim-resolume",
+  "title": "Resolume: SMPTE",
+  "url": "https://resolume.com/article/46"
+ },
+ {
+  "n": 325,
+  "key": "tim-finale3d",
+  "title": "Finale 3D: What is timecode?",
+  "url": "https://finale3d.com/documentation/what-is-time-code/"
+ },
+ {
+  "n": 326,
+  "key": "tim-eos",
+  "title": "ETC: Eos Family Online Help: Timecode",
+  "url": "https://www.etcconnect.com/WebDocs/Controls/EosFamilyOnlineHelp/en/Content/23_Show_Control/02_Timecode/TIMECODE.htm"
+ },
+ {
+  "n": 327,
+  "key": "tim-artnet",
+  "title": "Artistic Licence: Specification for the Art-Net 4 Ethernet Communication Protocol",
+  "url": "https://art-net.org.uk/downloads/art-net.pdf"
+ },
+ {
+  "n": 328,
+  "key": "tim-msc",
+  "title": "The MIDI Association: MIDI Show Control",
+  "url": "https://midi.org/?p=1440"
+ },
+ {
+  "n": 329,
+  "key": "tim-mschist",
+  "title": "John Huntington: A Bit of MIDI Show Control History",
+  "url": "https://controlgeek.net/blog/2023-2-17-a-bit-of-midi-show-control-history"
+ },
+ {
+  "n": 330,
+  "key": "tim-osc",
+  "title": "OpenSoundControl.org: OpenSoundControl Specification 1.0",
+  "url": "https://opensoundcontrol.stanford.edu/spec-1_0.html"
+ },
+ {
+  "n": 331,
+  "key": "tim-inpark",
+  "title": "InPark Magazine: Alcorn McBride: The era of the timeline",
+  "url": "https://www.inparkmagazine.com/the-era-of-the-timeline/"
+ },
+ {
+  "n": 332,
+  "key": "tim-maslots",
+  "title": "MA Lighting: grandMA3 User Manual 2.2: Timecode Slots",
+  "url": "https://help.malighting.com/grandMA3/2.2/HTML/timecode_slots.html"
+ },
+ {
+  "n": 333,
+  "key": "tim-fullman",
+  "title": "DJ TechTools: DJ Visuals: How VJs Build Lightshows For Touring Artists",
+  "url": "https://djtechtools.com/2015/08/17/dj-visuals-how-vjs-build-lightshows-for-touring-artists/"
+ },
+ {
+  "n": 334,
+  "key": "tim-rockol",
+  "title": "Rockol: Immersed in light: how a lighting designer shapes a concert",
+  "url": "https://www.rockol.it/news-761476/lighting-up-a-concert-how-a-lighting-designer-works-four-tet-ed-warren"
+ },
+ {
+  "n": 335,
+  "key": "tim-kuroda",
+  "title": "Live Design: Never Say Goodbye To Phish LD Chris Kuroda",
+  "url": "https://www.livedesignonline.com/concerts/never-say-goodbye-phish-ld-chris-kuroda-0"
+ },
+ {
+  "n": 336,
+  "key": "tim-phishnyt",
+  "title": "The New York Times via ArtDaily: How Phish's lighting designer jams with the band",
+  "url": "https://artdaily.com/news/159990/How-Phish-s-lighting-designer-jams-with-the-band"
+ },
+ {
+  "n": 337,
+  "key": "tim-warren",
+  "title": "EDM.com: Complete Disbelief and Wonder In Our Eyes: How Ed Warren Designed the Lighting of Skrillex's Historic MSG Rave",
+  "url": "https://edm.com/interviews/skrillex-fred-again-four-tet-msg-rave-how-ed-warren-designed-lighting-lasers/"
+ },
+ {
+  "n": 338,
+  "key": "tim-afrojack",
+  "title": "Resolume: Jammin' at the FOH with the A-Team",
+  "url": "https://www.resolume.com/blog/14122"
+ },
+ {
+  "n": 339,
+  "key": "tim-grammy",
+  "title": "GRAMMY.com: Steve Aoki, Skrillex, Avicii: How Do DJs Incorporate Visuals Into Their Sets?",
+  "url": "https://www.grammy.com/news/steve-aoki-skrillex-avicii-how-do-djs-incorporate-visuals-their/"
+ },
+ {
+  "n": 340,
+  "key": "tim-armin",
+  "title": "TV Tech: At full speed: The Art of Light uses wysiwyg for Armin Only - Intense world tour",
+  "url": "https://www.tvtechnology.com/the-wire-blog/thewireaspxentryid3319addview"
+ },
+ {
+  "n": 341,
+  "key": "tim-eilish",
+  "title": "PLSN: Billie Eilish 'Happier Than Ever' World Tour",
+  "url": "https://plsn.com/?p=354130"
+ },
+ {
+  "n": 342,
+  "key": "tim-spulock",
+  "title": "Live Design: City Theatrical Talks With Lighting Designer Clifford Spulock",
+  "url": "https://www.livedesignonline.com/news/city-theatrical-talks-lighting-designer-clifford-spulock"
+ },
+ {
+  "n": 343,
+  "key": "tim-sph",
+  "title": "SPH Engineering: How it's made: integrating drone shows with fireworks",
+  "url": "https://www.sphengineering.com/news/how-its-made-integrating-drone-shows-with-fireworks"
+ },
+ {
+  "n": 344,
+  "key": "tim-pyrodigital",
+  "title": "Pyrodigital: The Raptor FC-E Field Controller, operating instructions",
+  "url": "https://cdn.shopify.com/s/files/1/0090/7988/1787/files/Instructions_Pyrodigital_FC-E_Operations_V1_0.pdf"
+ },
+ {
+  "n": 345,
+  "key": "tim-cobra",
+  "title": "COBRA Firing Systems: What is the COBRA Deadman Control?",
+  "url": "https://help.cobrafiringsystems.com/hc/en-us/articles/5778378563995"
+ },
+ {
+  "n": 346,
+  "key": "tim-ontario",
+  "title": "Government of Ontario: Pyrotechnic special effects",
+  "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/pyrotechnic-special-effects"
+ },
+ {
+  "n": 347,
+  "key": "tim-faa",
+  "title": "FAA: Certificate of Waiver and Authorization 107W-2026-02626",
+  "url": "https://www.faa.gov/sites/faa.gov/files/107W-2026-02626-Preston-Ward-CoW.pdf"
+ },
+ {
+  "n": 348,
+  "key": "tim-machinedesign",
+  "title": "Machine Design: That's entertainment: State-of-the-art controls for state-of-the-art shows",
+  "url": "https://www.machinedesign.com/controllers/s-entertainment-state-art-controls-state-art-shows"
+ },
+ {
+  "n": 349,
+  "key": "timx-fda",
+  "title": "FDA: Reporting Guide for Laser Light Shows and Displays",
+  "url": "https://fda.gov/media/72658/download"
+ },
+ {
+  "n": 350,
+  "key": "tim-sharpe",
+  "title": "EDM Identity: Dreaming in Laser with Levity Lasershow Designer Corbin Sharpe",
+  "url": "https://edmidentity.com/2026/01/22/levity-lasers-corbin-sharpe-interview/"
+ },
+ {
+  "n": 351,
+  "key": "tim-etcsafe",
+  "title": "ETC: Fixture Profiles for Life Threatening Devices",
+  "url": "https://support.etcconnect.com/Source_Articles/ETC/General/Fixture_Profiles_for_Life_Threatening_Devices"
+ },
+ {
+  "n": 352,
+  "key": "tim-ieee",
+  "title": "IEEE Spectrum: Anthony Eckersall: Aquatechnician",
+  "url": "https://spectrum.ieee.org/computing/networks/anthony-eckersall-aquatechnician"
+ },
+ {
+  "n": 353,
+  "key": "tim-lvrj",
+  "title": "Las Vegas Review-Journal: What it takes to keep Bellagio Fountains going on Las Vegas Strip",
+  "url": "https://www.reviewjournal.com/?p=1502215"
+ },
+ {
+  "n": 354,
+  "key": "tim-woc",
+  "title": "Live Design: World Of Color At Disney California Adventure",
+  "url": "https://www.livedesignonline.com/architainment/world-color-disney-california-adventure"
+ },
+ {
+  "n": 355,
+  "key": "tim-corrado",
+  "title": "Blooloop: Show Control Simplified : How to Design a Great Show Control System",
+  "url": "https://blooloop.com/uncategorised/in-depth/show-control-simplified-how-to-design-a-great-show-control-system"
+ },
+ {
+  "n": 356,
+  "key": "tim-vangogh",
+  "title": "Dataton: WATCHOUT brings Van Gogh art to life",
+  "url": "https://www.dataton.com/stories/watchout-brings-van-gogh-to-life"
+ },
+ {
+  "n": 357,
+  "key": "tim-themart",
+  "title": "ETC: ETC Mosaic breathes life into Art on theMART",
+  "url": "https://etcconnect.com/about/news/etc-mosaic-breathes-life-into-art-on-themart.aspx"
+ },
+ {
+  "n": 358,
+  "key": "tim-paris",
+  "title": "Live Design: LiveEdit Made Paris Opening Ceremony Smooth Sailing",
+  "url": "https://www.livedesignonline.com/gear/liveedit-show-calling-system-made-paris-opening-ceremony-smooth-sailing"
+ },
+ {
+  "n": 359,
+  "key": "tim-robjohns",
+  "title": "Sound On Sound: Q. How do I ensure the show goes on when a live backing track fails?",
+  "url": "https://www.soundonsound.com/sound-advice/q-how-do-ensure-show-goes-when-live-backing-track-fails"
+ },
+ {
+  "n": 360,
+  "key": "tim-schillerrock",
+  "title": "PLSN: Timecoding a Rock Show",
+  "url": "https://plsn.com/?p=230616"
+ },
+ {
+  "n": 361,
+  "key": "tim-atl",
+  "title": "TPi: ATL's Tour Gets the Sapphire Touch",
+  "url": "https://www.tpimagazine.com/?p=25347"
+ },
+ {
+  "n": 362,
+  "key": "timx-register",
+  "title": "The Register: PC scuppers NYE fireworks in Seattle",
+  "url": "https://www.theregister.com/2008/01/02/seattle_fireworks_computer_glitch/"
+ },
+ {
+  "n": 363,
+  "key": "tim-seattle",
+  "title": "Computerworld: Software Glitch Mars Seattle's New Year's Fireworks Show",
+  "url": "https://www.computerworld.com/article/1687024/software-glitch-mars-seattle-s-new-year-s-fireworks-show.html"
+ },
+ {
+  "n": 364,
+  "key": "tim-rockefeller",
+  "title": "AVbeat: Layering Audio Paths for Rockefeller Mapping Sync",
+  "url": "https://avbeat.com/news/layering-audio-paths-for-rockefeller-mapping-sync"
+ },
+ {
+  "n": 365,
+  "key": "tim-tpizimmer",
+  "title": "TPi: Robe lights Hans Zimmer's The Next Level",
+  "url": "https://www.tpimagazine.com/?p=85864"
+ },
+ {
+  "n": 366,
+  "key": "mid-vdj",
+  "title": "VirtualDJ: How to Beatmatch by Ear Without Watching BPM",
+  "url": "https://virtualdj.com/articles/how-to-beatmatch-by-ear"
+ },
+ {
+  "n": 367,
+  "key": "mid-ddt",
+  "title": "Digital DJ Tips: How To Earn Your DJ Stripes, Part 3: Learn To Beatmatch",
+  "url": "https://www.digitaldjtips.com/learn-to-beatmatch/"
+ },
+ {
+  "n": 368,
+  "key": "mid-zzounds",
+  "title": "zZounds: Using Pitch Riding to Improve Your Mixing",
+  "url": "https://blog.zzounds.com/2020/02/25/using-pitch-riding-to-improve-your-mixing/"
+ },
+ {
+  "n": 369,
+  "key": "mid-grasso",
+  "title": "Red Bull Music Academy Daily: Interview: Francis Grasso, NYC Disco DJ Pioneer",
+  "url": "https://daily.redbullmusicacademy.com/2016/11/francis-grasso-interview"
+ },
+ {
+  "n": 370,
+  "key": "mid-mitreader",
+  "title": "The MIT Press Reader: Scratch Cyborgs: The Hip-Hop DJ as Technology",
+  "url": "https://thereader.mitpress.mit.edu/?p=9561"
+ },
+ {
+  "n": 371,
+  "key": "mid-casey",
+  "title": "Red Bull Music Academy Daily: Interview: Bob Casey, NYC Disco Pioneer",
+  "url": "https://daily.redbullmusicacademy.com/2016/06/bob-casey-interview"
+ },
+ {
+  "n": 372,
+  "key": "mid-pdj70s",
+  "title": "Pioneer DJ Blog: What was it like to DJ in the 1970s?",
+  "url": "https://blog.pioneerdj.com/?p=6389"
+ },
+ {
+  "n": 373,
+  "key": "mid-noel",
+  "title": "Red Bull Music Academy Daily: Interview: Terry Noel",
+  "url": "https://daily.redbullmusicacademy.com/2016/03/terry-noel-interview"
+ },
+ {
+  "n": 374,
+  "key": "mid-attack-unlikely",
+  "title": "Attack Magazine: Unlikely Moments In Dance Music History",
+  "url": "https://www.attackmagazine.com/features/long-read/unlikely-moments-in-dance-music-history/"
+ },
+ {
+  "n": 375,
+  "key": "mid-technics-history",
+  "title": "Technics: History of the SL-1200",
+  "url": "https://www.technics.com/global/home/technics-dj/history.html"
+ },
+ {
+  "n": 376,
+  "key": "mid-technics-manual",
+  "title": "Technics: SL-1200MK2 Turntable Operating Instructions",
+  "url": "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf"
+ },
+ {
+  "n": 377,
+  "key": "mid-technics-features",
+  "title": "Technics: Features of the SL-1200",
+  "url": "https://www.technics.com/global/sl1200/features/"
+ },
+ {
+  "n": 378,
+  "key": "mid-pdj25",
+  "title": "Pioneer DJ: The beginning of the digital DJ era (25 years)",
+  "url": "https://www.pioneerdj.com/en-us/landing/25years/"
+ },
+ {
+  "n": 379,
+  "key": "mid-djm500",
+  "title": "Pioneer DJ Blog: Meet the DJM-500, the first ever mixer from Pioneer DJ",
+  "url": "https://blog.pioneerdj.com/?p=3678"
+ },
+ {
+  "n": 380,
+  "key": "mid-mixmag-pioneer",
+  "title": "Mixmag: How Pioneer changed DJing: 10 innovations from Japanese giant",
+  "url": "https://mixmag.net/read/how-pioneer-changed-djing-10-innovations-from-japanese-giant-"
+ },
+ {
+  "n": 381,
+  "key": "mid-keylock",
+  "title": "DJ TechTools: Keylock In DJ Softwares Compared: Serato DJ, Traktor Pro, Virtual DJ",
+  "url": "https://djtechtools.com/2014/03/16/keylock-in-dj-softwares-compared-serato-dj-traktor-pro-virtual-dj/"
+ },
+ {
+  "n": 382,
+  "key": "mid-ellis",
+  "title": "Daniel P.W. Ellis, Columbia University: Beat Tracking by Dynamic Programming",
+  "url": "https://hajim.rochester.edu/ece/sites/zduan/teaching/ece472/reading/Ellis_2007.pdf"
+ },
+ {
+  "n": 383,
+  "key": "mid-serato-grid",
+  "title": "Serato Support: Beatgrids",
+  "url": "https://support.serato.com/hc/en-us/articles/360001274936-Beatgrid"
+ },
+ {
+  "n": 384,
+  "key": "mid-bonedo",
+  "title": "Bonedo: Native Instruments Traktor: Evolution der DJ-Software",
+  "url": "https://www.bonedo.de/artikel/native-instruments-traktor-evolution-der-dj-software/"
+ },
+ {
+  "n": 385,
+  "key": "midx-sonicstate",
+  "title": "Sonicstate: Traktor DJ Studio 2.0 Ready To Drive Away",
+  "url": "https://sonicstate.com/news/2002/11/13/traktor-dj-studio-20-ready-to-drive-away/"
+ },
+ {
+  "n": 386,
+  "key": "midx-promobile",
+  "title": "Pro Mobile: article excerpt on DJ sync (no title shown)",
+  "url": "https://promobile.org.uk/issues/articles/501/Sign"
+ },
+ {
+  "n": 387,
+  "key": "mid-traktor2",
+  "title": "Native Instruments: TRAKTOR DJ Studio 2 Quick Reference",
+  "url": "https://www.native-instruments.com/fileadmin/redaktion_upload/pdf/Traktor26_Quick_Reference.pdf"
+ },
+ {
+  "n": 388,
+  "key": "mid-djtt-nexus",
+  "title": "DJ TechTools: Pioneer Launches CDJ-2000 Nexus",
+  "url": "https://djtechtools.com/2012/09/06/pioneer-launches-cdj-2000-nexus/"
+ },
+ {
+  "n": 389,
+  "key": "midx-pdj-nxs",
+  "title": "Pioneer DJ: CDJ-2000NXS - Pro-grade digital DJ deck",
+  "url": "https://www.pioneerdj.com/en-au/product/player/archive/cdj-2000nxs/black/overview/"
+ },
+ {
+  "n": 390,
+  "key": "midx-ddt-nexus",
+  "title": "Digital DJ Tips: Pioneer Launches CDJ2000 Nexus: Works With Your Tablet Or Smartphone, Adds Sync",
+  "url": "https://www.digitaldjtips.com/pioneer-launches-cdj2000nexus-works-with-your-smartphone-tablet/"
+ },
+ {
+  "n": 391,
+  "key": "midx-itch15",
+  "title": "Serato: Release Notes - ITCH 1.5",
+  "url": "https://serato.com/itch/downloads/1.5.0/releasenotes"
+ },
+ {
+  "n": 392,
+  "key": "midx-itch17",
+  "title": "Serato: Release Notes - ITCH 1.7",
+  "url": "https://serato.com/itch/downloads/1.7.0/releasenotes"
+ },
+ {
+  "n": 393,
+  "key": "mid-cdm-seratodj",
+  "title": "CDM: Scratch That, ITCH: Serato DJ the Future of Serato, First Integrated Hardware from Pioneer",
+  "url": "https://cdm.link/2012/10/scratch-that-itch-serato-dj-the-future-of-serato-first-integrated-hardware-from-pioneer-gallery/"
+ },
+ {
+  "n": 394,
+  "key": "mid-serato-sync",
+  "title": "Serato Support: SYNC with Serato DJ",
+  "url": "https://support.serato.com/hc/en-us/articles/203056994-SYNC-with-Serato-DJ"
+ },
+ {
+  "n": 395,
+  "key": "mid-craze",
+  "title": "Mixmag: DJ Craze: \"Sync is your friend... embrace technology\"",
+  "url": "https://mixmag.net/read/dj-craze-sync-is-your-friend-embrace-news"
+ },
+ {
+  "n": 396,
+  "key": "mid-djmag",
+  "title": "DJ Mag: A decade of DJing: how technology changed the art form",
+  "url": "https://djmag.com/longreads/decade-djing-how-technology-changed-art-form"
+ },
+ {
+  "n": 397,
+  "key": "mid-ferrer",
+  "title": "Attack Magazine: Dennis Ferrer",
+  "url": "https://www.attackmagazine.com/features/interview/dennis-ferrer/"
+ },
+ {
+  "n": 398,
+  "key": "mid-zabiela",
+  "title": "Pioneer DJ Blog: 7 DJs known for outstanding technique tell us how they do it",
+  "url": "https://blog.pioneerdj.com/?p=4721"
+ },
+ {
+  "n": 399,
+  "key": "mid-beatportal",
+  "title": "Beatportal: How Traktor Changed the World of DJing",
+  "url": "https://www.beatportal.com/articles/12122-how-traktor-changed-the-world-of-djing"
+ },
+ {
+  "n": 400,
+  "key": "mid-djworx",
+  "title": "DJWORX: SYNC - the DJ's big red button",
+  "url": "https://djworx.com/sync-the-djs-big-red-button/"
+ },
+ {
+  "n": 401,
+  "key": "mid-mixcloud",
+  "title": "Mixcloud: Should DJs be using the sync button?",
+  "url": "https://www.mixcloud.com/blog/2026/03/25/should-djs-be-using-the-sync-button"
+ },
+ {
+  "n": 402,
+  "key": "mid-djworx2",
+  "title": "DJWORX: DJs - do you feel better about the sync button now?",
+  "url": "https://djworx.com/djs-feel-better-about-sync-button-now/"
+ },
+ {
+  "n": 403,
+  "key": "mid-djtt-grids",
+  "title": "DJ TechTools: How to Set Beatgrids and Use Sync Properly in Serato DJ",
+  "url": "https://djtechtools.com/2014/04/23/how-to-set-beatgrids-and-use-sync-properly-in-serato-dj"
+ },
+ {
+  "n": 404,
+  "key": "mid-traktor4",
+  "title": "Native Instruments: Traktor Pro 4",
+  "url": "https://native-instruments.com/en/press-area/djing/traktor-pro-4"
+ },
+ {
+  "n": 405,
+  "key": "mid-djay5",
+  "title": "Algoriddim: Algoriddim unveils djay Pro 5 with next-generation Neural Mix, Crossfader Fusion, and Fluid Beatgrid",
+  "url": "https://algoriddim.com/press_releases/447-algoriddim-unveils-djay-pro-5-with-next-generation-neural-mix-crossfader-fusion-and-fluid-beatgrid-"
+ },
+ {
+  "n": 406,
+  "key": "mid-djtt-link",
+  "title": "DJ TechTools: Decoding Pioneer Pro Link: Connect CDJs To Ableton Link",
+  "url": "https://djtechtools.com/2017/07/19/decoding-pioneer-pro-link-connect-cdjs-ableton-link/"
+ },
+ {
+  "n": 407,
+  "key": "mid-dysentery",
+  "title": "Deep Symmetry: dysentery: Exploring ways to participate in a Pioneer Pro DJ Link network",
+  "url": "https://github.com/brunchboy/dysentery"
+ },
+ {
+  "n": 408,
+  "key": "mid-blt",
+  "title": "Deep Symmetry: beat-link-trigger: Trigger events and automate shows in response to events on Pioneer CDJs",
+  "url": "https://github.com/Deep-Symmetry/beat-link-trigger"
+ },
+ {
+  "n": 409,
+  "key": "mid-at-vuln",
+  "title": "AlphaTheta: Second Update on Our Response to the PRO DJ LINK Vulnerability",
+  "url": "https://alphatheta.com/en/information/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
+ },
+ {
+  "n": 410,
+  "key": "mid-rb-lighting",
+  "title": "Pioneer DJ: New Lighting mode coming to rekordbox, to be released in February",
+  "url": "https://www.pioneerdj.com/en-gb/news/2018/new-lighting-mode-coming-to-rekordbox/"
+ },
+ {
+  "n": 411,
+  "key": "mid-resolume",
+  "title": "Resolume: Resolume 6.1.0 Sync to the DJ",
+  "url": "https://resolume.com/forum/viewtopic.php?p=71123"
+ },
+ {
+  "n": 412,
+  "key": "mid-rb-soundswitch",
+  "title": "rekordbox: rekordbox for Mac/Windows and PRO DJ LINK Bridge now support SoundSwitch",
+  "url": "https://rekordbox.com/en/2026/09/rekordbox-for-mac-windows-and-pro-dj-link-bridge-support-soundswitch/"
+ },
+ {
+  "n": 413,
+  "key": "mid-fader",
+  "title": "The FADER: rekordbox and PRO DJ LINK Bridge now support SoundSwitch lighting software",
+  "url": "https://www.thefader.com/2026/09/24/rekordbox-pro-dj-link-bridge-lighting-software"
+ },
+ {
+  "n": 414,
+  "key": "mid-mills",
+  "title": "FACT: How Jeff Mills got in sync with Tony Allen to bring Afrobeat and techno together",
+  "url": "https://factmag.com/2017/03/09/jeff-mills-tony-allen-afrobeat-techno"
+ },
+ {
+  "n": 415,
+  "key": "mid-djtt-drums",
+  "title": "DJ TechTools: Syncing Drum Machines and Synthesizers With a DJ Set",
+  "url": "https://djtechtools.com/2015/05/10/syncing-drum-machines-and-synthesizers-with-a-dj-set"
+ },
+ {
+  "n": 416,
+  "key": "mid-wilson",
+  "title": "Native Instruments Blog: A Potted History of Re-Edit Culture",
+  "url": "https://blog.native-instruments.com/a-potted-history-of-re-edit-culture-with-greg-wilson/"
+ },
+ {
+  "n": 417,
+  "key": "midx-apple",
+  "title": "Apple Newsroom: Apple services deliver powerful features and intelligent updates to users this fall",
+  "url": "https://www.apple.com/sg/newsroom/2025/06/apple-services-deliver-powerful-features-and-intelligent-updates-to-users-this-fall/"
+ },
+ {
+  "n": 418,
+  "key": "mid-9to5",
+  "title": "9to5Mac: iOS 26 adds incredible new AutoMix feature to Apple Music",
+  "url": "https://9to5mac.com/2025/06/16/automix-apple-music-ios-26/"
+ },
+ {
+  "n": 419,
+  "key": "mid-mr-ios27",
+  "title": "MacRumors: Apple Music Gains AutoMix Upgrades and More in iOS 27",
+  "url": "https://www.macrumors.com/2026/06/09/apple-music-gains-automix-upgrades-and-more-in-ios-27/"
+ },
+ {
+  "n": 420,
+  "key": "midx-9to5-27",
+  "title": "9to5Mac: Apple Music in iOS 27: Five new features just added for iPhone",
+  "url": "https://9to5mac.com/2026/09/18/apple-music-in-ios-27-five-new-features-iphone/"
+ },
+ {
+  "n": 421,
+  "key": "mid-mr-spotify",
+  "title": "MacRumors: Spotify Debuts Playlist Mixing Tool Ahead of Apple Music AutoMix",
+  "url": "https://www.macrumors.com/2025/08/20/spotify-debuts-playlist-mixing-tool/"
+ }
+]

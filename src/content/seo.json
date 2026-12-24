@@ -1,0 +1,70 @@
+{
+ "title": "The Click: metronomes, click tracks, timecode, MIDI clock and the sync button",
+ "description": "An independent, cited guide to the click: who really invented the metronome, how click tracks began in cartoons, what BPM allegro is, why people tap early, how timecode and MIDI clock work, and what the DJ sync button does.",
+ "paths": [
+  {
+   "who": "Plays drums",
+   "title": "The stool",
+   "blurb": "Practice, pocket, headphones and songs that speed up.",
+   "slugs": [
+    "body",
+    "metronome",
+    "studio"
+   ]
+  },
+  {
+   "who": "Runs the show",
+   "title": "The rack",
+   "blurb": "Clicks in the ears, timecode down the line and a hand on stop.",
+   "slugs": [
+    "stage",
+    "timecode",
+    "show"
+   ]
+  },
+  {
+   "who": "Mixes records",
+   "title": "The booth",
+   "blurb": "Beatmatching, sync and 24 pulses a quarter note.",
+   "slugs": [
+    "dj",
+    "midi",
+    "tempo"
+   ]
+  },
+  {
+   "who": "Has five minutes",
+   "title": "The short way in",
+   "blurb": "What the click is, and why two clocks never agree.",
+   "slugs": [
+    "basics"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who invented the metronome?",
+   "a": "Dietrich Nikolaus Winkel of Amsterdam devised the mechanism. Johann Maelzel added the scale of numbers and patented it in Paris in 1815."
+  },
+  {
+   "q": "What is a click track?",
+   "a": "A steady beat fed to performers, usually in headphones or in-ear monitors, so they stay in time with each other, a recording or a film."
+  },
+  {
+   "q": "What BPM is allegro?",
+   "a": "Charts disagree. Four current teaching pages put it anywhere from 109 to 168 beats per minute."
+  },
+  {
+   "q": "What is the difference between timecode and MIDI clock?",
+   "a": "Timecode says where you are, as hours, minutes, seconds and frames. MIDI clock says how fast to run, as 24 pulses per quarter note."
+  },
+  {
+   "q": "Why do people tap ahead of a metronome?",
+   "a": "They predict the beat instead of waiting for it, and the prediction lands early, by about 50 milliseconds for most people in one review."
+  },
+  {
+   "q": "Is using sync cheating?",
+   "a": "DJs disagree. Sync lines up speed and beats, but it doesn't choose the record or hear the phrase."
+  }
+ ]
+}

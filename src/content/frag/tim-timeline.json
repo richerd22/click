@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1963-12-07",
+  "label": "First televised instant replay",
+  "detail": "Viewers of the Army-Navy game see a touchdown run a second time, seconds after it happens.",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2015/01/20/378570541/he-invented-instant-replay-the-tv-trick-we-now-take-for-granted",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1967",
+  "label": "EECO numbers video frames",
+  "detail": "The California company labels each frame of videotape for electronic editing.",
+  "source_url": "https://www.controlgeek.net/blog/2023-2-17-a-bit-of-smpte-time-code-history",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1969",
+  "label": "SMPTE forms a timecode committee",
+  "detail": "It sets out to replace codes that didn't work together.",
+  "source_url": "https://www.controlgeek.net/blog/2023-2-17-a-bit-of-smpte-time-code-history",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1975-04-02",
+  "label": "Timecode becomes a US standard",
+  "detail": "The American National Standards Institute approves the SMPTE code, now ST 12.",
+  "source_url": "https://www.thebroadcastbridge.com/content/entry/12283/the-need-for-a-replacement-timecode-standard?cat_id=36",
+  "era": "1960-1989"
+ },
+ {
+  "date": "1991",
+  "label": "MIDI Show Control 1.0",
+  "detail": "Show equipment gets a shared language for go, stop and resume in the summer.",
+  "source_url": "https://controlgeek.net/blog/2023-2-17-a-bit-of-midi-show-control-history",
+  "era": "1990-now"
+ },
+ {
+  "date": "1992",
+  "label": "First Lockit on a set",
+  "detail": "Ambient's timecode box is used on a shoot for the first time, by the company's account.",
+  "source_url": "https://ambient.de/en/timecode-metadata/",
+  "era": "1990-now"
+ },
+ {
+  "date": "2002-03-26",
+  "label": "Open Sound Control 1.0",
+  "detail": "Matt Wright's specification lets a bundle of messages carry the time it should take effect.",
+  "source_url": "https://opensoundcontrol.stanford.edu/spec-1_0.html",
+  "era": "1990-now"
+ },
+ {
+  "date": "2008-01-01",
+  "label": "Seattle finishes by hand",
+  "detail": "A corrupted file forces the Space Needle fireworks crew to fire most shells manually.",
+  "source_url": "https://www.computerworld.com/article/1687024/software-glitch-mars-seattle-s-new-year-s-fireworks-show.html",
+  "era": "1990-now"
+ },
+ {
+  "date": "2018-10",
+  "label": "Timecode for iPhones over Bluetooth",
+  "detail": "UltraSync BLUE syncs up to four phones from one unit.",
+  "source_url": "https://www.tvtechnology.com/the-wire-blog/ultrasync-blue-brings-the-power-of-professional-multicamera-and-audio-sync-to-the-iphone",
+  "era": "1990-now"
+ },
+ {
+  "date": "2022-11-18",
+  "label": "A vote to end leap seconds",
+  "detail": "Governments meeting outside Paris agree to stop adding them by 2035.",
+  "source_url": "https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/",
+  "era": "1990-now"
+ },
+ {
+  "date": "2024-07",
+  "label": "Paris opens the Olympics on the Seine",
+  "detail": "A four-hour ceremony runs in 461 sequences with 655 cues.",
+  "source_url": "https://www.livedesignonline.com/gear/liveedit-show-calling-system-made-paris-opening-ceremony-smooth-sailing",
+  "era": "1990-now"
+ },
+ {
+  "date": "2026-03-10",
+  "label": "The extensible time label is approved",
+  "detail": "SMPTE ST 2120-1 is the first published part of a possible successor to timecode.",
+  "source_url": "https://pub.smpte.org/latest/st2120-1/st2120-1-2026-03.pdf",
+  "era": "1990-now"
+ }
+]

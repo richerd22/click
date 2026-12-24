@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How many BPM is allegro?",
+  "a": "Published charts run from 109 to 168 beats per minute. Many give 120 to 168, but no standard fixes the number.",
+  "section": "tempo"
+ },
+ {
+  "q": "Why are Beethoven's metronome marks so fast?",
+  "a": "Nobody has settled it. Theories include a damaged metronome, reading the scale on the wrong side of the weight, copying errors, and that he meant them.",
+  "section": "tempo"
+ },
+ {
+  "q": "What BPM is house music?",
+  "a": "Ableton and iZotope give 115 to 130 beats per minute. Native Instruments gives 120 to 130.",
+  "section": "tempo"
+ },
+ {
+  "q": "When does the Halberstadt organ change next?",
+  "a": "The next chord change in John Cage's 639-year piece is set for October 5, 2027. The last one was on August 5, 2026.",
+  "section": "tempo"
+ },
+ {
+  "q": "Why do I tap ahead of the metronome?",
+  "a": "Most people do. They predict the click, and in one test pianists, singers and untrained people tapped about 50 milliseconds early.",
+  "section": "body"
+ },
+ {
+  "q": "Do songs recorded without a click speed up?",
+  "a": "Often. In a study of big Billboard hits, 46 percent of those from before 1978 ended at least 3 percent faster than they began.",
+  "section": "body"
+ },
+ {
+  "q": "Can animals keep a beat?",
+  "a": "A few can. Snowball the cockatoo and Ronan the sea lion have both matched a beat at several tempos in published studies.",
+  "section": "body"
+ },
+ {
+  "q": "What tempo is used for CPR?",
+  "a": "The American Heart Association's 2025 guidelines give a rate of 100 to 120 chest compressions a minute for adults.",
+  "section": "body"
+ }
+]

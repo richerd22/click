@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who invented the click track?",
+  "a": "No single inventor can be named. Disney filed William Garity's patent for beats in headphones on May 9, 1930, Carl Stalling dated his own tick system to about 1929, and Max Steiner, often credited, wrote that the click had been in use for years before he took it up.",
+  "section": "studio"
+ },
+ {
+  "q": "What is a 12-frame click in BPM?",
+  "a": "At 24 frames a second, a 12-frame click is 120 beats per minute. Divide 1,440 by the frames per beat to get any tempo.",
+  "section": "studio"
+ },
+ {
+  "q": "When did pop music start using click tracks?",
+  "a": "It spread during the 1970s. A 2025 study of 255 Billboard hits puts 1979 as the year clicks became the norm.",
+  "section": "studio"
+ },
+ {
+  "q": "Did Pink Floyd play to a click on stage?",
+  "a": "From 1977, by their production manager's account. Mick Kluczynski said that year's tour was their first to need click tracks, to keep the music with the film.",
+  "section": "stage"
+ },
+ {
+  "q": "Can the audience hear the click track?",
+  "a": "It is not meant to be heard. The click goes to the performers' in-ear monitors or headphones and is kept out of the PA.",
+  "section": "stage"
+ },
+ {
+  "q": "What happens if the backing track computer crashes?",
+  "a": "Large shows run a second, synchronized machine, and a switcher moves to it. Radial says its SW8-USB can switch in as little as 10 milliseconds.",
+  "section": "stage"
+ },
+ {
+  "q": "Do all bands play to a click live?",
+  "a": "No. Greta Van Fleet's drummer says the band never uses one, and a 2024 article in The Nation noted that the Rolling Stones play without one.",
+  "section": "stage"
+ },
+ {
+  "q": "Did The Who use backing tapes on stage?",
+  "a": "Yes. Soundman Bob Pridden recalled running tape machines on the 1973 Quadrophenia tour, while Keith Moon followed a click in his headphones.",
+  "section": "stage"
+ }
+]
