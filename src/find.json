@@ -1,0 +1,120 @@
+{
+ "name": "The Click",
+ "titles": {
+  "basics": "Click track, tempo, clock and timecode: what is the difference",
+  "body": "Why musicians speed up, and how people keep a beat",
+  "dj": "Beatmatching and the sync button",
+  "metronome": "Who really invented the metronome",
+  "midi": "MIDI clock, DIN sync and Ableton Link explained",
+  "show": "How lights, video and pyro follow the music",
+  "stage": "Click tracks and backing tracks at concerts",
+  "studio": "Who invented the click track, from Disney to pop",
+  "tempo": "Allegro, BPM and how fast music should go",
+  "timecode": "Timecode explained: SMPTE, 29.97 and drop-frame"
+ },
+ "noticed": [
+  [
+   "What's in the drummer's ear?",
+   "/stage/#who-hears-the-click-at-a-concert"
+  ],
+  [
+   "The lights hit every beat",
+   "/show/#how-do-lights-video-and-effects-follow-a-show"
+  ],
+  [
+   "The song gets faster",
+   "/body/#which-famous-songs-speed-up"
+  ],
+  [
+   "Is he just pressing sync?",
+   "/dj/#is-using-sync-cheating"
+  ],
+  [
+   "The laptop died and the band stopped",
+   "/stage/#what-happens-when-the-click-or-the-track-fails"
+  ],
+  [
+   "The metronomes lined up by themselves",
+   "/metronome/#why-do-metronomes-on-a-moving-board-fall-into-step"
+  ],
+  [
+   "The video says 01:00:00:00",
+   "/timecode/#why-does-timecode-start-at-one-hour"
+  ],
+  [
+   "29.97? Really?",
+   "/timecode/#why-is-video-29-97-and-what-does-drop-frame-drop"
+  ],
+  [
+   "Everyone clapped in time, then didn't",
+   "/body/#why-do-crowds-clap-in-sync-and-then-lose-it"
+  ],
+  [
+   "Beethoven can't have meant that",
+   "/tempo/#why-are-beethoven-s-metronome-marks-so-fast"
+  ],
+  [
+   "The dots on the turntable stand still",
+   "/dj/#why-do-djs-use-the-technics-sl-1200-and-what-do-the-dots-mean"
+  ],
+  [
+   "The dog can't dance, the parrot can",
+   "/body/#can-everyone-keep-a-beat-including-babies-and-animals"
+  ]
+ ],
+ "headings": {
+  "basics": {
+   "which-tool-does-which-job": "Which timing tool does which job?",
+   "how-late-is-too-late": "How late is too late in music?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "dj": [
+   {
+    "at": "why-do-djs-use-the-technics-sl-1200-and-what-do-the-dots-mean",
+    "name": "The Groove",
+    "url": "https://groove.cold.fyi/dj/#how-did-a-hi-fi-turntable-end-up-in-every-club",
+    "text": "How did a hi-fi turntable end up in every club?"
+   },
+   {
+    "at": "how-does-dj-gear-find-the-beat",
+    "name": "The Rider",
+    "url": "https://rider.cold.fyi/dj/#what-does-a-standard-dj-booth-spec-look-like",
+    "text": "What does a standard DJ booth spec look like?"
+   }
+  ],
+  "basics": [
+   {
+    "at": "what-is-a-count-in-and-why-do-bands-need-one",
+    "name": "The Countdown",
+    "url": "https://countdown.cold.fyi/music/#what-is-a-count-in-for",
+    "text": "What is a count-in for?"
+   }
+  ],
+  "timecode": [
+   {
+    "at": "what-is-timecode-and-how-do-you-read-it",
+    "name": "The Countdown",
+    "url": "https://countdown.cold.fyi/show/#what-is-timecode-and-why-do-big-shows-run-on-it",
+    "text": "What is timecode, and why do big shows run on it?"
+   }
+  ],
+  "body": [
+   {
+    "at": "why-do-crowds-clap-in-sync-and-then-lose-it",
+    "name": "The Laugh",
+    "url": "https://laugh.cold.fyi/crowd/#why-does-everyone-start-clapping-at-once",
+    "text": "Why does everyone start clapping at once?"
+   }
+  ],
+  "show": [
+   {
+    "at": "what-runs-fountains-theme-parks-museums-and-opening-ceremonies",
+    "name": "The Animatronic",
+    "url": "https://animatronic.cold.fyi/works/#how-does-the-music-stay-in-sync-with-the-robots",
+    "text": "How does the music stay in sync with the robots?"
+   }
+  ]
+ }
+}
